@@ -1,5 +1,5 @@
 window.GEM_PAPER = {
- "updated_at": 1795869066,
+ "updated_at": 1795898075,
  "stake_usd": 20.0,
  "fee_pct_per_side": 2.0,
  "max_hold_hours": 48,
@@ -700,7 +700,34 @@ window.GEM_PAPER = {
    }
   ]
  },
- "open": [],
+ "open": [
+  {
+   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
+   "label": "consistent decu (score 145)",
+   "tier": "BOARD",
+   "mint": "FduwPXewNk5wR43FFjnHiHMCtuTM8t68gJyiaGPVGhdi",
+   "symbol": "BAAAH",
+   "opened_at": 1795898075,
+   "entry": 2.061e-06,
+   "peak": 2.061e-06,
+   "last": 2.061e-06,
+   "price_24h": null,
+   "wallet_buy_usd": 25.81
+  },
+  {
+   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
+   "label": "consistent decu (score 145)",
+   "tier": "BOARD",
+   "mint": "7xJYYjHZEWQCjAFgiRnZ9B25JaLZ4ajKfdJtQrmCpump",
+   "symbol": "Top",
+   "opened_at": 1795898075,
+   "entry": 2.482e-06,
+   "peak": 2.482e-06,
+   "last": 2.482e-06,
+   "price_24h": null,
+   "wallet_buy_usd": 50.93
+  }
+ ],
  "closed": [
   {
    "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",

@@ -1,5 +1,5 @@
 {
- "updated_at": 1795869066,
+ "updated_at": 1795898075,
  "mode": "holdings",
  "tracked": [
   {
@@ -22,19 +22,19 @@
   },
   {
    "wallet": "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM",
-   "label": "consistent schoen (score 99)",
+   "label": "consistent Schoen (score 100)",
    "tier": "BOARD",
    "gems": 0
   },
   {
    "wallet": "BQVz7fQ1WsQmSTMY3umdPEPPTm1sdcBcX9sP7o6kPRmB",
-   "label": "consistent Limfork.eth (score 98)",
+   "label": "consistent Limfork.eth (score 99)",
    "tier": "BOARD",
    "gems": 0
   },
   {
    "wallet": "GeUnv1jmtviRbR7Gu1JnXSGkUMUgFVBHuEVQVpTaUX1W",
-   "label": "consistent Gladey (score 93)",
+   "label": "consistent Gladey (score 94)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -63,14 +63,14 @@
    "gems": 0
   },
   {
-   "wallet": "215nhcAHjQQGgwpQSJQ7zR26etbjjtVdW74NLzwEgQjP",
-   "label": "consistent OGAntD (score 80)",
+   "wallet": "387FRwow6MKDhSwuMULhKjqeXuxoBY4BbbaSntdk9LaH",
+   "label": "consistent Shawty (score 81)",
    "tier": "BOARD",
    "gems": 0
   },
   {
-   "wallet": "387FRwow6MKDhSwuMULhKjqeXuxoBY4BbbaSntdk9LaH",
-   "label": "consistent Shawty (score 80)",
+   "wallet": "215nhcAHjQQGgwpQSJQ7zR26etbjjtVdW74NLzwEgQjP",
+   "label": "consistent OGAntD (score 80)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -93,26 +93,14 @@
    "gems": 0
   },
   {
-   "wallet": "DHsEZpFbMzgLcm6pejzzDEGWDVS42qsoupRXywshobKi",
-   "label": "small-money winner brainarmstrong",
+   "wallet": "AzKqmCn9rDpvLqw6ccAAz3uBaQMzqu3qqeb6VDx7Lz3r",
+   "label": "small-money winner MoonBoySPCX",
    "tier": "BOARD",
    "gems": 0
   },
   {
-   "wallet": "6xh1fU3Qh6euswX7xYZuToLh7qnhrw1k58WhVhdDFsP2",
-   "label": "small-money winner DirtyJerk",
-   "tier": "BOARD",
-   "gems": 0
-  },
-  {
-   "wallet": "GDMZoUZ7mPejt5GRr3weuZyTyXxPRrPqjPxMaJXNQQDA",
-   "label": "small-money winner QuiverHelixWish",
-   "tier": "BOARD",
-   "gems": 0
-  },
-  {
-   "wallet": "FZC1EU6nxX41Bg8K946kvC1D8hJ6qh2QutLHs91EgkgJ",
-   "label": "small-money winner believer100x",
+   "wallet": "AzyZEJobJDf2a96ZojQaT7Co45FsBwZUpx7Xf29VWhhY",
+   "label": "small-money winner Expired_Yoghurt",
    "tier": "BOARD",
    "gems": 0
   },
@@ -121,9 +109,45 @@
    "label": "small-money winner Kowalskixd",
    "tier": "BOARD",
    "gems": 0
+  },
+  {
+   "wallet": "2YXfxP2h9eCStGsD2AVZaQywdhf8w5taNLkjD7YoaRcn",
+   "label": "small-money winner nocashgameboy",
+   "tier": "BOARD",
+   "gems": 0
   }
  ],
  "events": [
+  {
+   "ts": 1795897664,
+   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
+   "label": "consistent decu (score 145)",
+   "tier": "BOARD",
+   "gems": 0,
+   "side": "buy",
+   "mint": "7xJYYjHZEWQCjAFgiRnZ9B25JaLZ4ajKfdJtQrmCpump",
+   "tokens": 20518828.901941,
+   "usd": 50.93,
+   "symbol": "Top",
+   "price": 2.482e-06,
+   "market_cap": 2482.33,
+   "liquidity": null
+  },
+  {
+   "ts": 1795897664,
+   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
+   "label": "consistent decu (score 145)",
+   "tier": "BOARD",
+   "gems": 0,
+   "side": "buy",
+   "mint": "FduwPXewNk5wR43FFjnHiHMCtuTM8t68gJyiaGPVGhdi",
+   "tokens": 12523905.266464,
+   "usd": 25.81,
+   "symbol": "BAAAH",
+   "price": 2.061e-06,
+   "market_cap": 2061.46,
+   "liquidity": null
+  },
   {
    "ts": 1795660055,
    "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
@@ -4592,36 +4616,6 @@
    "symbol": "PEERXYZ",
    "price": 4.785e-06,
    "market_cap": 4785.36,
-   "liquidity": null
-  },
-  {
-   "ts": 1794170010,
-   "wallet": "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM",
-   "label": "consistent Schoen (score 68)",
-   "tier": "BOARD",
-   "gems": 0,
-   "side": "sell",
-   "mint": "29odnuih5B7Bo6KNNJ6VWe3VCQgEN1mvbzDWDLxbpump",
-   "tokens": 19515590.869855,
-   "usd": 309.71,
-   "symbol": "💎",
-   "price": 1.587e-05,
-   "market_cap": 15137.0,
-   "liquidity": 8584.18
-  },
-  {
-   "ts": 1794170010,
-   "wallet": "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM",
-   "label": "consistent Schoen (score 68)",
-   "tier": "BOARD",
-   "gems": 0,
-   "side": "sell",
-   "mint": "4zgsp8SGdYvwAK4s8BxF7yq45zr4AXN5NLmFJ6p8Ps4J",
-   "tokens": 20983701.80347,
-   "usd": 590.24,
-   "symbol": "4zgs…Ps4J",
-   "price": 2.8128614417078707e-05,
-   "market_cap": null,
    "liquidity": null
   }
  ],
