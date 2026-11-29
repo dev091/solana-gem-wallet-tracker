@@ -8,8 +8,8 @@
    "symbol": "BAAAH",
    "opened_at": 1795898075,
    "entry": 2.061e-06,
-   "peak": 2.061e-06,
-   "last": 2.061e-06,
+   "peak": 2.132e-06,
+   "last": 2.132e-06,
    "price_24h": null,
    "wallet_buy_usd": 25.81
   },
@@ -17,14 +17,14 @@
    "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
    "label": "consistent decu (score 145)",
    "tier": "BOARD",
-   "mint": "7xJYYjHZEWQCjAFgiRnZ9B25JaLZ4ajKfdJtQrmCpump",
-   "symbol": "Top",
-   "opened_at": 1795898075,
-   "entry": 2.482e-06,
-   "peak": 2.482e-06,
-   "last": 2.482e-06,
+   "mint": "G1huxQGFiWA6TBU2oqVBvxUVQEb5SskLTt9Zb14dYRk1",
+   "symbol": "PARALOOM",
+   "opened_at": 1795916257,
+   "entry": 0.0002809,
+   "peak": 0.0002809,
+   "last": 0.0002809,
    "price_24h": null,
-   "wallet_buy_usd": 50.93
+   "wallet_buy_usd": 152.89
   }
  ],
  "closed": [
@@ -13613,6 +13613,27 @@
     "mirror": 0.9484,
     "tp2x_half": 0.9484,
     "hold_24h": 0.9738
+   }
+  },
+  {
+   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
+   "label": "consistent decu (score 145)",
+   "tier": "BOARD",
+   "mint": "7xJYYjHZEWQCjAFgiRnZ9B25JaLZ4ajKfdJtQrmCpump",
+   "symbol": "Top",
+   "opened_at": 1795898075,
+   "entry": 2.482e-06,
+   "peak": 2.482e-06,
+   "last": 2.482e-06,
+   "price_24h": 1.961e-06,
+   "wallet_buy_usd": 50.93,
+   "closed_at": 1795916257,
+   "exit": 1.961e-06,
+   "reason": "wallet sold",
+   "returns": {
+    "mirror": 0.7588,
+    "tp2x_half": 0.7588,
+    "hold_24h": 0.7588
    }
   }
  ]

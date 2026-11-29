@@ -1,5 +1,5 @@
 window.GEM_ACTIVITY = {
- "updated_at": 1795898075,
+ "updated_at": 1795916257,
  "mode": "holdings",
  "tracked": [
   {
@@ -46,7 +46,7 @@ window.GEM_ACTIVITY = {
   },
   {
    "wallet": "2X4H5Y9C4Fy6Pf3wpq8Q4gMvLcWvfrrwDv2bdR8AAwQv",
-   "label": "consistent orange (score 83)",
+   "label": "consistent Orange (score 84)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -93,31 +93,43 @@ window.GEM_ACTIVITY = {
    "gems": 0
   },
   {
-   "wallet": "AzKqmCn9rDpvLqw6ccAAz3uBaQMzqu3qqeb6VDx7Lz3r",
-   "label": "small-money winner MoonBoySPCX",
-   "tier": "BOARD",
-   "gems": 0
-  },
-  {
-   "wallet": "AzyZEJobJDf2a96ZojQaT7Co45FsBwZUpx7Xf29VWhhY",
-   "label": "small-money winner Expired_Yoghurt",
-   "tier": "BOARD",
-   "gems": 0
-  },
-  {
-   "wallet": "EobBWY77TkuirHKdAb5rPkXU4S4EmoQpx94pmYvBqNfU",
-   "label": "small-money winner Kowalskixd",
-   "tier": "BOARD",
-   "gems": 0
-  },
-  {
-   "wallet": "2YXfxP2h9eCStGsD2AVZaQywdhf8w5taNLkjD7YoaRcn",
-   "label": "small-money winner nocashgameboy",
+   "wallet": "BNiZPs2CFv5iyjanP7WugbpVdZ5uxKsmzAw1kjfSb76M",
+   "label": "small-money winner bman527",
    "tier": "BOARD",
    "gems": 0
   }
  ],
  "events": [
+  {
+   "ts": 1795915912,
+   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
+   "label": "consistent decu (score 145)",
+   "tier": "BOARD",
+   "gems": 0,
+   "side": "sell",
+   "mint": "7xJYYjHZEWQCjAFgiRnZ9B25JaLZ4ajKfdJtQrmCpump",
+   "tokens": 20518828.901941,
+   "usd": 40.24,
+   "symbol": "Top",
+   "price": 1.961e-06,
+   "market_cap": 1961.9,
+   "liquidity": null
+  },
+  {
+   "ts": 1795915912,
+   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
+   "label": "consistent decu (score 145)",
+   "tier": "BOARD",
+   "gems": 0,
+   "side": "buy",
+   "mint": "G1huxQGFiWA6TBU2oqVBvxUVQEb5SskLTt9Zb14dYRk1",
+   "tokens": 544286.6426149979,
+   "usd": 152.89,
+   "symbol": "PARALOOM",
+   "price": 0.0002809,
+   "market_cap": 280934243.0,
+   "liquidity": 1123798.45
+  },
   {
    "ts": 1795897664,
    "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
@@ -4587,36 +4599,6 @@ window.GEM_ACTIVITY = {
    "price": 0.1109,
    "market_cap": 110981684941.0,
    "liquidity": 443926740.31
-  },
-  {
-   "ts": 1794170010,
-   "wallet": "pXGQ6J2ziRCvmYSLTT55FASf2jSHeCD6gju5xka31yV",
-   "label": "consistent daddychilllll (score 68)",
-   "tier": "BOARD",
-   "gems": 0,
-   "side": "sell",
-   "mint": "H7TuvDxEKygh27zGfGcjKG8JGWgrbyKpPtvJEpGosfas",
-   "tokens": 26080362.050025,
-   "usd": 456.41,
-   "symbol": "CLAUDIA",
-   "price": 1.75e-05,
-   "market_cap": 16213.0,
-   "liquidity": 12247.35
-  },
-  {
-   "ts": 1794170010,
-   "wallet": "pXGQ6J2ziRCvmYSLTT55FASf2jSHeCD6gju5xka31yV",
-   "label": "consistent daddychilllll (score 68)",
-   "tier": "BOARD",
-   "gems": 0,
-   "side": "buy",
-   "mint": "EEFwmdoLsPik4XDV1ehZPbfSeJARkhQYXQywzSd5BAGS",
-   "tokens": 37364981.17184264,
-   "usd": 178.79,
-   "symbol": "PEERXYZ",
-   "price": 4.785e-06,
-   "market_cap": 4785.36,
-   "liquidity": null
   }
  ],
  "consensus": []
