@@ -1,5 +1,5 @@
 window.GEM_ACTIVITY = {
- "updated_at": 1795998180,
+ "updated_at": 1796029036,
  "mode": "holdings",
  "tracked": [
   {
@@ -16,19 +16,19 @@ window.GEM_ACTIVITY = {
   },
   {
    "wallet": "EqiFgyNw6kgrmYstWyrP8VjKhka7XEmKTZzHSmwpr1Zb",
-   "label": "consistent ban (score 139)",
+   "label": "consistent banval (score 139)",
+   "tier": "BOARD",
+   "gems": 0
+  },
+  {
+   "wallet": "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM",
+   "label": "consistent Schoen (score 104)",
    "tier": "BOARD",
    "gems": 0
   },
   {
    "wallet": "BQVz7fQ1WsQmSTMY3umdPEPPTm1sdcBcX9sP7o6kPRmB",
    "label": "consistent Limfork.eth (score 103)",
-   "tier": "BOARD",
-   "gems": 0
-  },
-  {
-   "wallet": "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM",
-   "label": "consistent schoen (score 102)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -95,12 +95,6 @@ window.GEM_ACTIVITY = {
   {
    "wallet": "EobBWY77TkuirHKdAb5rPkXU4S4EmoQpx94pmYvBqNfU",
    "label": "small-money winner Kowalskixd",
-   "tier": "BOARD",
-   "gems": 0
-  },
-  {
-   "wallet": "4cXnf2z85UiZ5cyKsPMEULq1yufAtpkatmX4j4DBZqj2",
-   "label": "small-money winner WaiterG",
    "tier": "BOARD",
    "gems": 0
   }
