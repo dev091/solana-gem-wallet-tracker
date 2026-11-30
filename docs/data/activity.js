@@ -1,5 +1,5 @@
 window.GEM_ACTIVITY = {
- "updated_at": 1796029036,
+ "updated_at": 1796076342,
  "mode": "holdings",
  "tracked": [
   {
@@ -100,6 +100,21 @@ window.GEM_ACTIVITY = {
   }
  ],
  "events": [
+  {
+   "ts": 1796075999,
+   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
+   "label": "consistent decu (score 151)",
+   "tier": "BOARD",
+   "gems": 0,
+   "side": "buy",
+   "mint": "983ASajuYUmMv63Aa4V9Houk9BRncBu3aW5SFrwsT2ea",
+   "tokens": 3866751.632808,
+   "usd": 182.36,
+   "symbol": "UNKNOWN",
+   "price": 4.716e-05,
+   "market_cap": 47163.0,
+   "liquidity": 27315.26
+  },
   {
    "ts": 1795997816,
    "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
@@ -4583,21 +4598,6 @@ window.GEM_ACTIVITY = {
    "symbol": "Gary",
    "price": 4.256974532403738e-06,
    "market_cap": null,
-   "liquidity": null
-  },
-  {
-   "ts": 1794182542,
-   "wallet": "3VUNtVtjjx5ckUojT7UocJ5fbuAJRsNUXNfTBnPte9vC",
-   "label": "consistent buddhaaaaa (score 69)",
-   "tier": "BOARD",
-   "gems": 0,
-   "side": "sell",
-   "mint": "FicRUszQQCzzqCi1Tt8ztsMVPGAPfN4VhMUnPHAxpump",
-   "tokens": 28976827.467279,
-   "usd": 72.44,
-   "symbol": "Felipinho",
-   "price": 2.5e-06,
-   "market_cap": 2500.17,
    "liquidity": null
   }
  ],
