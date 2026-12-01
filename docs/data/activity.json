@@ -1,5 +1,5 @@
 {
- "updated_at": 1796076342,
+ "updated_at": 1796122055,
  "mode": "holdings",
  "tracked": [
   {
@@ -16,7 +16,7 @@
   },
   {
    "wallet": "EqiFgyNw6kgrmYstWyrP8VjKhka7XEmKTZzHSmwpr1Zb",
-   "label": "consistent banval (score 139)",
+   "label": "consistent ban (score 139)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -28,7 +28,7 @@
   },
   {
    "wallet": "BQVz7fQ1WsQmSTMY3umdPEPPTm1sdcBcX9sP7o6kPRmB",
-   "label": "consistent Limfork.eth (score 103)",
+   "label": "consistent Limfork.eth (score 104)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -45,14 +45,14 @@
    "gems": 0
   },
   {
-   "wallet": "215nhcAHjQQGgwpQSJQ7zR26etbjjtVdW74NLzwEgQjP",
-   "label": "consistent OGAntD (score 85)",
+   "wallet": "2X4H5Y9C4Fy6Pf3wpq8Q4gMvLcWvfrrwDv2bdR8AAwQv",
+   "label": "consistent Orange (score 87)",
    "tier": "BOARD",
    "gems": 0
   },
   {
-   "wallet": "2X4H5Y9C4Fy6Pf3wpq8Q4gMvLcWvfrrwDv2bdR8AAwQv",
-   "label": "consistent orange (score 85)",
+   "wallet": "215nhcAHjQQGgwpQSJQ7zR26etbjjtVdW74NLzwEgQjP",
+   "label": "consistent ogantd (score 85)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -93,8 +93,14 @@
    "gems": 0
   },
   {
-   "wallet": "EobBWY77TkuirHKdAb5rPkXU4S4EmoQpx94pmYvBqNfU",
-   "label": "small-money winner Kowalskixd",
+   "wallet": "3Ux3SDTe4RBbXiCQppvPUzvQpirofpQoSaJV1Ko2oM6r",
+   "label": "small-money winner TheDazzleNovak",
+   "tier": "BOARD",
+   "gems": 0
+  },
+  {
+   "wallet": "HxwmEH84o3EuezCUZuBEEeKT6uMDv8R4VRi76ExB87St",
+   "label": "small-money winner butlers",
    "tier": "BOARD",
    "gems": 0
   }
