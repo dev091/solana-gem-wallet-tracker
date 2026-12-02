@@ -1,52 +1,52 @@
 {
- "updated_at": 1796122055,
+ "updated_at": 1796199760,
  "mode": "holdings",
  "tracked": [
   {
    "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
-   "label": "consistent decu (score 151)",
+   "label": "consistent decu (score 153)",
    "tier": "BOARD",
    "gems": 0
   },
   {
    "wallet": "ardinRsN1mNYVeoJWTBsWeYeXvuR9UUDGMsCDKpb6AT",
-   "label": "consistent trunoest (score 145)",
+   "label": "consistent trunoest (score 147)",
    "tier": "BOARD",
    "gems": 0
   },
   {
    "wallet": "EqiFgyNw6kgrmYstWyrP8VjKhka7XEmKTZzHSmwpr1Zb",
-   "label": "consistent ban (score 139)",
+   "label": "consistent ban (score 141)",
    "tier": "BOARD",
    "gems": 0
   },
   {
    "wallet": "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM",
-   "label": "consistent Schoen (score 104)",
+   "label": "consistent schoen (score 105)",
    "tier": "BOARD",
    "gems": 0
   },
   {
    "wallet": "BQVz7fQ1WsQmSTMY3umdPEPPTm1sdcBcX9sP7o6kPRmB",
-   "label": "consistent Limfork.eth (score 104)",
+   "label": "consistent limfork (score 105)",
    "tier": "BOARD",
    "gems": 0
   },
   {
    "wallet": "GeUnv1jmtviRbR7Gu1JnXSGkUMUgFVBHuEVQVpTaUX1W",
-   "label": "consistent Gladey (score 100)",
+   "label": "consistent Gladey (score 102)",
    "tier": "BOARD",
    "gems": 0
   },
   {
    "wallet": "3VUNtVtjjx5ckUojT7UocJ5fbuAJRsNUXNfTBnPte9vC",
-   "label": "consistent buddhaaaaa (score 91)",
+   "label": "consistent buddhaaaaa (score 92)",
    "tier": "BOARD",
    "gems": 0
   },
   {
    "wallet": "2X4H5Y9C4Fy6Pf3wpq8Q4gMvLcWvfrrwDv2bdR8AAwQv",
-   "label": "consistent Orange (score 87)",
+   "label": "consistent Orange (score 89)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -75,37 +75,52 @@
    "gems": 0
   },
   {
-   "wallet": "F9zT1F46HAoPanR4NC1Yw7TyP8Z9tCavTe48mrzK7aN4",
-   "label": "consistent BraveSmallCub (score 78)",
-   "tier": "BOARD",
-   "gems": 0
-  },
-  {
    "wallet": "2QrfK8gf3vBcFfuaCJbFxGk3w1JxwjamGE9aGwdQHFas",
-   "label": "consistent Thokani (score 77)",
+   "label": "consistent Thokani (score 79)",
    "tier": "BOARD",
    "gems": 0
   },
   {
-   "wallet": "pXGQ6J2ziRCvmYSLTT55FASf2jSHeCD6gju5xka31yV",
-   "label": "consistent daddychilllll (score 77)",
+   "wallet": "F9zT1F46HAoPanR4NC1Yw7TyP8Z9tCavTe48mrzK7aN4",
+   "label": "consistent BraveSmallCub (score 79)",
    "tier": "BOARD",
    "gems": 0
   },
   {
-   "wallet": "3Ux3SDTe4RBbXiCQppvPUzvQpirofpQoSaJV1Ko2oM6r",
-   "label": "small-money winner TheDazzleNovak",
+   "wallet": "J23qr98GjGJJqKq9CBEnyRhHbmkaVxtTJNNxKu597wsA",
+   "label": "consistent gr3gg (score 78)",
    "tier": "BOARD",
    "gems": 0
   },
   {
-   "wallet": "HxwmEH84o3EuezCUZuBEEeKT6uMDv8R4VRi76ExB87St",
-   "label": "small-money winner butlers",
+   "wallet": "EobBWY77TkuirHKdAb5rPkXU4S4EmoQpx94pmYvBqNfU",
+   "label": "small-money winner Kowalskixd",
+   "tier": "BOARD",
+   "gems": 0
+  },
+  {
+   "wallet": "E7mzwWM5kxG8Bj8oxM9KtfYDRKRZK9omEfL9gmsG5wf7",
+   "label": "small-money winner LoudWinterLimit",
    "tier": "BOARD",
    "gems": 0
   }
  ],
  "events": [
+  {
+   "ts": 1796199389,
+   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
+   "label": "consistent decu (score 153)",
+   "tier": "BOARD",
+   "gems": 0,
+   "side": "buy",
+   "mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+   "tokens": 1669.7088716449998,
+   "usd": 79.71,
+   "symbol": "STONK",
+   "price": 0.04774,
+   "market_cap": 47740190.0,
+   "liquidity": 418992.61
+  },
   {
    "ts": 1796075999,
    "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
@@ -4588,21 +4603,6 @@
    "usd": 62.99,
    "symbol": "Mr. Krabs",
    "price": 5.844330215231423e-06,
-   "market_cap": null,
-   "liquidity": null
-  },
-  {
-   "ts": 1794182543,
-   "wallet": "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM",
-   "label": "consistent Schoen (score 68)",
-   "tier": "BOARD",
-   "gems": 0,
-   "side": "buy",
-   "mint": "yVNMtiASc4ZMu2W8qQZbSF4MhH5SbvJosCTdFzppump",
-   "tokens": 12551007.28975,
-   "usd": 53.43,
-   "symbol": "Gary",
-   "price": 4.256974532403738e-06,
    "market_cap": null,
    "liquidity": null
   }
