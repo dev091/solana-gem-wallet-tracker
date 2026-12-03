@@ -2,29 +2,68 @@
  "open": [
   {
    "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
-   "label": "consistent decu (score 151)",
-   "tier": "BOARD",
-   "mint": "983ASajuYUmMv63Aa4V9Houk9BRncBu3aW5SFrwsT2ea",
-   "symbol": "UNKNOWN",
-   "opened_at": 1796076342,
-   "entry": 4.716e-05,
-   "peak": 4.896e-05,
-   "last": 4.863e-05,
-   "price_24h": 4.863e-05,
-   "wallet_buy_usd": 182.36
-  },
-  {
-   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
    "label": "consistent decu (score 153)",
    "tier": "BOARD",
    "mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
    "symbol": "STONK",
    "opened_at": 1796199760,
    "entry": 0.04774,
-   "peak": 0.04774,
-   "last": 0.04774,
-   "price_24h": null,
+   "peak": 0.05293,
+   "last": 0.05293,
+   "price_24h": 0.05293,
    "wallet_buy_usd": 79.71
+  },
+  {
+   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
+   "label": "consistent decu (score 155)",
+   "tier": "BOARD",
+   "mint": "7Qe2EArYacgaxeQShH9nrNhFwzoqnabVPxf2FEfrB2Yv",
+   "symbol": "UNKNOWN",
+   "opened_at": 1796294233,
+   "entry": 4.833e-05,
+   "peak": 4.833e-05,
+   "last": 4.833e-05,
+   "price_24h": null,
+   "wallet_buy_usd": 170.17
+  },
+  {
+   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
+   "label": "consistent decu (score 155)",
+   "tier": "BOARD",
+   "mint": "6xJ1o7X2GuPQLrbw9dPn72orC58GwumSw3TDBMhZ4fnj",
+   "symbol": "UNKNOWN",
+   "opened_at": 1796294233,
+   "entry": 4.728e-05,
+   "peak": 4.728e-05,
+   "last": 4.728e-05,
+   "price_24h": null,
+   "wallet_buy_usd": 148.57
+  },
+  {
+   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
+   "label": "consistent decu (score 155)",
+   "tier": "BOARD",
+   "mint": "5Xodtho48fxXjbS6iKqwFkRmDAyrpZc7L11KfJxi46aW",
+   "symbol": "UNKNOWN",
+   "opened_at": 1796294233,
+   "entry": 4.655e-05,
+   "peak": 4.655e-05,
+   "last": 4.655e-05,
+   "price_24h": null,
+   "wallet_buy_usd": 157.92
+  },
+  {
+   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
+   "label": "consistent decu (score 155)",
+   "tier": "BOARD",
+   "mint": "Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x",
+   "symbol": "BRK.Bx",
+   "opened_at": 1796294233,
+   "entry": 575.19,
+   "peak": 575.19,
+   "last": 575.19,
+   "price_24h": null,
+   "wallet_buy_usd": 40.42
   }
  ],
  "closed": [
@@ -13886,6 +13925,27 @@
     "mirror": 0.9773,
     "tp2x_half": 0.9773,
     "hold_24h": 0.9773
+   }
+  },
+  {
+   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
+   "label": "consistent decu (score 151)",
+   "tier": "BOARD",
+   "mint": "983ASajuYUmMv63Aa4V9Houk9BRncBu3aW5SFrwsT2ea",
+   "symbol": "UNKNOWN",
+   "opened_at": 1796076342,
+   "entry": 4.716e-05,
+   "peak": 4.896e-05,
+   "last": 4.863e-05,
+   "price_24h": 4.863e-05,
+   "wallet_buy_usd": 182.36,
+   "closed_at": 1796294233,
+   "exit": 4.863e-05,
+   "reason": "48h limit",
+   "returns": {
+    "mirror": 0.9903,
+    "tp2x_half": 0.9903,
+    "hold_24h": 0.9903
    }
   }
  ]
