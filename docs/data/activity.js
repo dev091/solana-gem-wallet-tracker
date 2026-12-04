@@ -1,5 +1,5 @@
 window.GEM_ACTIVITY = {
- "updated_at": 1796400702,
+ "updated_at": 1796426596,
  "mode": "holdings",
  "tracked": [
   {
@@ -22,7 +22,7 @@ window.GEM_ACTIVITY = {
   },
   {
    "wallet": "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM",
-   "label": "consistent Schoen (score 110)",
+   "label": "consistent Schoen (score 111)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -40,7 +40,7 @@ window.GEM_ACTIVITY = {
   },
   {
    "wallet": "3VUNtVtjjx5ckUojT7UocJ5fbuAJRsNUXNfTBnPte9vC",
-   "label": "consistent buddhaaaaa (score 98)",
+   "label": "consistent buddhaaaaa (score 99)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -99,8 +99,20 @@ window.GEM_ACTIVITY = {
    "gems": 0
   },
   {
-   "wallet": "5ajxRUwJV3ATJSXjQ43xjyqiZekUwovBfz5upx426KKW",
-   "label": "small-money winner SQISolana",
+   "wallet": "E3uAgxmTZTyqj72foz6YbJEEqg1vKs4Vfy6qYD1Ufkpm",
+   "label": "small-money winner xspiderx",
+   "tier": "BOARD",
+   "gems": 0
+  },
+  {
+   "wallet": "3v8te9WieJiZppMTrByiinV7JQhAKRQbGBoQUGCyA7pY",
+   "label": "small-money winner SealonSol270",
+   "tier": "BOARD",
+   "gems": 0
+  },
+  {
+   "wallet": "BNViKxmXDoEs4heJB2S9fC6fRaQ4dbd3fe3wtsnhfgTR",
+   "label": "small-money winner Nerina",
    "tier": "BOARD",
    "gems": 0
   },
@@ -111,26 +123,14 @@ window.GEM_ACTIVITY = {
    "gems": 0
   },
   {
+   "wallet": "CwzXsNx6N5YAeRPB4XudxjAZ8P9SmCdSQTTzMb7fGmnj",
+   "label": "small-money winner iboughttops",
+   "tier": "BOARD",
+   "gems": 0
+  },
+  {
    "wallet": "8GzdVYHiWvyifWSeGfJqa2c8JT4FYfR9YQgjfoWVHg5p",
    "label": "small-money winner QIto100MS",
-   "tier": "BOARD",
-   "gems": 0
-  },
-  {
-   "wallet": "A1LtK6Mw5QWSb9hkUkhMW2efiZcZ8F6NogRYMLiP2qp5",
-   "label": "small-money winner TurboSkyPetunia",
-   "tier": "BOARD",
-   "gems": 0
-  },
-  {
-   "wallet": "86387MjvZRfPJbZg3XXhKX3oqzj4H1A3xDgKHP1eRgbk",
-   "label": "small-money winner latecel",
-   "tier": "BOARD",
-   "gems": 0
-  },
-  {
-   "wallet": "9h5KDRaMKciNnMw8LtRDPiwywNYseDc2kw52RTdHGDss",
-   "label": "small-money winner qchay",
    "tier": "BOARD",
    "gems": 0
   }
