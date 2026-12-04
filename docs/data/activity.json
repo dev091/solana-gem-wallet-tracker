@@ -1,52 +1,52 @@
 {
- "updated_at": 1796294233,
+ "updated_at": 1796368930,
  "mode": "holdings",
  "tracked": [
   {
    "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
-   "label": "consistent decu (score 155)",
+   "label": "consistent decu (score 159)",
    "tier": "BOARD",
    "gems": 0
   },
   {
    "wallet": "ardinRsN1mNYVeoJWTBsWeYeXvuR9UUDGMsCDKpb6AT",
-   "label": "consistent trunoest (score 149)",
+   "label": "consistent trunoest (score 151)",
    "tier": "BOARD",
    "gems": 0
   },
   {
    "wallet": "EqiFgyNw6kgrmYstWyrP8VjKhka7XEmKTZzHSmwpr1Zb",
-   "label": "consistent banval (score 142)",
-   "tier": "BOARD",
-   "gems": 0
-  },
-  {
-   "wallet": "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM",
-   "label": "consistent Schoen (score 107)",
+   "label": "consistent ban (score 145)",
    "tier": "BOARD",
    "gems": 0
   },
   {
    "wallet": "BQVz7fQ1WsQmSTMY3umdPEPPTm1sdcBcX9sP7o6kPRmB",
-   "label": "consistent Limfork.eth (score 107)",
+   "label": "consistent Limfork.eth (score 109)",
+   "tier": "BOARD",
+   "gems": 0
+  },
+  {
+   "wallet": "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM",
+   "label": "consistent schoen (score 108)",
    "tier": "BOARD",
    "gems": 0
   },
   {
    "wallet": "GeUnv1jmtviRbR7Gu1JnXSGkUMUgFVBHuEVQVpTaUX1W",
-   "label": "consistent Gladey (score 105)",
+   "label": "consistent Gladey (score 107)",
    "tier": "BOARD",
    "gems": 0
   },
   {
    "wallet": "3VUNtVtjjx5ckUojT7UocJ5fbuAJRsNUXNfTBnPte9vC",
-   "label": "consistent buddhaaaaa (score 93)",
+   "label": "consistent buddhaaaaa (score 96)",
    "tier": "BOARD",
    "gems": 0
   },
   {
    "wallet": "2X4H5Y9C4Fy6Pf3wpq8Q4gMvLcWvfrrwDv2bdR8AAwQv",
-   "label": "consistent Orange (score 92)",
+   "label": "consistent Orange (score 93)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -58,13 +58,13 @@
   },
   {
    "wallet": "EeXvxkcGqMDZeTaVeawzxm9mbzZwqDUMmfG3bF7uzumH",
-   "label": "consistent milito (score 84)",
+   "label": "consistent milito (score 85)",
    "tier": "BOARD",
    "gems": 0
   },
   {
    "wallet": "387FRwow6MKDhSwuMULhKjqeXuxoBY4BbbaSntdk9LaH",
-   "label": "consistent Shawty (score 84)",
+   "label": "consistent Shawty (score 85)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -88,13 +88,31 @@
   },
   {
    "wallet": "F9zT1F46HAoPanR4NC1Yw7TyP8Z9tCavTe48mrzK7aN4",
-   "label": "consistent BraveSmallCub (score 80)",
+   "label": "consistent BraveSmallCub (score 81)",
    "tier": "BOARD",
    "gems": 0
   },
   {
-   "wallet": "EobBWY77TkuirHKdAb5rPkXU4S4EmoQpx94pmYvBqNfU",
-   "label": "small-money winner Kowalskixd",
+   "wallet": "7rub7XPEpg2rZceWNmFsBkhijXuFHCyR9QWq3fEyK8mm",
+   "label": "small-money winner DrAlpha",
+   "tier": "BOARD",
+   "gems": 0
+  },
+  {
+   "wallet": "7r7ehzyhwDYbffC3dDxpwb6Si1mf1K9g6XcaiBJZb3ne",
+   "label": "small-money winner TarZestCandle",
+   "tier": "BOARD",
+   "gems": 0
+  },
+  {
+   "wallet": "DTmAxgp35vR5aPfaLN7dXLo3xjBxZ6eJTdp1dA9s2KtJ",
+   "label": "small-money winner alonalon19",
+   "tier": "BOARD",
+   "gems": 0
+  },
+  {
+   "wallet": "EqveF17V8Vx7meLW9cRNpTgZNe3p85NJMPCSDoCSr3uk",
+   "label": "small-money winner BNBjuing",
    "tier": "BOARD",
    "gems": 0
   }

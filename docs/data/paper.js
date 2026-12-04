@@ -1,5 +1,5 @@
 window.GEM_PAPER = {
- "updated_at": 1796294233,
+ "updated_at": 1796368930,
  "stake_usd": 20.0,
  "fee_pct_per_side": 2.0,
  "max_hold_hours": 48,
@@ -710,7 +710,7 @@ window.GEM_PAPER = {
    "opened_at": 1796294233,
    "entry": 4.833e-05,
    "peak": 4.833e-05,
-   "last": 4.833e-05,
+   "last": 4.706e-05,
    "price_24h": null,
    "wallet_buy_usd": 170.17
   },
@@ -748,8 +748,8 @@ window.GEM_PAPER = {
    "symbol": "BRK.Bx",
    "opened_at": 1796294233,
    "entry": 575.19,
-   "peak": 575.19,
-   "last": 575.19,
+   "peak": 576.93,
+   "last": 576.93,
    "price_24h": null,
    "wallet_buy_usd": 40.42
   },
@@ -761,8 +761,8 @@ window.GEM_PAPER = {
    "symbol": "STONK",
    "opened_at": 1796199760,
    "entry": 0.04774,
-   "peak": 0.05293,
-   "last": 0.05293,
+   "peak": 0.05335,
+   "last": 0.05335,
    "price_24h": 0.05293,
    "wallet_buy_usd": 79.71
   }
