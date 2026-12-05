@@ -1,5 +1,5 @@
 {
- "updated_at": 1796478399,
+ "updated_at": 1796506763,
  "mode": "holdings",
  "tracked": [
   {
@@ -46,7 +46,7 @@
   },
   {
    "wallet": "2X4H5Y9C4Fy6Pf3wpq8Q4gMvLcWvfrrwDv2bdR8AAwQv",
-   "label": "consistent Orange (score 94)",
+   "label": "consistent orange (score 95)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -75,20 +75,26 @@
    "gems": 0
   },
   {
-   "wallet": "2QrfK8gf3vBcFfuaCJbFxGk3w1JxwjamGE9aGwdQHFas",
-   "label": "consistent Thokani (score 82)",
-   "tier": "BOARD",
-   "gems": 0
-  },
-  {
    "wallet": "J23qr98GjGJJqKq9CBEnyRhHbmkaVxtTJNNxKu597wsA",
-   "label": "consistent gr3g (score 82)",
+   "label": "consistent gr3g (score 84)",
    "tier": "BOARD",
    "gems": 0
   },
   {
-   "wallet": "3JD7zrZVXfGozgaSrnn3GzAcGsHCM5ATazX8EqwJqZWY",
-   "label": "consistent solpropp (score 82)",
+   "wallet": "2QrfK8gf3vBcFfuaCJbFxGk3w1JxwjamGE9aGwdQHFas",
+   "label": "consistent Thokani (score 83)",
+   "tier": "BOARD",
+   "gems": 0
+  },
+  {
+   "wallet": "95TWoKkvv2z85EXBzd2z6NwbxH2f54AvwuCA9x3NoKep",
+   "label": "consistent Killua (score 82)",
+   "tier": "BOARD",
+   "gems": 0
+  },
+  {
+   "wallet": "D3zXQ9Sn5Xt46sDH2z5vxw2bMqA9yNzRSEv66q9h8XbC",
+   "label": "small-money winner MoonSunTwilight",
    "tier": "BOARD",
    "gems": 0
   },
@@ -105,31 +111,46 @@
    "gems": 0
   },
   {
-   "wallet": "8RRLgVo4HPaQKTkks2GKTg5B115hVPtTtAN98fCfzTVZ",
-   "label": "small-money winner J3f3",
-   "tier": "BOARD",
-   "gems": 0
-  },
-  {
    "wallet": "4pDvrvbiv9znnUdZ6MuBMq72693Fzr76P97kVpphmyBJ",
    "label": "small-money winner aptshrimp19268",
    "tier": "BOARD",
    "gems": 0
   },
   {
-   "wallet": "8Rmbtyp628qL4stB4H5SdXX5NjS7ysvX8cjf4BaWN92d",
-   "label": "small-money winner ErkanGok",
+   "wallet": "CvfGoLSZnypkHvVDWSozJrBaZjSUh3CTVT4PwzzGqRtV",
+   "label": "small-money winner Coinmaster040",
    "tier": "BOARD",
    "gems": 0
   },
   {
-   "wallet": "4mA6T8KLqQuzSYLPGqmmNd1D1H3T5NrRRfuZVrhPDJR2",
-   "label": "small-money winner soufiane10",
+   "wallet": "41e7xPGrorcPDckwYq5mjosRHfnLRvdmmxjWGVx4J2ms",
+   "label": "small-money winner yonsmeth",
+   "tier": "BOARD",
+   "gems": 0
+  },
+  {
+   "wallet": "8RRLgVo4HPaQKTkks2GKTg5B115hVPtTtAN98fCfzTVZ",
+   "label": "small-money winner J3f3",
    "tier": "BOARD",
    "gems": 0
   }
  ],
  "events": [
+  {
+   "ts": 1796506285,
+   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
+   "label": "consistent decu (score 167)",
+   "tier": "BOARD",
+   "gems": 0,
+   "side": "buy",
+   "mint": "DWznmo4deFDEyPobdjFxqQJUPkuGbemqZNtqKrQCYpd6",
+   "tokens": 3277995.314533,
+   "usd": 192.39,
+   "symbol": "UNKNOWN",
+   "price": 5.869e-05,
+   "market_cap": 58694.0,
+   "liquidity": 27415.34
+  },
   {
    "ts": 1796477940,
    "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
@@ -4614,21 +4635,6 @@
    "price": 179.37,
    "market_cap": 39444613.0,
    "liquidity": 2628549.21
-  },
-  {
-   "ts": 1794182543,
-   "wallet": "9LXWa7V3AE15VfBupcx5gDts2ix3Y9NzbcKZKjkkq6hV",
-   "label": "consistent rikz_ (score 66)",
-   "tier": "BOARD",
-   "gems": 0,
-   "side": "buy",
-   "mint": "7AhV6WPEMdanopPg3N3YzXdFf9wKtCCXFSFPjpXX3LLe",
-   "tokens": 1409.1301789999998,
-   "usd": 156.27,
-   "symbol": "ANSEM",
-   "price": 0.1109,
-   "market_cap": 110980999929.0,
-   "liquidity": 443924000.27
   }
  ],
  "consensus": []

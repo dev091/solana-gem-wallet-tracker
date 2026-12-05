@@ -21,8 +21,8 @@
    "symbol": "QTC",
    "opened_at": 1796478399,
    "entry": 57.83,
-   "peak": 57.83,
-   "last": 57.83,
+   "peak": 64.45,
+   "last": 64.45,
    "price_24h": null,
    "wallet_buy_usd": 35.06
   },
@@ -34,10 +34,23 @@
    "symbol": "ZEC",
    "opened_at": 1796478399,
    "entry": 780.23,
-   "peak": 780.23,
-   "last": 780.23,
+   "peak": 859.96,
+   "last": 859.96,
    "price_24h": null,
    "wallet_buy_usd": 28.45
+  },
+  {
+   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
+   "label": "consistent decu (score 167)",
+   "tier": "BOARD",
+   "mint": "DWznmo4deFDEyPobdjFxqQJUPkuGbemqZNtqKrQCYpd6",
+   "symbol": "UNKNOWN",
+   "opened_at": 1796506763,
+   "entry": 5.869e-05,
+   "peak": 5.869e-05,
+   "last": 5.869e-05,
+   "price_24h": null,
+   "wallet_buy_usd": 192.39
   }
  ],
  "closed": [
