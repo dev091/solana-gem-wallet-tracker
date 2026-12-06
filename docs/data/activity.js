@@ -1,34 +1,34 @@
 window.GEM_ACTIVITY = {
- "updated_at": 1796506763,
+ "updated_at": 1796525508,
  "mode": "holdings",
  "tracked": [
   {
    "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
-   "label": "consistent decu (score 167)",
+   "label": "consistent decu (score 170)",
    "tier": "BOARD",
    "gems": 0
   },
   {
    "wallet": "ardinRsN1mNYVeoJWTBsWeYeXvuR9UUDGMsCDKpb6AT",
-   "label": "consistent trunoest (score 157)",
+   "label": "consistent trunoest (score 159)",
    "tier": "BOARD",
    "gems": 0
   },
   {
    "wallet": "EqiFgyNw6kgrmYstWyrP8VjKhka7XEmKTZzHSmwpr1Zb",
-   "label": "consistent ban (score 152)",
+   "label": "consistent ban (score 154)",
    "tier": "BOARD",
    "gems": 0
   },
   {
    "wallet": "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM",
-   "label": "consistent Schoen (score 113)",
+   "label": "consistent schoen (score 114)",
    "tier": "BOARD",
    "gems": 0
   },
   {
    "wallet": "GeUnv1jmtviRbR7Gu1JnXSGkUMUgFVBHuEVQVpTaUX1W",
-   "label": "consistent Gladey (score 112)",
+   "label": "consistent Gladey (score 114)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -40,19 +40,25 @@ window.GEM_ACTIVITY = {
   },
   {
    "wallet": "3VUNtVtjjx5ckUojT7UocJ5fbuAJRsNUXNfTBnPte9vC",
-   "label": "consistent buddhaaaaa (score 102)",
+   "label": "consistent buddhaaaaa (score 104)",
    "tier": "BOARD",
    "gems": 0
   },
   {
    "wallet": "2X4H5Y9C4Fy6Pf3wpq8Q4gMvLcWvfrrwDv2bdR8AAwQv",
-   "label": "consistent orange (score 95)",
+   "label": "consistent orange (score 96)",
    "tier": "BOARD",
    "gems": 0
   },
   {
    "wallet": "387FRwow6MKDhSwuMULhKjqeXuxoBY4BbbaSntdk9LaH",
-   "label": "consistent Shawty (score 87)",
+   "label": "consistent Shawty (score 88)",
+   "tier": "BOARD",
+   "gems": 0
+  },
+  {
+   "wallet": "EeXvxkcGqMDZeTaVeawzxm9mbzZwqDUMmfG3bF7uzumH",
+   "label": "consistent milito (score 87)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -63,74 +69,32 @@ window.GEM_ACTIVITY = {
    "gems": 0
   },
   {
-   "wallet": "EeXvxkcGqMDZeTaVeawzxm9mbzZwqDUMmfG3bF7uzumH",
-   "label": "consistent milito (score 86)",
+   "wallet": "J23qr98GjGJJqKq9CBEnyRhHbmkaVxtTJNNxKu597wsA",
+   "label": "consistent gr3g (score 86)",
    "tier": "BOARD",
    "gems": 0
   },
   {
    "wallet": "F9zT1F46HAoPanR4NC1Yw7TyP8Z9tCavTe48mrzK7aN4",
-   "label": "consistent BraveSmallCub (score 85)",
-   "tier": "BOARD",
-   "gems": 0
-  },
-  {
-   "wallet": "J23qr98GjGJJqKq9CBEnyRhHbmkaVxtTJNNxKu597wsA",
-   "label": "consistent gr3g (score 84)",
+   "label": "consistent BraveSmallCub (score 86)",
    "tier": "BOARD",
    "gems": 0
   },
   {
    "wallet": "2QrfK8gf3vBcFfuaCJbFxGk3w1JxwjamGE9aGwdQHFas",
-   "label": "consistent Thokani (score 83)",
+   "label": "consistent Thokani (score 85)",
    "tier": "BOARD",
    "gems": 0
   },
   {
    "wallet": "95TWoKkvv2z85EXBzd2z6NwbxH2f54AvwuCA9x3NoKep",
-   "label": "consistent Killua (score 82)",
-   "tier": "BOARD",
-   "gems": 0
-  },
-  {
-   "wallet": "D3zXQ9Sn5Xt46sDH2z5vxw2bMqA9yNzRSEv66q9h8XbC",
-   "label": "small-money winner MoonSunTwilight",
+   "label": "consistent Killua (score 85)",
    "tier": "BOARD",
    "gems": 0
   },
   {
    "wallet": "FuJpsC7wwrkH55VDP4nPSuCA4rJuBMSzW1H9JY84xpTC",
    "label": "small-money winner GrayGoodWaste",
-   "tier": "BOARD",
-   "gems": 0
-  },
-  {
-   "wallet": "7r7ehzyhwDYbffC3dDxpwb6Si1mf1K9g6XcaiBJZb3ne",
-   "label": "small-money winner TarZestCandle",
-   "tier": "BOARD",
-   "gems": 0
-  },
-  {
-   "wallet": "4pDvrvbiv9znnUdZ6MuBMq72693Fzr76P97kVpphmyBJ",
-   "label": "small-money winner aptshrimp19268",
-   "tier": "BOARD",
-   "gems": 0
-  },
-  {
-   "wallet": "CvfGoLSZnypkHvVDWSozJrBaZjSUh3CTVT4PwzzGqRtV",
-   "label": "small-money winner Coinmaster040",
-   "tier": "BOARD",
-   "gems": 0
-  },
-  {
-   "wallet": "41e7xPGrorcPDckwYq5mjosRHfnLRvdmmxjWGVx4J2ms",
-   "label": "small-money winner yonsmeth",
-   "tier": "BOARD",
-   "gems": 0
-  },
-  {
-   "wallet": "8RRLgVo4HPaQKTkks2GKTg5B115hVPtTtAN98fCfzTVZ",
-   "label": "small-money winner J3f3",
    "tier": "BOARD",
    "gems": 0
   }
