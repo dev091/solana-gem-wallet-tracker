@@ -1,5 +1,5 @@
 {
- "updated_at": 1796525508,
+ "updated_at": 1796585623,
  "mode": "holdings",
  "tracked": [
   {
@@ -34,7 +34,7 @@
   },
   {
    "wallet": "BQVz7fQ1WsQmSTMY3umdPEPPTm1sdcBcX9sP7o6kPRmB",
-   "label": "consistent limfork (score 110)",
+   "label": "consistent Limfork.eth (score 111)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -46,13 +46,19 @@
   },
   {
    "wallet": "2X4H5Y9C4Fy6Pf3wpq8Q4gMvLcWvfrrwDv2bdR8AAwQv",
-   "label": "consistent orange (score 96)",
+   "label": "consistent Orange (score 97)",
    "tier": "BOARD",
    "gems": 0
   },
   {
    "wallet": "387FRwow6MKDhSwuMULhKjqeXuxoBY4BbbaSntdk9LaH",
    "label": "consistent Shawty (score 88)",
+   "tier": "BOARD",
+   "gems": 0
+  },
+  {
+   "wallet": "J23qr98GjGJJqKq9CBEnyRhHbmkaVxtTJNNxKu597wsA",
+   "label": "consistent gr3g (score 87)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -69,8 +75,8 @@
    "gems": 0
   },
   {
-   "wallet": "J23qr98GjGJJqKq9CBEnyRhHbmkaVxtTJNNxKu597wsA",
-   "label": "consistent gr3g (score 86)",
+   "wallet": "95TWoKkvv2z85EXBzd2z6NwbxH2f54AvwuCA9x3NoKep",
+   "label": "consistent Killua (score 86)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -83,12 +89,6 @@
   {
    "wallet": "2QrfK8gf3vBcFfuaCJbFxGk3w1JxwjamGE9aGwdQHFas",
    "label": "consistent Thokani (score 85)",
-   "tier": "BOARD",
-   "gems": 0
-  },
-  {
-   "wallet": "95TWoKkvv2z85EXBzd2z6NwbxH2f54AvwuCA9x3NoKep",
-   "label": "consistent Killua (score 85)",
    "tier": "BOARD",
    "gems": 0
   },
