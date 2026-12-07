@@ -1,58 +1,76 @@
 {
- "updated_at": 1796607258,
+ "updated_at": 1796638946,
  "mode": "holdings",
  "tracked": [
   {
    "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
-   "label": "consistent decu (score 170)",
+   "label": "consistent decu (score 173)",
    "tier": "BOARD",
    "gems": 0
   },
   {
    "wallet": "ardinRsN1mNYVeoJWTBsWeYeXvuR9UUDGMsCDKpb6AT",
-   "label": "consistent trunoest (score 159)",
+   "label": "consistent trunoest (score 161)",
    "tier": "BOARD",
    "gems": 0
   },
   {
    "wallet": "EqiFgyNw6kgrmYstWyrP8VjKhka7XEmKTZzHSmwpr1Zb",
-   "label": "consistent ban (score 155)",
-   "tier": "BOARD",
-   "gems": 0
-  },
-  {
-   "wallet": "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM",
-   "label": "consistent schoen (score 114)",
+   "label": "consistent ban (score 157)",
    "tier": "BOARD",
    "gems": 0
   },
   {
    "wallet": "GeUnv1jmtviRbR7Gu1JnXSGkUMUgFVBHuEVQVpTaUX1W",
-   "label": "consistent Gladey (score 114)",
+   "label": "consistent Gladey (score 117)",
+   "tier": "BOARD",
+   "gems": 0
+  },
+  {
+   "wallet": "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM",
+   "label": "consistent Schoen (score 116)",
    "tier": "BOARD",
    "gems": 0
   },
   {
    "wallet": "BQVz7fQ1WsQmSTMY3umdPEPPTm1sdcBcX9sP7o6kPRmB",
-   "label": "consistent Limfork.eth (score 112)",
+   "label": "consistent Limfork.eth (score 114)",
    "tier": "BOARD",
    "gems": 0
   },
   {
    "wallet": "3VUNtVtjjx5ckUojT7UocJ5fbuAJRsNUXNfTBnPte9vC",
-   "label": "consistent buddhaaaaa (score 104)",
+   "label": "consistent buddhaaaaa (score 106)",
    "tier": "BOARD",
    "gems": 0
   },
   {
    "wallet": "2X4H5Y9C4Fy6Pf3wpq8Q4gMvLcWvfrrwDv2bdR8AAwQv",
-   "label": "consistent Orange (score 97)",
+   "label": "consistent Orange (score 98)",
+   "tier": "BOARD",
+   "gems": 0
+  },
+  {
+   "wallet": "95TWoKkvv2z85EXBzd2z6NwbxH2f54AvwuCA9x3NoKep",
+   "label": "consistent Killua (score 90)",
    "tier": "BOARD",
    "gems": 0
   },
   {
    "wallet": "387FRwow6MKDhSwuMULhKjqeXuxoBY4BbbaSntdk9LaH",
-   "label": "consistent Shawty (score 88)",
+   "label": "consistent Shawty (score 89)",
+   "tier": "BOARD",
+   "gems": 0
+  },
+  {
+   "wallet": "J23qr98GjGJJqKq9CBEnyRhHbmkaVxtTJNNxKu597wsA",
+   "label": "consistent gr3gg (score 88)",
+   "tier": "BOARD",
+   "gems": 0
+  },
+  {
+   "wallet": "F9zT1F46HAoPanR4NC1Yw7TyP8Z9tCavTe48mrzK7aN4",
+   "label": "consistent BraveSmallCub (score 88)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -63,32 +81,14 @@
    "gems": 0
   },
   {
-   "wallet": "J23qr98GjGJJqKq9CBEnyRhHbmkaVxtTJNNxKu597wsA",
-   "label": "consistent gr3gg (score 87)",
-   "tier": "BOARD",
-   "gems": 0
-  },
-  {
    "wallet": "EeXvxkcGqMDZeTaVeawzxm9mbzZwqDUMmfG3bF7uzumH",
    "label": "consistent milito (score 87)",
    "tier": "BOARD",
    "gems": 0
   },
   {
-   "wallet": "95TWoKkvv2z85EXBzd2z6NwbxH2f54AvwuCA9x3NoKep",
-   "label": "consistent Killua (score 86)",
-   "tier": "BOARD",
-   "gems": 0
-  },
-  {
-   "wallet": "F9zT1F46HAoPanR4NC1Yw7TyP8Z9tCavTe48mrzK7aN4",
-   "label": "consistent BraveSmallCub (score 86)",
-   "tier": "BOARD",
-   "gems": 0
-  },
-  {
    "wallet": "2QrfK8gf3vBcFfuaCJbFxGk3w1JxwjamGE9aGwdQHFas",
-   "label": "consistent Thokani (score 85)",
+   "label": "consistent Thokani (score 86)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -105,8 +105,8 @@
    "gems": 0
   },
   {
-   "wallet": "nhBcjguS1y6RYMjkec89q9EBwyyUvX7U2Lozg68zXWF",
-   "label": "small-money winner GlossyMicaSeal",
+   "wallet": "BeBhcanaM6AaosmrLEnpRPwBkr59mVuFjgFfw1XSYQMr",
+   "label": "small-money winner burgesa",
    "tier": "BOARD",
    "gems": 0
   },
@@ -124,6 +124,156 @@
   }
  ],
  "events": [
+  {
+   "ts": 1796638942,
+   "wallet": "F9zT1F46HAoPanR4NC1Yw7TyP8Z9tCavTe48mrzK7aN4",
+   "label": "consistent BraveSmallCub (score 88)",
+   "tier": "BOARD",
+   "gems": 0,
+   "side": "sell",
+   "mint": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+   "tokens": 0.0006486,
+   "usd": 31.09,
+   "symbol": "WBTC",
+   "price": 47933.067,
+   "market_cap": 184987891.0,
+   "liquidity": 1319632.02
+  },
+  {
+   "ts": 1796638942,
+   "wallet": "J23qr98GjGJJqKq9CBEnyRhHbmkaVxtTJNNxKu597wsA",
+   "label": "consistent gr3gg (score 88)",
+   "tier": "BOARD",
+   "gems": 0,
+   "side": "buy",
+   "mint": "A48KeWUuiDSdRQBqAFssgyYATDuBv7cer54V2JSDpump",
+   "tokens": 12268672.306844,
+   "usd": 2332.27,
+   "symbol": "CALLOOOR",
+   "price": 0.0001901,
+   "market_cap": 185391.0,
+   "liquidity": 45283.21
+  },
+  {
+   "ts": 1796638941,
+   "wallet": "95TWoKkvv2z85EXBzd2z6NwbxH2f54AvwuCA9x3NoKep",
+   "label": "consistent Killua (score 90)",
+   "tier": "BOARD",
+   "gems": 0,
+   "side": "buy",
+   "mint": "8NCVy1vpbu5TqyUGKXAK1rJfi8qDjZg9QAc15iuLERY",
+   "tokens": 10000000.0,
+   "usd": 102300.0,
+   "symbol": "XMAS",
+   "price": 0.01023,
+   "market_cap": 10233379.0,
+   "liquidity": 3392799.74
+  },
+  {
+   "ts": 1796638941,
+   "wallet": "3VUNtVtjjx5ckUojT7UocJ5fbuAJRsNUXNfTBnPte9vC",
+   "label": "consistent buddhaaaaa (score 106)",
+   "tier": "BOARD",
+   "gems": 0,
+   "side": "sell",
+   "mint": "KsQRbt69tXBNTTrtHs9FXNVtePdMkfg6i7ijgvfpump",
+   "tokens": 37809317.075458,
+   "usd": 176.68,
+   "symbol": "POE2",
+   "price": 4.673e-06,
+   "market_cap": 4673.97,
+   "liquidity": null
+  },
+  {
+   "ts": 1796638940,
+   "wallet": "BQVz7fQ1WsQmSTMY3umdPEPPTm1sdcBcX9sP7o6kPRmB",
+   "label": "consistent Limfork.eth (score 114)",
+   "tier": "BOARD",
+   "gems": 0,
+   "side": "buy",
+   "mint": "8NCVy1vpbu5TqyUGKXAK1rJfi8qDjZg9QAc15iuLERY",
+   "tokens": 2000000.0,
+   "usd": 20460.0,
+   "symbol": "XMAS",
+   "price": 0.01023,
+   "market_cap": 10233379.0,
+   "liquidity": 3392799.74
+  },
+  {
+   "ts": 1796638940,
+   "wallet": "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM",
+   "label": "consistent Schoen (score 116)",
+   "tier": "BOARD",
+   "gems": 0,
+   "side": "sell",
+   "mint": "CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH",
+   "tokens": 10277194.150953,
+   "usd": 1993.78,
+   "symbol": "BITCOINER",
+   "price": 0.000194,
+   "market_cap": 193735.0,
+   "liquidity": 40340.75
+  },
+  {
+   "ts": 1796638940,
+   "wallet": "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM",
+   "label": "consistent Schoen (score 116)",
+   "tier": "BOARD",
+   "gems": 0,
+   "side": "buy",
+   "mint": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+   "tokens": 0.00543104,
+   "usd": 260.33,
+   "symbol": "WBTC",
+   "price": 47933.067,
+   "market_cap": 184987891.0,
+   "liquidity": 1319632.02
+  },
+  {
+   "ts": 1796638939,
+   "wallet": "EqiFgyNw6kgrmYstWyrP8VjKhka7XEmKTZzHSmwpr1Zb",
+   "label": "consistent ban (score 157)",
+   "tier": "BOARD",
+   "gems": 0,
+   "side": "buy",
+   "mint": "8NCVy1vpbu5TqyUGKXAK1rJfi8qDjZg9QAc15iuLERY",
+   "tokens": 4500000.0,
+   "usd": 46035.0,
+   "symbol": "XMAS",
+   "price": 0.01023,
+   "market_cap": 10233379.0,
+   "liquidity": 3392799.74
+  },
+  {
+   "ts": 1796638939,
+   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
+   "label": "consistent decu (score 173)",
+   "tier": "BOARD",
+   "gems": 0,
+   "side": "buy",
+   "mint": "HDyy6mUTmpCjufe7vnodPNFBrZaxfDkfqKoZZkq6SjL8",
+   "tokens": 3008081.889445,
+   "usd": 156.09,
+   "symbol": "UNKNOWN",
+   "price": 5.189e-05,
+   "market_cap": 51897.0,
+   "liquidity": 26910.6
+  },
+  {
+   "ts": 1796638939,
+   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
+   "label": "consistent decu (score 173)",
+   "tier": "BOARD",
+   "gems": 0,
+   "side": "buy",
+   "mint": "GqQsEpG3vWhSjbLycjprPrHUNntyHX6ZLc6AFwULCd16",
+   "tokens": 3348780.62945,
+   "usd": 177.28,
+   "symbol": "UNKNOWN",
+   "price": 5.294e-05,
+   "market_cap": 52950.0,
+   "liquidity": 27033.43
+  },
   {
    "ts": 1796606792,
    "wallet": "2QrfK8gf3vBcFfuaCJbFxGk3w1JxwjamGE9aGwdQHFas",
@@ -4473,156 +4623,6 @@
    "price": 0.0007402,
    "market_cap": 740232.0,
    "liquidity": 160712.93
-  },
-  {
-   "ts": 1794326911,
-   "wallet": "EqiFgyNw6kgrmYstWyrP8VjKhka7XEmKTZzHSmwpr1Zb",
-   "label": "consistent ban (score 97)",
-   "tier": "BOARD",
-   "gems": 0,
-   "side": "sell",
-   "mint": "64ESNzkfAqnqH83gJncHRw1pgVKnGhA87eS4UHgZpump",
-   "tokens": 4863742.952967,
-   "usd": 56.84,
-   "symbol": "Bufo",
-   "price": 1.1685983292538305e-05,
-   "market_cap": null,
-   "liquidity": null
-  },
-  {
-   "ts": 1794326910,
-   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
-   "label": "consistent decu (score 110)",
-   "tier": "BOARD",
-   "gems": 0,
-   "side": "buy",
-   "mint": "FVgejmouVgo5yMUEjrBebJ8TExqvUbg6LRmzCtAZG4AS",
-   "tokens": 31625118.661565,
-   "usd": 1007.89,
-   "symbol": "UNKNOWN",
-   "price": 3.187e-05,
-   "market_cap": 31878.0,
-   "liquidity": 24297.29
-  },
-  {
-   "ts": 1794326910,
-   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
-   "label": "consistent decu (score 110)",
-   "tier": "BOARD",
-   "gems": 0,
-   "side": "buy",
-   "mint": "6BhN4aAtp18swu9eQ1NXDjLEj1DFNc5iCqHVw5vugmoa",
-   "tokens": 28484140.631528,
-   "usd": 913.2,
-   "symbol": "UNKNOWN",
-   "price": 3.206e-05,
-   "market_cap": 32068.0,
-   "liquidity": 24251.32
-  },
-  {
-   "ts": 1794326910,
-   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
-   "label": "consistent decu (score 110)",
-   "tier": "BOARD",
-   "gems": 0,
-   "side": "buy",
-   "mint": "Ath6CC7fsHH8HMgCxpSfCv9SQnx6qFNU7Hx1bt6KQJMc",
-   "tokens": 28562890.566226,
-   "usd": 939.43,
-   "symbol": "UNKNOWN",
-   "price": 3.289e-05,
-   "market_cap": 32897.0,
-   "liquidity": 24741.72
-  },
-  {
-   "ts": 1794326910,
-   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
-   "label": "consistent decu (score 110)",
-   "tier": "BOARD",
-   "gems": 0,
-   "side": "buy",
-   "mint": "ARezzhMzF8wth7UnNXAL77WBc4W9SvNS5VBzrAfREN9S",
-   "tokens": 31651512.509517,
-   "usd": 1012.85,
-   "symbol": "UNKNOWN",
-   "price": 3.2e-05,
-   "market_cap": 32007.0,
-   "liquidity": 24217.9
-  },
-  {
-   "ts": 1794326910,
-   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
-   "label": "consistent decu (score 110)",
-   "tier": "BOARD",
-   "gems": 0,
-   "side": "buy",
-   "mint": "689goG84bbjfTuPgHhd9BFTRG5jhQeQf5C3Nihawyrye",
-   "tokens": 25692716.300058,
-   "usd": 827.31,
-   "symbol": "UNKNOWN",
-   "price": 3.22e-05,
-   "market_cap": 32202.0,
-   "liquidity": 24459.88
-  },
-  {
-   "ts": 1794326910,
-   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
-   "label": "consistent decu (score 110)",
-   "tier": "BOARD",
-   "gems": 0,
-   "side": "buy",
-   "mint": "CDrHjEfQDxFxsR73seU7moA8krLH5yghVEVtEmTwGNDJ",
-   "tokens": 29309211.454557,
-   "usd": 991.82,
-   "symbol": "UNKNOWN",
-   "price": 3.384e-05,
-   "market_cap": 33848.0,
-   "liquidity": 24941.41
-  },
-  {
-   "ts": 1794326910,
-   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
-   "label": "consistent decu (score 110)",
-   "tier": "BOARD",
-   "gems": 0,
-   "side": "buy",
-   "mint": "D8xqp4bzg8z7EMg2zwtSzq4jojKxMDQvt6qiHzaWVCJE",
-   "tokens": 29377488.34133,
-   "usd": 919.81,
-   "symbol": "UNKNOWN",
-   "price": 3.131e-05,
-   "market_cap": 31311.0,
-   "liquidity": 23956.15
-  },
-  {
-   "ts": 1794296724,
-   "wallet": "2QrfK8gf3vBcFfuaCJbFxGk3w1JxwjamGE9aGwdQHFas",
-   "label": "consistent Thokani (score 66)",
-   "tier": "BOARD",
-   "gems": 0,
-   "side": "sell",
-   "mint": "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC",
-   "tokens": 15952158.841987,
-   "usd": 1692.52,
-   "symbol": "SKYNET",
-   "price": 0.0001061,
-   "market_cap": 106125.0,
-   "liquidity": 31894.51
-  },
-  {
-   "ts": 1794296724,
-   "wallet": "2X4H5Y9C4Fy6Pf3wpq8Q4gMvLcWvfrrwDv2bdR8AAwQv",
-   "label": "consistent Orange (score 67)",
-   "tier": "BOARD",
-   "gems": 0,
-   "side": "sell",
-   "mint": "FT6bnAW3LrEeDVAJtvWJSPK6XNJ4M4RRiApV4fbar6ea",
-   "tokens": 6028971.177140914,
-   "usd": 535.43,
-   "symbol": "MEME",
-   "price": 8.881e-05,
-   "market_cap": 100189.0,
-   "liquidity": 30004.44
   }
  ],
  "consensus": [
@@ -4633,7 +4633,7 @@
     "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM",
     "F9zT1F46HAoPanR4NC1Yw7TyP8Z9tCavTe48mrzK7aN4"
    ],
-   "last_ts": 1796606792
+   "last_ts": 1796638940
   },
   {
    "mint": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
@@ -4643,6 +4643,16 @@
     "F9zT1F46HAoPanR4NC1Yw7TyP8Z9tCavTe48mrzK7aN4"
    ],
    "last_ts": 1796606792
+  },
+  {
+   "mint": "8NCVy1vpbu5TqyUGKXAK1rJfi8qDjZg9QAc15iuLERY",
+   "symbol": "XMAS",
+   "wallets": [
+    "95TWoKkvv2z85EXBzd2z6NwbxH2f54AvwuCA9x3NoKep",
+    "BQVz7fQ1WsQmSTMY3umdPEPPTm1sdcBcX9sP7o6kPRmB",
+    "EqiFgyNw6kgrmYstWyrP8VjKhka7XEmKTZzHSmwpr1Zb"
+   ],
+   "last_ts": 1796638941
   }
  ]
 }
