@@ -1,5 +1,5 @@
 window.GEM_WALLETS = {
- "generated_at": 1796650233,
+ "generated_at": 1796743967,
  "provider": "rpc",
  "criteria": {
   "entry_min_usd": 100.0,
@@ -21,7 +21,7 @@ window.GEM_WALLETS = {
   },
   "pump-board": {
    "ok": true,
-   "wallets": 28
+   "wallets": 23
   },
   "kolscan": {
    "ok": true,
@@ -50,7 +50,7 @@ window.GEM_WALLETS = {
   "verified-early": {
    "ok": true,
    "wallets": 6,
-   "coins": 23
+   "coins": 24
   },
   "pump-gems": {
    "ok": false,
@@ -58,10 +58,10 @@ window.GEM_WALLETS = {
   }
  },
  "counts": {
-  "scanned": 140,
+  "scanned": 134,
   "strict": 0,
   "gem_hunter": 0,
-  "rejected": 140,
+  "rejected": 134,
   "error": 0
  },
  "wallets": [
@@ -91,7 +91,7 @@ window.GEM_WALLETS = {
     "gem_profit_usd": 63703.59,
     "hit_rate": 0.008,
     "unverified": 90,
-    "tx_count": 1548
+    "tx_count": 1552
    },
    "reasons": [
     "1 winning trade(s) (5x+ on verified coins); needs 5",
@@ -100,7 +100,7 @@ window.GEM_WALLETS = {
    ],
    "flags": [],
    "notes": [
-    "1238 trade(s) placed through the Fomo app"
+    "1239 trade(s) placed through the Fomo app"
    ],
    "data_source": "helius",
    "gems": [
@@ -142,7 +142,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "6mKrM1kb4jcZeBCo5596nWkM4JrERxkWsj7i157kpump",
-     "symbol": "NMS",
+     "symbol": "",
      "cost_usd": 3000.0,
      "proceeds_usd": 3232.73,
      "value_usd": 0.0,
@@ -152,7 +152,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1792954750,
      "last_trade_ts": 1792955248,
-     "launched_ts": 1792954328,
+     "launched_ts": null,
      "first_buy_sig": "iWiapmnLowCzc8oViSWLiYhXyw7VfwqNzsrtmfBasGY3JS8Tu13pBLSVZBFR1qhnBcFar3jK2uAUizdpzABYLeU",
      "verified": false,
      "flags": []
@@ -261,7 +261,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "DUZN7M6ezXez9UVrou4N8UEGRkwnbWmXqqZgEKiZCrnN",
-     "symbol": "",
+     "symbol": "MARKET",
      "cost_usd": 6000.0,
      "proceeds_usd": 2254.22,
      "value_usd": 0.0,
@@ -271,7 +271,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1788274724,
      "last_trade_ts": 1788282122,
-     "launched_ts": null,
+     "launched_ts": 1788274476,
      "first_buy_sig": "QPeHHaq4wVeXEzG1yNW8siGq1N6rhZD46ZffxwmfsAsrQLqyngwDvjsNh4Zor6bXueFp4ucTSRS2bvHvKqhNb7T",
      "verified": false,
      "flags": []
@@ -567,7 +567,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "Ddi2j3nWfN7meq4jBZUD1VC8QGUe1sNqrQUNxxXwpump",
-     "symbol": "",
+     "symbol": "AssetFunds",
      "cost_usd": 3328.3,
      "proceeds_usd": 3577.19,
      "value_usd": 0.0,
@@ -577,7 +577,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1782226813,
      "last_trade_ts": 1782227703,
-     "launched_ts": null,
+     "launched_ts": 1782225515,
      "first_buy_sig": "36Zx1V9K63JWoLC4shcv8iJazb7GcMF8D4kTdaPiPGVZab2FGqjPYBXdhwVg9Kows5V56ZF7yeug5nXMhpdhptbM",
      "verified": false,
      "flags": []
@@ -618,7 +618,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "2dJniDEAGCG7zWKseCkyrML3W23WLjDf1CGxpNv3pump",
-     "symbol": "TURTLE",
+     "symbol": "",
      "cost_usd": 2000.0,
      "proceeds_usd": 1943.28,
      "value_usd": 0.0,
@@ -628,7 +628,7 @@ window.GEM_WALLETS = {
      "sells": 2,
      "first_buy_ts": 1781458236,
      "last_trade_ts": 1781458303,
-     "launched_ts": 1781366126,
+     "launched_ts": null,
      "first_buy_sig": "3yVNkySxwwNP9jaGhnErjpGtoP3rhu9fQJTLPPxJtnjbrvkKDbTwN4Kp6d5qDaQweGSJWL3Aa3ceHGF2utSKZnn9",
      "verified": false,
      "flags": []
@@ -669,7 +669,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "HfAFNsnjmbWMMRkwNeUUoHJ8V6UnUGFzkpu3Seajpump",
-     "symbol": "",
+     "symbol": "HENRY",
      "cost_usd": 6000.0,
      "proceeds_usd": 5746.75,
      "value_usd": 0.0,
@@ -679,7 +679,7 @@ window.GEM_WALLETS = {
      "sells": 4,
      "first_buy_ts": 1780408677,
      "last_trade_ts": 1780424182,
-     "launched_ts": null,
+     "launched_ts": 1779264325,
      "first_buy_sig": "2WqLWmH4P3fpKmkqRMR3MrFx58kmXPgthn7JzhqF9Lcx3JN6voYTyQ7Y5XPgmdPqd5vS8VtroDRCdrJDYtJXpkgF",
      "verified": false,
      "flags": []
@@ -873,7 +873,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "4ZEzC3aX7yLv8VEBiuoT6PgEMPEoxGB7WS3Qt3iPpump",
-     "symbol": "",
+     "symbol": "AGI",
      "cost_usd": 3000.0,
      "proceeds_usd": 3304.95,
      "value_usd": 0.0,
@@ -883,7 +883,7 @@ window.GEM_WALLETS = {
      "sells": 2,
      "first_buy_ts": 1778355268,
      "last_trade_ts": 1778355956,
-     "launched_ts": null,
+     "launched_ts": 1778354315,
      "first_buy_sig": "2RsUBcJ7Y82hygZb35ehd1m1zX43WSDgcVMXGjQCKZQManPVwRiphD98EJFC2BEHyUNcfTxdN76pm87ktNeAA3Dk",
      "verified": false,
      "flags": []
@@ -1009,7 +1009,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "4y1gkKzCb4qAiH8pH8ft2xvezf6sazurmYDajWXwpump",
-     "symbol": "",
+     "symbol": "CREATURES",
      "cost_usd": 9000.0,
      "proceeds_usd": 3903.23,
      "value_usd": 0.0,
@@ -1019,7 +1019,7 @@ window.GEM_WALLETS = {
      "sells": 2,
      "first_buy_ts": 1777412250,
      "last_trade_ts": 1777412747,
-     "launched_ts": null,
+     "launched_ts": 1777361838,
      "first_buy_sig": "8tp2ECt8Za6LMUpyqvJEvxo361bBvonVsmZPofDxjtMrCsseSAaLck1hip7jdZKQxmjEQcQrR5y9fPKzC4EiKd7",
      "verified": false,
      "flags": []
@@ -1077,7 +1077,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "CJUrENDAuSm4FxxziUgftnUJqqXjm4VL1zhJgwXupump",
-     "symbol": "HENRY",
+     "symbol": "",
      "cost_usd": 1000.0,
      "proceeds_usd": 2272.99,
      "value_usd": 0.0,
@@ -1087,7 +1087,7 @@ window.GEM_WALLETS = {
      "sells": 5,
      "first_buy_ts": 1777174440,
      "last_trade_ts": 1777180128,
-     "launched_ts": 1777173480,
+     "launched_ts": null,
      "first_buy_sig": "2hzo2cgy5SacU5C7VkJ1CLzQzjvmibxY1tnK2pSeYHjAnyyx8gbFvvyegcXuhCeqdmQPE8bbfxn3KX7jQ9Maqmi1",
      "verified": false,
      "flags": []
@@ -1330,7 +1330,7 @@ window.GEM_WALLETS = {
      "symbol": "LOOKSMAX",
      "cost_usd": 5.0,
      "proceeds_usd": 0.0,
-     "value_usd": 0.25,
+     "value_usd": 0.23,
      "profit_usd": -5.0,
      "multiple": 0.05,
      "buys": 1,
@@ -1497,7 +1497,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "DZchfuc2Jom3m6zovzFNTREH4Tm4zx6mAavHCDLbpump",
-     "symbol": "ICM",
+     "symbol": "",
      "cost_usd": 8000.0,
      "proceeds_usd": 104.08,
      "value_usd": 0.0,
@@ -1507,24 +1507,24 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1786028545,
      "last_trade_ts": 1786560154,
-     "launched_ts": 1786025870,
+     "launched_ts": null,
      "first_buy_sig": "26qLZE8ARukSsdqcAnLu6qgaq26HMCBi6A3avfvVY6tWPVDnXn1qpXbjBaSEmarbm5bDmLd2brx1qs97CCuyQhjC",
      "verified": false,
      "flags": []
     },
     {
      "mint": "EPKPcUPmhcDfpRq1LtN46FuysHo49D5Q6W2L2oPmpump",
-     "symbol": "SUB",
+     "symbol": "",
      "cost_usd": 6500.0,
      "proceeds_usd": 0.0,
-     "value_usd": 46.83,
+     "value_usd": 46.86,
      "profit_usd": -6500.0,
      "multiple": 0.01,
      "buys": 2,
      "sells": 0,
      "first_buy_ts": 1784427353,
      "last_trade_ts": 1784431546,
-     "launched_ts": 1784409599,
+     "launched_ts": null,
      "first_buy_sig": "4aPqMVSWLkvrfsgDWZ4CRmndFm5Ri95RKiUvkgbcQBCzTCZ8ckXSktj3c7gyxRVK7gWf19wHqz4HrUiswZqGJPwV",
      "verified": false,
      "flags": []
@@ -1565,7 +1565,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "8NGpdSE1tZqUrvpUVqsn5Revncc6yUafk8mnAyK9fNCE",
-     "symbol": "",
+     "symbol": "Chud",
      "cost_usd": 4000.0,
      "proceeds_usd": 1084.62,
      "value_usd": 0.0,
@@ -1575,14 +1575,14 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1783296041,
      "last_trade_ts": 1784426846,
-     "launched_ts": null,
+     "launched_ts": 1782994399,
      "first_buy_sig": "5xWGo6ffLQ6ytUFWXkM1RmaJrFniRvfa5NHL8iJNb897uRfXzQ9g2YWwNqL3N5jmNcPxXsn7oNhaD8FMi2dofj5k",
      "verified": false,
      "flags": []
     },
     {
      "mint": "42AkFX59LK7bR974qZc7N5RcnikxrffFPQ4PQVympump",
-     "symbol": "",
+     "symbol": "ONBOARD",
      "cost_usd": 1100.0,
      "proceeds_usd": 102.01,
      "value_usd": 0.0,
@@ -1592,7 +1592,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1782778630,
      "last_trade_ts": 1786600407,
-     "launched_ts": null,
+     "launched_ts": 1782686814,
      "first_buy_sig": "3XP7j42zF44KkwF9G8FFBwy6BgQAANWgATbiFdPG3652ijfWcUKd8TYRJWX4r8uHYUfzbwRS29bYTrcoVKa6g1eR",
      "verified": false,
      "flags": []
@@ -1667,7 +1667,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "Ctv6tiNS9f5KpajmqPwDo2We2J7zVfZ1A3ufHLeLpump",
-     "symbol": "KSTR",
+     "symbol": "",
      "cost_usd": 1600.0,
      "proceeds_usd": 44.1,
      "value_usd": 0.0,
@@ -1677,14 +1677,14 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1781809870,
      "last_trade_ts": 1786560167,
-     "launched_ts": 1781808736,
+     "launched_ts": null,
      "first_buy_sig": "2zieXsfLP9rUQTVy1rzxJaQPBKR5zXmyAVY6nm79mj3t7Waa3SqfFG1ssah4BcDJEShRyqyvzXVaVgQSeV6Esnsf",
      "verified": false,
      "flags": []
     },
     {
      "mint": "HfAFNsnjmbWMMRkwNeUUoHJ8V6UnUGFzkpu3Seajpump",
-     "symbol": "",
+     "symbol": "HENRY",
      "cost_usd": 18000.0,
      "proceeds_usd": 12971.6,
      "value_usd": 0.0,
@@ -1694,14 +1694,14 @@ window.GEM_WALLETS = {
      "sells": 5,
      "first_buy_ts": 1780166783,
      "last_trade_ts": 1781883115,
-     "launched_ts": null,
+     "launched_ts": 1779264325,
      "first_buy_sig": "7pdf1HjyDrNo2HvHYhwmuScqfKZn35zCUFaepPw77hsxkKTQq3cd5D1iVgRjYPcPpStj8XH18z62jHqcVXBxu6d",
      "verified": false,
      "flags": []
     },
     {
      "mint": "B428P1rqok8L3yfCUEV75oZ5c4au2EDrhfQmXibXpump",
-     "symbol": "Hypergamy",
+     "symbol": "",
      "cost_usd": 750.0,
      "proceeds_usd": 554.78,
      "value_usd": 0.0,
@@ -1711,14 +1711,14 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1780153874,
      "last_trade_ts": 1780155703,
-     "launched_ts": 1780153776,
+     "launched_ts": null,
      "first_buy_sig": "sMX8CCbGfrh378mXBimNQs7cPTK669R99o5t1vye6W8TndDityrJCXWXhd3BL4gyGMYhRzwR2SBERqJnk8JpVER",
      "verified": false,
      "flags": []
     },
     {
      "mint": "9XWWHExgN4yvyLRskzzfcr5AcBaqQ6UtwcDSVpUBsoar",
-     "symbol": "CPT",
+     "symbol": "",
      "cost_usd": 10000.0,
      "proceeds_usd": 7908.73,
      "value_usd": 0.0,
@@ -1728,7 +1728,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1779455956,
      "last_trade_ts": 1779466279,
-     "launched_ts": 1762459735,
+     "launched_ts": null,
      "first_buy_sig": "BPNnetySUtLSKVfHcQcs3pyipYne6muCYM9paKRD5wHsMurpbqq9xRh11vw8MkER9Vn3RL7RMk3SzpNzyWVaQw9",
      "verified": true,
      "flags": []
@@ -1888,7 +1888,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "FZWDFWR4HiHmhJEL2isENeCsuVhNKkEjAWdGqofVpump",
-     "symbol": "SH",
+     "symbol": "",
      "cost_usd": 1500.0,
      "proceeds_usd": 26.89,
      "value_usd": 0.0,
@@ -1898,7 +1898,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1778202720,
      "last_trade_ts": 1779121060,
-     "launched_ts": 1778189742,
+     "launched_ts": null,
      "first_buy_sig": "43jG7ZHmnWhbC4iFpKm9igzRaasqgXUwDAG9vqZagZiFG2V4jW9844L47eMdLzLuXkqeH2StHThpLQMf9pCTc8Kz",
      "verified": false,
      "flags": []
@@ -1939,7 +1939,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "EJE1e8eZPbebxN4DgoFRtyMDjzuVEASFdosDY6Vmpump",
-     "symbol": "",
+     "symbol": "NIGGAHOUSE",
      "cost_usd": 800.0,
      "proceeds_usd": 477.81,
      "value_usd": 0.0,
@@ -1949,7 +1949,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1777520037,
      "last_trade_ts": 1778163998,
-     "launched_ts": null,
+     "launched_ts": 1777487782,
      "first_buy_sig": "z59pMrnGea8JBHERjEn2e3X91nbkkfbGKrr5zYTRDrE3SBdtLZvQaLv1EPZCnLXpH9BsTmUDAuvLpuAzqJFJmUF",
      "verified": false,
      "flags": []
@@ -2109,7 +2109,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "38WpEwBXZykbwDtdSnvL6KboowyQUXdAb5MQHBHupump",
-     "symbol": "",
+     "symbol": "MONDAY",
      "cost_usd": 2400.0,
      "proceeds_usd": 84.84,
      "value_usd": 0.0,
@@ -2119,7 +2119,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1774831070,
      "last_trade_ts": 1775750384,
-     "launched_ts": null,
+     "launched_ts": 1774515056,
      "first_buy_sig": "2vziwYrgxZqcoam1H4nSDnDBhJXm9DA2x9Ewyjd9EJV5aYWsLevYHnHwxCRj33VwakoQqzagD3v6gT3dNK7whQZr",
      "verified": false,
      "flags": []
@@ -2143,7 +2143,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "7phbaH6UeyFJmjdPoyiaQAHX3B1gRtnCVZL7HZNtbonk",
-     "symbol": "",
+     "symbol": "zazu",
      "cost_usd": 1500.0,
      "proceeds_usd": 1089.41,
      "value_usd": 0.0,
@@ -2153,7 +2153,7 @@ window.GEM_WALLETS = {
      "sells": 3,
      "first_buy_ts": 1774231525,
      "last_trade_ts": 1775750369,
-     "launched_ts": null,
+     "launched_ts": 1774054668,
      "first_buy_sig": "Ksb5mUo51KCbi5tJ5eC3vXkLCGssCN3aquxfGo4s4a7u7TER4qMoNbeq7Y7piqBXmp3vjUFxNh2yH2gJYCY1WDq",
      "verified": false,
      "flags": []
@@ -2204,7 +2204,7 @@ window.GEM_WALLETS = {
      "sells": 0,
      "first_buy_ts": 1769738111,
      "last_trade_ts": 1769738111,
-     "launched_ts": 1731014840,
+     "launched_ts": 1749212868,
      "first_buy_sig": "4b9rsRnMudWxXpbQ1h84oDnCCGo96Eh9aYrjTQtUsUqVLCWYR37XTUL1VhWHfp7B6EooQ9pWwAeGRye4yZE4E5cm",
      "verified": true,
      "flags": []
@@ -2477,7 +2477,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "DWws9WuUHTT7cZdGyR4RQbkSDknUyKKtEmcEU5Zfpump",
-     "symbol": "",
+     "symbol": "memefi",
      "cost_usd": 375.0,
      "proceeds_usd": 399.64,
      "value_usd": 0.0,
@@ -2487,7 +2487,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1788627124,
      "last_trade_ts": 1788627326,
-     "launched_ts": null,
+     "launched_ts": 1788620391,
      "first_buy_sig": "4pbrdeZaCL5PzC57NWLTV42agRfKWMddeuHwhf9Ura21eWeDBzJQpKykojpSpDutC8kTuFGGQQHDcH3jSMDumKBc",
      "verified": false,
      "flags": []
@@ -2953,7 +2953,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "CE2Mfjg46daZVQHmc3iVLnVDFKQyQe5zwLB9Zmrppump",
-     "symbol": "",
+     "symbol": "bunbun",
      "cost_usd": 400.0,
      "proceeds_usd": 331.69,
      "value_usd": 0.0,
@@ -2963,7 +2963,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1775060651,
      "last_trade_ts": 1775063770,
-     "launched_ts": null,
+     "launched_ts": 1775058019,
      "first_buy_sig": "2H4bFPiXWyYHdyUHsQuSjHKeyY1xCdxpuvfYqknBB9b8JUsX53tgXpBpxCiMjECkeUMMvF8qBTUuuaysxwEKXJWU",
      "verified": false,
      "flags": []
@@ -3123,7 +3123,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "217dt9idH1Q9UXT8rjpknnyFggizXUVD2r5EZNjopump",
-     "symbol": "AICOIN",
+     "symbol": "",
      "cost_usd": 747.14,
      "proceeds_usd": 610.81,
      "value_usd": 0.0,
@@ -3133,7 +3133,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1772783141,
      "last_trade_ts": 1772785078,
-     "launched_ts": 1772756773,
+     "launched_ts": null,
      "first_buy_sig": "Cf2gD7hRicKzyhq28XXfernEHsw4nr2gEWGnZsPq8K8GNJUmb3hc5KavAsJKXNnSkwNJdc6qcqwFkYNPPE6GgQL",
      "verified": false,
      "flags": []
@@ -3293,7 +3293,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "CFB4Ff7W87uN9Gf2DSj63L7prZycJvzQeg1MbGxwBcqC",
-     "symbol": "BLOWFISH",
+     "symbol": "",
      "cost_usd": 500.0,
      "proceeds_usd": 410.05,
      "value_usd": 0.0,
@@ -3303,7 +3303,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1770474132,
      "last_trade_ts": 1770475226,
-     "launched_ts": 1770235102,
+     "launched_ts": null,
      "first_buy_sig": "2B6x6fDkCQ7NgQFTa4Y4gDU4puNMozYZ34WrmWiZ7k8VJc1WehMY9iPcsFrQsSy5xVz3qCGWotL5n7oEyJjTszzh",
      "verified": false,
      "flags": []
@@ -3336,7 +3336,7 @@ window.GEM_WALLETS = {
     "gem_profit_usd": 34907.01,
     "hit_rate": 0.015,
     "unverified": 37,
-    "tx_count": 1040
+    "tx_count": 1044
    },
    "reasons": [
     "1 winning trade(s) (5x+ on verified coins); needs 5",
@@ -3506,7 +3506,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "8VEM1Yc4JPFqVwsTcoBKiqAmsUD7xEzCLuDZWXccZGPN",
-     "symbol": "Geeg",
+     "symbol": "",
      "cost_usd": 100.0,
      "proceeds_usd": 554.43,
      "value_usd": 0.0,
@@ -3516,7 +3516,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1786062158,
      "last_trade_ts": 1787601659,
-     "launched_ts": 1783915086,
+     "launched_ts": null,
      "first_buy_sig": "63di2phdbNmQPpQnXfSDxf1aNi2WM6JATmUc3EMo4vtrGtZgvF3xi8uLZHyDEvdmbVesNh9GcmRo6oQg1Xugauve",
      "verified": false,
      "flags": []
@@ -3652,14 +3652,14 @@ window.GEM_WALLETS = {
      "sells": 4,
      "first_buy_ts": 1783114758,
      "last_trade_ts": 1783456288,
-     "launched_ts": 1730125547,
+     "launched_ts": 1730159833,
      "first_buy_sig": "2PbpftY9zey8dmbxEJTJ7D6ur1MK8xDbjZMQAmGbZi2dHUUdZoBkgkQarWj3FwyYuKhCuHNseS5vxFyDzUXHWAKj",
      "verified": true,
      "flags": []
     },
     {
      "mint": "FpzZHtp5tbvz6xndEtoJHoGEWcT7cFEuscdCh9RApump",
-     "symbol": "",
+     "symbol": "VOICEBOX",
      "cost_usd": 2000.0,
      "proceeds_usd": 968.18,
      "value_usd": 0.0,
@@ -3669,7 +3669,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1783106561,
      "last_trade_ts": 1783479600,
-     "launched_ts": null,
+     "launched_ts": 1782504691,
      "first_buy_sig": "4aWjxa2pgviiic2R3ndhH6niHKWiU41UfUF8vgLKQ3uYVYVLF4KUyLMU9UciYf1jBgiDwF8Rw8dmQhEDXxu5tvKB",
      "verified": false,
      "flags": []
@@ -3795,7 +3795,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "yxqegfnoem8mMuRSqu8ouD8qsw32GpuMMXgTZGwpump",
-     "symbol": "",
+     "symbol": "TYGR",
      "cost_usd": 1000.0,
      "proceeds_usd": 2414.09,
      "value_usd": 0.0,
@@ -3805,7 +3805,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1779151700,
      "last_trade_ts": 1779225926,
-     "launched_ts": null,
+     "launched_ts": 1779128024,
      "first_buy_sig": "3dfbKCntrU6926ZcqQVWyekiexSGTjW2BeyuD1qaTkt4m8wB8uTpuJpM8xyTNp8G2KhYRAq9WtWvaqkZHRcCtRmp",
      "verified": false,
      "flags": []
@@ -3863,7 +3863,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "B5jkQN49W6oSWThPZu9y7HsgkabBawA7vxHJ3bpcpump",
-     "symbol": "DIAMOND",
+     "symbol": "",
      "cost_usd": 1000.0,
      "proceeds_usd": 1075.26,
      "value_usd": 0.0,
@@ -3873,7 +3873,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1778623037,
      "last_trade_ts": 1778623136,
-     "launched_ts": 1778621073,
+     "launched_ts": null,
      "first_buy_sig": "4n4QWzgRvHFQ6tQuGvbrRWCna7fY7sQwEnNyP8LWwkT5Bswei8NSoys3WJZekZQQdnpZbzY8W7F5ESA3xhEuBo1f",
      "verified": false,
      "flags": []
@@ -4152,7 +4152,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "EtL967sgMgeDDSUrNhtQrbhe4T92idzqf4VuA6H7uGfQ",
-     "symbol": "",
+     "symbol": "MAYA",
      "cost_usd": 1000.0,
      "proceeds_usd": 1305.44,
      "value_usd": 0.0,
@@ -4162,7 +4162,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1771289550,
      "last_trade_ts": 1771303897,
-     "launched_ts": null,
+     "launched_ts": 1771287831,
      "first_buy_sig": "32PLwsb57mR8rraFU75XiGeShBs9XAd3nyg5HHx6T9MF49xTLuGrXCx9nRgodk7Lo2xMHaub6J8xHWz2RAqqUdLp",
      "verified": false,
      "flags": []
@@ -4254,7 +4254,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "FyPDfX92B4uEk4zZouy96d1Kk1LgnCznBpzAFSsZpump",
-     "symbol": "",
+     "symbol": "Mia",
      "cost_usd": 6000.0,
      "proceeds_usd": 4276.85,
      "value_usd": 0.0,
@@ -4264,7 +4264,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1768233980,
      "last_trade_ts": 1768767664,
-     "launched_ts": null,
+     "launched_ts": 1767516956,
      "first_buy_sig": "57G3kR8SPSikCeaysZkGb3ZKyqYHZuvxaCh9ki63atWVdF7q1DftkdytGQ83uucAFnB3ZG4JB8cTeFHynsYKVAq4",
      "verified": false,
      "flags": []
@@ -4339,7 +4339,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "BCXpjsHYmgVpRKdv4EQv1RARhYagnnwPkJjYbvM6bonk",
-     "symbol": "FKH",
+     "symbol": "",
      "cost_usd": 5000.0,
      "proceeds_usd": 5124.68,
      "value_usd": 0.0,
@@ -4349,7 +4349,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1766955355,
      "last_trade_ts": 1766989076,
-     "launched_ts": 1764068599,
+     "launched_ts": null,
      "first_buy_sig": "3ZS1k6VUQAw1Q3yeEv7pGf1oyytisoRdkDzDhz2Yx2t8DsZt17eYN3hAV176KJBRG2FtjW4buQytKdwvuUFiDDwo",
      "verified": true,
      "flags": []
@@ -4431,7 +4431,7 @@ window.GEM_WALLETS = {
    "gems": [
     {
      "mint": "FtSRgyCEhKTc1PPgEAXvuHN3NyiP6LS9uyB28KCN3CAP",
-     "symbol": "",
+     "symbol": "CAPTCHA",
      "cost_usd": 7715.13,
      "proceeds_usd": 65598.4,
      "value_usd": 0.0,
@@ -4441,7 +4441,7 @@ window.GEM_WALLETS = {
      "sells": 12,
      "first_buy_ts": 1774384118,
      "last_trade_ts": 1774612670,
-     "launched_ts": null,
+     "launched_ts": 1774377742,
      "first_buy_sig": "4Xy44naKvJUxMxvtTGZooNwSevRg43umRXShFfEeUVYKzMzfXjLVe4cELXG1NLXBgHwqRpUQmGHX9nHz3CmQTr2m",
      "verified": true,
      "flags": []
@@ -4467,20 +4467,22 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "GzBw8rrHHkVKHehTCoKtZTHNqGu8NGg3tZe1YncEpump",
-     "symbol": "",
+     "symbol": "GTARP",
      "cost_usd": 100.0,
      "proceeds_usd": 0.0,
-     "value_usd": 5.52,
+     "value_usd": 0.0,
      "profit_usd": -100.0,
-     "multiple": 0.06,
+     "multiple": 0.0,
      "buys": 1,
      "sells": 0,
      "first_buy_ts": 1792873283,
      "last_trade_ts": 1792873283,
-     "launched_ts": null,
+     "launched_ts": 1792873290,
      "first_buy_sig": "47QCc6Y56NTf4NhUtz1as7bdwTBEhvZsdgsh4CHGQncC2sGwWZUB2ZjgniMScWJCrChjxw7Z6T8jTDg1eYErEN82",
      "verified": false,
-     "flags": []
+     "flags": [
+      "no liquidity (dead / rugged)"
+     ]
     },
     {
      "mint": "HTmQz7My6MehV7bjhJ6jde8nDND1yvsz68d24LP7YgUQ",
@@ -4518,7 +4520,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "FvMFdQSC837ZnmYi8pZ3tSgiDye6XDNQdgcFP23upump",
-     "symbol": "Sisyphus",
+     "symbol": "",
      "cost_usd": 1999.82,
      "proceeds_usd": 861.21,
      "value_usd": 0.0,
@@ -4528,7 +4530,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1787747666,
      "last_trade_ts": 1787749721,
-     "launched_ts": 1786392935,
+     "launched_ts": null,
      "first_buy_sig": "4jkPKeShWkaepzerYSfUGGZRcoBDVyK39t5fcMFxtT8no8uMqdnP8aRrbGn6VETCywKt8cgUUS2EkJffmDoJFtyf",
      "verified": false,
      "flags": []
@@ -4603,7 +4605,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "9zwhS3b1oYuUEqWNpu2SPkEH24JMVWFEVQvHuYXZpump",
-     "symbol": "",
+     "symbol": "HUNTER",
      "cost_usd": 500.0,
      "proceeds_usd": 769.02,
      "value_usd": 0.0,
@@ -4613,7 +4615,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1780607911,
      "last_trade_ts": 1780793156,
-     "launched_ts": null,
+     "launched_ts": 1780392254,
      "first_buy_sig": "8twdvz7xQbHfkVRUFB3aHcHj2JiXDqTot31VQquc7XSKD98rufvSUZngQW2W9HYpMY932A8ZnKQkguZCBDNhRCN",
      "verified": false,
      "flags": []
@@ -4691,7 +4693,7 @@ window.GEM_WALLETS = {
      "symbol": "asports",
      "cost_usd": 500.0,
      "proceeds_usd": 0.0,
-     "value_usd": 85.54,
+     "value_usd": 86.88,
      "profit_usd": -500.0,
      "multiple": 0.17,
      "buys": 1,
@@ -4749,7 +4751,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1775740297,
      "last_trade_ts": 1775789275,
-     "launched_ts": 1737191463,
+     "launched_ts": 1737215500,
      "first_buy_sig": "4rHGwyB6Mmut6VAv78yJBe6oH2S3mr7ifcR3Xjzd9jJH7PykGekR61nrAdGDHp4kBt6DZuwnMdBUa28k3hN16yQ5",
      "verified": true,
      "flags": []
@@ -4773,7 +4775,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "FtSRgyCEhKTc1PPgEAXvuHN3NyiP6LS9uyB28KCN3CAP",
-     "symbol": "",
+     "symbol": "CAPTCHA",
      "cost_usd": 7715.13,
      "proceeds_usd": 65598.4,
      "value_usd": 0.0,
@@ -4783,7 +4785,7 @@ window.GEM_WALLETS = {
      "sells": 12,
      "first_buy_ts": 1774384118,
      "last_trade_ts": 1774612670,
-     "launched_ts": null,
+     "launched_ts": 1774377742,
      "first_buy_sig": "4Xy44naKvJUxMxvtTGZooNwSevRg43umRXShFfEeUVYKzMzfXjLVe4cELXG1NLXBgHwqRpUQmGHX9nHz3CmQTr2m",
      "verified": true,
      "flags": []
@@ -4943,7 +4945,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "HjBMk5rABYdAvukYRvrScBnP9KnN9nLdKSbN2QPppump",
-     "symbol": "",
+     "symbol": "RIFTS",
      "cost_usd": 2000.0,
      "proceeds_usd": 2124.14,
      "value_usd": 0.0,
@@ -4953,7 +4955,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1763594352,
      "last_trade_ts": 1764351430,
-     "launched_ts": null,
+     "launched_ts": 1763486186,
      "first_buy_sig": "3aoThh9cTyarBdBFkcLTcrx5yDpwN5z8TBkT6r1Gi8vyvR9qDfJ5FFVA9enVrmpiyQWuusfXA2EW6FCRxmJ83BfZ",
      "verified": false,
      "flags": []
@@ -4970,14 +4972,14 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1763133836,
      "last_trade_ts": 1763311742,
-     "launched_ts": 1745887720,
+     "launched_ts": 1748545477,
      "first_buy_sig": "3BtC141cBSur7bfwAWi3Rdasej247tCWdmaFLrkKnvc3ZRh6VNE44bGw6UvHYFC1oqcYDHsgH82n2HFdAq4cPc1U",
      "verified": true,
      "flags": []
     },
     {
      "mint": "9XWWHExgN4yvyLRskzzfcr5AcBaqQ6UtwcDSVpUBsoar",
-     "symbol": "CPT",
+     "symbol": "",
      "cost_usd": 500.0,
      "proceeds_usd": 290.06,
      "value_usd": 0.0,
@@ -4987,7 +4989,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1762998043,
      "last_trade_ts": 1763311731,
-     "launched_ts": 1762459735,
+     "launched_ts": null,
      "first_buy_sig": "3Z7gWAAWaa2wpMGMG4GCWCZNj5GvwmbqVRBYRXqAngMHx583RgUNWR8hJ6mzKahtkafG8tBAzD2LdnGegfyBWBVc",
      "verified": true,
      "flags": []
@@ -5004,7 +5006,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1762963594,
      "last_trade_ts": 1762969887,
-     "launched_ts": 1761396180,
+     "launched_ts": 1761224400,
      "first_buy_sig": "9HLy9vHMHQASDU3mFvKurpChJqjhRJA8ZfJtugvQnFjukSrKhr79wUaWvMTMGggpVZyZTGVbmrna9GHCZceH7EA",
      "verified": true,
      "flags": []
@@ -5147,7 +5149,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "5SKLS8gvhJgAtmtmRr7SQg7NjoehutwK3vAzYPAYpump",
-     "symbol": "",
+     "symbol": "UPONLY",
      "cost_usd": 500.0,
      "proceeds_usd": 424.22,
      "value_usd": 0.0,
@@ -5157,7 +5159,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1760995966,
      "last_trade_ts": 1760996667,
-     "launched_ts": null,
+     "launched_ts": 1731026437,
      "first_buy_sig": "65JqJvU7iwbUuWtGRfXK6qMxjrVMuFiXMg9QQiaQgRArRarphEiEpRANVqeSdZmoLyivVxrHRAWuTt19iW2SFKFo",
      "verified": false,
      "flags": []
@@ -5174,7 +5176,7 @@ window.GEM_WALLETS = {
      "sells": 7,
      "first_buy_ts": 1760964120,
      "last_trade_ts": 1762372435,
-     "launched_ts": 1761833110,
+     "launched_ts": 1723042425,
      "first_buy_sig": "2F1cxDfNNSEwsiKRt72nAe1nrdgU1JXStJ3BwDtazJC946VpRpEzEV46HZ2VrwVhSVkvp3dRrmQEmwS6kHt6i1kv",
      "verified": true,
      "flags": []
@@ -5293,7 +5295,7 @@ window.GEM_WALLETS = {
      "sells": 12,
      "first_buy_ts": 1759683524,
      "last_trade_ts": 1763690801,
-     "launched_ts": 1731014840,
+     "launched_ts": 1749212868,
      "first_buy_sig": "6F1zuiExfXEXmx4m3Cd8RBVHtDxAAZLSggT2DKheJR3QbfiMZit9esjdirVgqDXHxMyayxnnxr25zKPJPwirJap",
      "verified": true,
      "flags": []
@@ -5533,9 +5535,9 @@ window.GEM_WALLETS = {
      "symbol": "USELESS",
      "cost_usd": 10.0,
      "proceeds_usd": 0.0,
-     "value_usd": 5.69,
+     "value_usd": 6.0,
      "profit_usd": -10.0,
-     "multiple": 0.57,
+     "multiple": 0.6,
      "buys": 1,
      "sells": 0,
      "first_buy_ts": 1793768762,
@@ -5601,9 +5603,9 @@ window.GEM_WALLETS = {
      "symbol": "POSITIONS",
      "cost_usd": 6.0,
      "proceeds_usd": 0.0,
-     "value_usd": 4.39,
+     "value_usd": 4.33,
      "profit_usd": -6.0,
-     "multiple": 0.73,
+     "multiple": 0.72,
      "buys": 1,
      "sells": 0,
      "first_buy_ts": 1775142434,
@@ -5618,7 +5620,7 @@ window.GEM_WALLETS = {
      "symbol": "ELON",
      "cost_usd": 584.8,
      "proceeds_usd": 0.0,
-     "value_usd": 3.06,
+     "value_usd": 2.98,
      "profit_usd": -584.8,
      "multiple": 0.01,
      "buys": 1,
@@ -5700,17 +5702,17 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "5dxdLpp7epQ9hEY14KUtYa8Bj4kb1ebiovyyUyDkbonk",
-     "symbol": "",
+     "symbol": "Memes",
      "cost_usd": 1930.65,
      "proceeds_usd": 0.0,
-     "value_usd": 35.93,
+     "value_usd": 36.09,
      "profit_usd": -1930.65,
      "multiple": 0.02,
      "buys": 2,
      "sells": 0,
      "first_buy_ts": 1768984916,
      "last_trade_ts": 1769099696,
-     "launched_ts": null,
+     "launched_ts": 1768965873,
      "first_buy_sig": "4mk2aWgcAMRmzgGMbQkm23rZ6TxiHp1w2w9EmSRGT4UNiJEfUH6LrbCuQVB8KGEMWJFyN2WXQmT5ZAaVyrfepU3T",
      "verified": false,
      "flags": []
@@ -6057,17 +6059,17 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "4iVXoa1zeaQT7ySV86YNKfxP4QhDiicYrvZAUmBABAGS",
-     "symbol": "TMTRD",
+     "symbol": "",
      "cost_usd": 246.52,
      "proceeds_usd": 0.0,
-     "value_usd": 48.13,
+     "value_usd": 56.16,
      "profit_usd": -246.52,
-     "multiple": 0.2,
+     "multiple": 0.23,
      "buys": 1,
      "sells": 0,
      "first_buy_ts": 1766567346,
      "last_trade_ts": 1766567346,
-     "launched_ts": 1754617030,
+     "launched_ts": null,
      "first_buy_sig": "4jmk94ASA3DPTTpTBod6AeR5UVPAkYL9sgK2L5fAjBnYhgou5cAH6sLCSELnrWWyMSJQfLx49Lamxa42C69RPtAU",
      "verified": false,
      "flags": []
@@ -6179,7 +6181,7 @@ window.GEM_WALLETS = {
      "symbol": "",
      "cost_usd": 4384.36,
      "proceeds_usd": 0.0,
-     "value_usd": 49.86,
+     "value_usd": 52.17,
      "profit_usd": -4384.36,
      "multiple": 0.01,
      "buys": 7,
@@ -6210,17 +6212,17 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "4z7secBe41i5Svtotp4k2FsjMVV6xykEVnrD4kdFpump",
-     "symbol": "Trenches",
+     "symbol": "",
      "cost_usd": 1217.91,
      "proceeds_usd": 0.0,
-     "value_usd": 90.62,
+     "value_usd": 90.66,
      "profit_usd": -1217.91,
      "multiple": 0.07,
      "buys": 1,
      "sells": 0,
      "first_buy_ts": 1765619968,
      "last_trade_ts": 1765619968,
-     "launched_ts": 1748372046,
+     "launched_ts": null,
      "first_buy_sig": "5tdMVK2XNen5afCVNyJvB7QyssLu1bLbHFNWipd6yNDpzfYHycR6Ua3mC7DahkX8PELzbtphbFUqmPLJrauFfK7L",
      "verified": false,
      "flags": []
@@ -6244,7 +6246,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "7ea3ifsARjj2TeuPgScj5fNENpVodU4vXrA8yQcH8FK2",
-     "symbol": "",
+     "symbol": "AI",
      "cost_usd": 1395.95,
      "proceeds_usd": 523.23,
      "value_usd": 0.0,
@@ -6254,7 +6256,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1765518110,
      "last_trade_ts": 1765554890,
-     "launched_ts": null,
+     "launched_ts": 1765500011,
      "first_buy_sig": "3jozRhp9Yz5cgXhyaAUJTbpgQ8iwWAGcQZrgRzzDJLukg5sDrMNpK8r9foHbpZ4tirN3guaG7QqPgvbxYAtm4Frb",
      "verified": false,
      "flags": []
@@ -6278,17 +6280,17 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "46xkeTGs3drJE2FTSf1ASnd5SRwVGmF8EzSPUmuipump",
-     "symbol": "",
+     "symbol": "Micro402",
      "cost_usd": 586.95,
      "proceeds_usd": 0.0,
-     "value_usd": 0.0,
+     "value_usd": 34.41,
      "profit_usd": -586.95,
-     "multiple": 0.0,
+     "multiple": 0.06,
      "buys": 2,
      "sells": 0,
      "first_buy_ts": 1764877547,
      "last_trade_ts": 1764877560,
-     "launched_ts": null,
+     "launched_ts": 1764879102,
      "first_buy_sig": "3jTbpKrK4jozwbiJiNu2yRLgecFWz3v5TLGMcQwWCLnqh3gQ2pdB9TPfdExzdSCt1B92wfQShVDHcn3vnjXt4As2",
      "verified": false,
      "flags": []
@@ -6315,9 +6317,9 @@ window.GEM_WALLETS = {
      "symbol": "TCG",
      "cost_usd": 1876.89,
      "proceeds_usd": 5525.44,
-     "value_usd": 1088.41,
+     "value_usd": 1048.4,
      "profit_usd": 3648.55,
-     "multiple": 3.52,
+     "multiple": 3.5,
      "buys": 2,
      "sells": 7,
      "first_buy_ts": 1764613109,
@@ -6383,7 +6385,7 @@ window.GEM_WALLETS = {
      "symbol": "SPARK",
      "cost_usd": 8721.87,
      "proceeds_usd": 0.0,
-     "value_usd": 225.55,
+     "value_usd": 219.44,
      "profit_usd": -8721.87,
      "multiple": 0.03,
      "buys": 5,
@@ -6465,7 +6467,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "C64cB3Ji5RgyeLz3YQmbYTzWRQ2w8X3jxW1B9V7MpxjC",
-     "symbol": "",
+     "symbol": "唢呐",
      "cost_usd": 3029.92,
      "proceeds_usd": 4302.17,
      "value_usd": 0.0,
@@ -6475,7 +6477,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1760460417,
      "last_trade_ts": 1760467397,
-     "launched_ts": null,
+     "launched_ts": 1760459981,
      "first_buy_sig": "4QZaJwUmWxnuvsehSZsWEJ3cqvW2dMKra7SayN9vwQRfBGwVFbXXwDM6FENaDJQzvaHgMfa8XnpHtXDHA73Bo43N",
      "verified": false,
      "flags": []
@@ -6499,17 +6501,17 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "HcrWkcgVMuS9D6vS6WfjynKuH7ud4ZykB7ASq2dyN4ks",
-     "symbol": "PIKA",
+     "symbol": "",
      "cost_usd": 3187.07,
      "proceeds_usd": 0.0,
-     "value_usd": 129.71,
+     "value_usd": 129.78,
      "profit_usd": -3187.07,
      "multiple": 0.04,
      "buys": 1,
      "sells": 0,
      "first_buy_ts": 1759518081,
      "last_trade_ts": 1759518081,
-     "launched_ts": 1757417156,
+     "launched_ts": null,
      "first_buy_sig": "5FRAVkj91VwreBJnTsavc9JdggCceiVfY5xKJSGHKX3umUjkPmCCv1dGrLPs9RLB3M19K44Qbe9Ry4K6s8kha8kB",
      "verified": false,
      "flags": []
@@ -6576,7 +6578,7 @@ window.GEM_WALLETS = {
     "gem_profit_usd": 55015.32,
     "hit_rate": 0.005,
     "unverified": 132,
-    "tx_count": 2628
+    "tx_count": 2635
    },
    "reasons": [
     "1 winning trade(s) (5x+ on verified coins); needs 5",
@@ -6664,17 +6666,17 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "2obQEJURUTQGNVTdwqZQX3HaAAd78dzhPP1PHksvpump",
-     "symbol": "",
+     "symbol": "Datacenter",
      "cost_usd": 1000.0,
      "proceeds_usd": 0.0,
-     "value_usd": 0.0,
+     "value_usd": 25.5,
      "profit_usd": -1000.0,
-     "multiple": 0.0,
+     "multiple": 0.03,
      "buys": 1,
      "sells": 0,
      "first_buy_ts": 1793972755,
      "last_trade_ts": 1793972755,
-     "launched_ts": null,
+     "launched_ts": 1792597319,
      "first_buy_sig": "sA1f6f7xCGKfQn3aZE3Ftzd5HP7hDBXmZ6u3FewCGbsQCTcQNuVmGCanXZTzJSEAa8oZFcYXWQmS2Vcr4BY2g9d",
      "verified": false,
      "flags": []
@@ -6820,7 +6822,7 @@ window.GEM_WALLETS = {
      "symbol": "SPYx",
      "cost_usd": 8000.0,
      "proceeds_usd": 0.0,
-     "value_usd": 83.41,
+     "value_usd": 83.05,
      "profit_usd": -8000.0,
      "multiple": 0.01,
      "buys": 2,
@@ -6885,7 +6887,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "9twiuSdTVkwtAC9XQDG57dFRhF4iqPih461HJfMZKci9",
-     "symbol": "",
+     "symbol": "Saw",
      "cost_usd": 8000.0,
      "proceeds_usd": 3555.65,
      "value_usd": 0.0,
@@ -6895,7 +6897,7 @@ window.GEM_WALLETS = {
      "sells": 2,
      "first_buy_ts": 1790786704,
      "last_trade_ts": 1790799285,
-     "launched_ts": null,
+     "launched_ts": 1790766389,
      "first_buy_sig": "3jU9HjNFPXGWkJyPgvxFuNtiaXciTGQLt7t5zFTdE94ZDVTkQDxL71TpdCrgVtWhxTrcrgV7y5dyiJTyuATtgat7",
      "verified": false,
      "flags": []
@@ -6936,17 +6938,17 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "2iCpCQRKaFWjEgAgwUh2Bwvz9GyygAf2Wr8RXwKrnm6s",
-     "symbol": "HODL",
+     "symbol": "",
      "cost_usd": 7000.0,
      "proceeds_usd": 971.25,
-     "value_usd": 15.17,
+     "value_usd": 0.0,
      "profit_usd": -6028.75,
      "multiple": 0.14,
      "buys": 1,
      "sells": 1,
      "first_buy_ts": 1790512439,
      "last_trade_ts": 1790514442,
-     "launched_ts": 1790496497,
+     "launched_ts": null,
      "first_buy_sig": "5oLJFc9JtUt6GUmtJVRj261kheoJSQaKWygxZVitAZKt9yxqUj9DnqhtVvwrhrLMzdRWdXox6K4Qjd71Jki7QxBs",
      "verified": false,
      "flags": []
@@ -6970,7 +6972,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "4TQiE8UY2pbpsguBDjm2hEkxCExzU9Z2CzbkAE4Sw3nw",
-     "symbol": "",
+     "symbol": "SIDELINED",
      "cost_usd": 500.0,
      "proceeds_usd": 412.65,
      "value_usd": 0.0,
@@ -6980,7 +6982,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1790446078,
      "last_trade_ts": 1790448431,
-     "launched_ts": null,
+     "launched_ts": 1790446080,
      "first_buy_sig": "4JUGyFo7SAzSL4bjwpJ7W7qLUHoamir5xKmnUkGohKzK5i8kkC52YdTGz8AcoZ6h3FwgexLFgyMc8UkQTDWbmxhX",
      "verified": false,
      "flags": []
@@ -7021,7 +7023,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "8eMjbEgwqqBRLoHPFct6d5PRJeDuMD8d4AMhQKFYQceU",
-     "symbol": "MC",
+     "symbol": "",
      "cost_usd": 3000.0,
      "proceeds_usd": 0.0,
      "value_usd": 0.0,
@@ -7031,16 +7033,14 @@ window.GEM_WALLETS = {
      "sells": 0,
      "first_buy_ts": 1790048051,
      "last_trade_ts": 1790048051,
-     "launched_ts": 1790044262,
+     "launched_ts": null,
      "first_buy_sig": "5aTARAjd3vVDyusqNJHznkxwZaAyozb4zUHM1J8sN1tKkPCSREpyExDa98bFGyYiXMdAWGSrahoZB64JXdL1mU3B",
      "verified": false,
-     "flags": [
-      "no liquidity (dead / rugged)"
-     ]
+     "flags": []
     },
     {
      "mint": "fvHLJUwsynVHJrssbZ8MLNyku9jt2izUspbBD4Spump",
-     "symbol": "",
+     "symbol": "FLEX",
      "cost_usd": 7000.0,
      "proceeds_usd": 7286.29,
      "value_usd": 0.0,
@@ -7050,7 +7050,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1790014647,
      "last_trade_ts": 1790014884,
-     "launched_ts": null,
+     "launched_ts": 1789784302,
      "first_buy_sig": "39wx4mK6uv2o844kPueNUNiYfT22pouTftfuGGguQpMvMs4zsnmJS9hiNhEgi2m7wEazetJ6um6KcStNyJ9QkuFe",
      "verified": false,
      "flags": []
@@ -7074,7 +7074,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "7asAszo3GcjvJuzdaArBGZXTNPWsyj9H8oDgMqVwo81g",
-     "symbol": "worth",
+     "symbol": "",
      "cost_usd": 4000.0,
      "proceeds_usd": 1116.95,
      "value_usd": 0.0,
@@ -7084,7 +7084,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1789771695,
      "last_trade_ts": 1789772884,
-     "launched_ts": 1789766804,
+     "launched_ts": null,
      "first_buy_sig": "3CNJmNcHrf9R6q96q3R6j8LkPhybKVG94NWAtDD6B4R8qNKWVo3LvDjKcjV2ZSkeCW5soUbPbems3eaDePpqvc7Y",
      "verified": false,
      "flags": []
@@ -7227,7 +7227,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "HoK7vodcoVYQepStM1dDVyX5iMp2q5narY9bammuGPpe",
-     "symbol": "TULIP",
+     "symbol": "",
      "cost_usd": 8500.0,
      "proceeds_usd": 25679.27,
      "value_usd": 0.0,
@@ -7237,7 +7237,7 @@ window.GEM_WALLETS = {
      "sells": 7,
      "first_buy_ts": 1789237811,
      "last_trade_ts": 1789398557,
-     "launched_ts": 1789236768,
+     "launched_ts": null,
      "first_buy_sig": "5AZKyhFF4dLQnBXeoZYkV22WhG1aQALZQ8Jto2izBM1ngg6feWTbZ4i8GCuuCR7eR1cZfZ19AYQKuT6Cmksa2Tmr",
      "verified": false,
      "flags": []
@@ -7382,7 +7382,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "7TBkWkqohDZEoCAh1ykErGKyZzgFUEjxTv75xQeAvTeP",
-     "symbol": "APEC",
+     "symbol": "",
      "cost_usd": 5005.0,
      "proceeds_usd": 4671.64,
      "value_usd": 0.04,
@@ -7392,7 +7392,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1788139852,
      "last_trade_ts": 1788140103,
-     "launched_ts": 1788134399,
+     "launched_ts": null,
      "first_buy_sig": "3AqFRpaS2MCph1hadVsWJbAmJaoic4KBiinatjK8WyANEx25f9NBgmcp55Twj8ue4Rf2N8rpV1gFhq2ekxcDnADY",
      "verified": false,
      "flags": []
@@ -7433,7 +7433,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "EMWtbpHaNqMbjUMZguuazhuZUVLWG3z4C5oZnGJPSqxS",
-     "symbol": "GOLD",
+     "symbol": "",
      "cost_usd": 5000.0,
      "proceeds_usd": 4178.2,
      "value_usd": 0.0,
@@ -7443,7 +7443,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1787969632,
      "last_trade_ts": 1787969844,
-     "launched_ts": 1787963712,
+     "launched_ts": null,
      "first_buy_sig": "4QKGY2arXjAv61LkpXXRQFv4a54StG5YUqh5HsPczN4dhHfPio4fJR1Jh1E2rphjJKhnCJpjQ5nodG6TqD7dfFzv",
      "verified": false,
      "flags": []
@@ -7501,7 +7501,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "39fNg98hhpyiRTGD8Gf8y5MwFVgJJZEnDyTMKdDZpump",
-     "symbol": "",
+     "symbol": "SEYONGPARK",
      "cost_usd": 5000.0,
      "proceeds_usd": 54.02,
      "value_usd": 0.0,
@@ -7511,14 +7511,14 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1787660541,
      "last_trade_ts": 1788681040,
-     "launched_ts": null,
+     "launched_ts": 1787632576,
      "first_buy_sig": "2ACh5ekkDS73C1oL9o8fBKoyxcDYfAFxTPiuE4cPg1bsQ5csw8V6Z3xCvG3HxQBBW87PStKjJAeBK4kybUo9f5M8",
      "verified": false,
      "flags": []
     },
     {
      "mint": "9mz9qroXctcygnu3MLXnYTqi9Lixmac5kQ6cDFZHpump",
-     "symbol": "",
+     "symbol": "WHRG",
      "cost_usd": 5000.0,
      "proceeds_usd": 1415.78,
      "value_usd": 0.0,
@@ -7528,7 +7528,7 @@ window.GEM_WALLETS = {
      "sells": 2,
      "first_buy_ts": 1787445209,
      "last_trade_ts": 1787677497,
-     "launched_ts": null,
+     "launched_ts": 1787060640,
      "first_buy_sig": "2gm4Lj1s5WEeVYvX4DLoMBBWKJJUPUD32t5Xw41DptkXLbRhmpdRQnm1Ysy38FNhWtCrEipKAoxpTvvcRp3jFFQD",
      "verified": false,
      "flags": []
@@ -7586,7 +7586,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "7g2xyrq9Fk1TvFiqqcmLJAQ9jAtfHobmrdzzM9Dp2SpV",
-     "symbol": "",
+     "symbol": "CLUG",
      "cost_usd": 3000.0,
      "proceeds_usd": 1663.96,
      "value_usd": 0.0,
@@ -7596,7 +7596,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1787158913,
      "last_trade_ts": 1787240186,
-     "launched_ts": null,
+     "launched_ts": 1787103378,
      "first_buy_sig": "2TZSxhugwqE4DXzqLLgwUBBqj2By9UvCmxi75mm66Dkw8hP92t9sfFtFBR1YWm27W6cFgQA6YKqnaeAGn2aDt3tU",
      "verified": false,
      "flags": []
@@ -7935,7 +7935,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "7u4JmWrWG41kYkKpyqbuYJR4uZhE7oLCUMCGfNkNCFWq",
-     "symbol": "CI",
+     "symbol": "",
      "cost_usd": 50.0,
      "proceeds_usd": 56.94,
      "value_usd": 0.0,
@@ -7945,7 +7945,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1792622472,
      "last_trade_ts": 1792622479,
-     "launched_ts": 1792622254,
+     "launched_ts": null,
      "first_buy_sig": "5LV3Ly54254uzmTMFC3erhi6mRR6EPbqZf9uhf2EDHMB21dwyo3FnoHPFsQB2KAYjac6bLZaiZQ2M4sG1Q5Xf47m",
      "verified": false,
      "flags": []
@@ -7962,14 +7962,14 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1792544059,
      "last_trade_ts": 1792544064,
-     "launched_ts": 1790204928,
+     "launched_ts": 1770597089,
      "first_buy_sig": "3BCWgy9StGPdXPCN7aednsQU7uS7pwLw5oaD6g8ZRiiNhXtow17r9ysyh3mcKpxctzGsyeU2jWDFzQbwbygNQLqq",
      "verified": true,
      "flags": []
     },
     {
      "mint": "BpvXU1ZNrQhy5g3kEEuWjK6HwFfkkRgsCLgaLTnSGDYH",
-     "symbol": "",
+     "symbol": "40M",
      "cost_usd": 50.0,
      "proceeds_usd": 54.73,
      "value_usd": 0.0,
@@ -7979,7 +7979,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1792539607,
      "last_trade_ts": 1792539650,
-     "launched_ts": null,
+     "launched_ts": 1792539549,
      "first_buy_sig": "5UkdKUC6MhRDzBHurfCgfb7jYEZ6ADduWGmWeXi5rpirUVTLPbmyiEvqEAhUjJMZsVn3ri7oeG9jSbg2DxDQQLJx",
      "verified": false,
      "flags": []
@@ -8428,7 +8428,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "74aw2ujVPmtMyWPWchfm7iHfJ1UAyHX8qLzJ58Yi7dgS",
-     "symbol": "",
+     "symbol": "LOBSTA",
      "cost_usd": 300.03,
      "proceeds_usd": 332.1,
      "value_usd": 0.0,
@@ -8438,7 +8438,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1769490711,
      "last_trade_ts": 1769491106,
-     "launched_ts": null,
+     "launched_ts": 1769490354,
      "first_buy_sig": "2C24KxkVWX537chspLQ2qZL9swJJ7fYYuYfid9Vjna4jBXX2hCeSJxE3NAu7ivAb9k2GgbeXqe8WCmLFWFmL6Lub",
      "verified": false,
      "flags": []
@@ -8513,7 +8513,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "Bw4hEZZSz2uff9wZLdpDikgbaWSd5fTEozQkV7KApump",
-     "symbol": "",
+     "symbol": "RAAAAAH",
      "cost_usd": 788.94,
      "proceeds_usd": 636.22,
      "value_usd": 0.0,
@@ -8523,7 +8523,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1768777197,
      "last_trade_ts": 1768777208,
-     "launched_ts": null,
+     "launched_ts": 1766525974,
      "first_buy_sig": "5gieeYgkvay4dnpSavzu95p1TGtvDR3PGvGpTXWCKSscgySoYoMYtrcNTxXQ5wNBDWzLzB3k7fDyYXYsRLD8u2Ti",
      "verified": false,
      "flags": []
@@ -8632,7 +8632,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "65C5dduDBr9LcAmqrQTafStAKPj3ksfk4iTTBKKGpump",
-     "symbol": "Edward",
+     "symbol": "",
      "cost_usd": 287.62,
      "proceeds_usd": 389.54,
      "value_usd": 0.0,
@@ -8642,7 +8642,7 @@ window.GEM_WALLETS = {
      "sells": 2,
      "first_buy_ts": 1768541707,
      "last_trade_ts": 1768628014,
-     "launched_ts": 1768283488,
+     "launched_ts": null,
      "first_buy_sig": "4Br5UoXwEEA3AhtWQkhSnYUgmCZ9VS1fSSZH1pDTsinpbcZeavC4e6deyiWtaVyumMKxkvpQELzvDqi6aMC7BphA",
      "verified": false,
      "flags": []
@@ -8721,7 +8721,7 @@ window.GEM_WALLETS = {
    "wallet": "8tU3fy9cUEsnpnFZ86nvPmD7hkppsVnQbjHyLV2YC7DW",
    "tier": "REJECTED",
    "labels": [
-    "Pump.fun weekly #7 pyro ($59.6k)"
+    "Pump.fun weekly #6 pyro ($72.1k)"
    ],
    "sources": [
     "pump.fun weekly"
@@ -8737,13 +8737,13 @@ window.GEM_WALLETS = {
     "losses": 2,
     "min_multiple": 0.06,
     "median_multiple": 0.93,
-    "best_multiple": 37.99,
+    "best_multiple": 44.43,
     "invested_usd": 19470.7,
     "realized_usd": -14862.6,
     "gem_profit_usd": -100.01,
     "hit_rate": 0.25,
     "unverified": 3,
-    "tx_count": 1113
+    "tx_count": 1118
    },
    "reasons": [
     "1 winning trade(s) (5x+ on verified coins); needs 5",
@@ -8763,9 +8763,9 @@ window.GEM_WALLETS = {
      "symbol": "STONK",
      "cost_usd": 100.01,
      "proceeds_usd": 0.0,
-     "value_usd": 3799.62,
+     "value_usd": 4444.11,
      "profit_usd": -100.01,
-     "multiple": 37.99,
+     "multiple": 44.43,
      "buys": 1,
      "sells": 0,
      "first_buy_ts": 1792913085,
@@ -8816,9 +8816,9 @@ window.GEM_WALLETS = {
      "symbol": "STONK",
      "cost_usd": 100.01,
      "proceeds_usd": 0.0,
-     "value_usd": 3799.62,
+     "value_usd": 4444.11,
      "profit_usd": -100.01,
-     "multiple": 37.99,
+     "multiple": 44.43,
      "buys": 1,
      "sells": 0,
      "first_buy_ts": 1792913085,
@@ -8873,7 +8873,7 @@ window.GEM_WALLETS = {
     "gem_profit_usd": 0,
     "hit_rate": 0.0,
     "unverified": 134,
-    "tx_count": 1654
+    "tx_count": 1656
    },
    "reasons": [
     "0 winning trade(s) (5x+ on verified coins); needs 5",
@@ -8891,7 +8891,7 @@ window.GEM_WALLETS = {
    "trades": [
     {
      "mint": "9mz9qroXctcygnu3MLXnYTqi9Lixmac5kQ6cDFZHpump",
-     "symbol": "",
+     "symbol": "WHRG",
      "cost_usd": 3499.82,
      "proceeds_usd": 3927.53,
      "value_usd": 0.0,
@@ -8901,7 +8901,7 @@ window.GEM_WALLETS = {
      "sells": 2,
      "first_buy_ts": 1787444728,
      "last_trade_ts": 1787449158,
-     "launched_ts": null,
+     "launched_ts": 1787060640,
      "first_buy_sig": "36qA5TxDbUtszDmxciU57oruY5ySoJtMDJxuvyYRRb9SnnqwpRNqm6AKrDs7axUN1cGomWooEvppeX2ppDY8k5wr",
      "verified": false,
      "flags": []
@@ -9214,7 +9214,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "CizLY8YaSc1MXpEwf9tD89S4A1RgMCR67gXoX5pLpump",
-     "symbol": "",
+     "symbol": "Arena",
      "cost_usd": 11000.0,
      "proceeds_usd": 8862.52,
      "value_usd": 0.0,
@@ -9224,7 +9224,7 @@ window.GEM_WALLETS = {
      "sells": 3,
      "first_buy_ts": 1760806463,
      "last_trade_ts": 1760808614,
-     "launched_ts": null,
+     "launched_ts": 1760643727,
      "first_buy_sig": "4xYT44f5fiwEXhobnGcwAcMpqEtpCrvmTnCeB53Fj9ziq8rpQDy4tyR5rbdbQj1qit9ZhF4czCdhKtDJA9HB4dFs",
      "verified": false,
      "flags": []
@@ -9350,7 +9350,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "CmUnSFZCKUFGs2L8eZGQukAj833Y8r2SiJav55Nnrihd",
-     "symbol": "KARMA",
+     "symbol": "",
      "cost_usd": 10000.0,
      "proceeds_usd": 6905.58,
      "value_usd": 0.0,
@@ -9360,7 +9360,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1759447862,
      "last_trade_ts": 1759506817,
-     "launched_ts": 1747324025,
+     "launched_ts": null,
      "first_buy_sig": "nVEEUWrRgfNyjuz8SG57YekNZn7yibpYFx9NzuCrAf3h11HG6gwgd19mDzR9BWFUwxnAGgHjZ9cvD2Qzb79pLSS",
      "verified": false,
      "flags": []
@@ -9418,7 +9418,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "rnMLBLnUueJveGpLCS2BGsY3McJGRXZ8bqQ8eBWbonk",
-     "symbol": "",
+     "symbol": "MURICA",
      "cost_usd": 12500.0,
      "proceeds_usd": 76304.97,
      "value_usd": 0.0,
@@ -9428,7 +9428,7 @@ window.GEM_WALLETS = {
      "sells": 14,
      "first_buy_ts": 1757530514,
      "last_trade_ts": 1757553350,
-     "launched_ts": null,
+     "launched_ts": 1757528370,
      "first_buy_sig": "3zFATw7i1rFuuK2d4i4v1oosGBsqJKCmzqhiBFjB3zRAC3UkidnH5nb7Y8wj88AmGX5Ytm7idhhBSyw3L2YZot3R",
      "verified": false,
      "flags": []
@@ -9486,7 +9486,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "ENybaP9LGjbLJNdhgxs2EkGPL4uXc9j8KGjWRfmFpump",
-     "symbol": "",
+     "symbol": "sendy",
      "cost_usd": 4000.0,
      "proceeds_usd": 3367.62,
      "value_usd": 0.0,
@@ -9496,7 +9496,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1757445345,
      "last_trade_ts": 1757452013,
-     "launched_ts": null,
+     "launched_ts": 1756563930,
      "first_buy_sig": "5kXveN5WBQzLzwZm1rhLopB6XbvdAon289VoQq8GapiPJ9Fx8vFK23J83DpH4ALHBpc5XBvAs81rs8ztGuoFowU2",
      "verified": false,
      "flags": []
@@ -9537,7 +9537,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "5XgpGK83mxVdcGuZxv7My99ZmuSzdJo4noLaaD4bpump",
-     "symbol": "",
+     "symbol": "BETLY",
      "cost_usd": 3400.0,
      "proceeds_usd": 5542.81,
      "value_usd": 0.0,
@@ -9547,7 +9547,7 @@ window.GEM_WALLETS = {
      "sells": 3,
      "first_buy_ts": 1757083575,
      "last_trade_ts": 1757097322,
-     "launched_ts": null,
+     "launched_ts": 1757073160,
      "first_buy_sig": "2HH1PvWUC4cC5EC2QDaPkxFVgauxFKL41LfAJo3gozvXcRE8mgPtmnjS8Yna4SGTLkSVXBNGuyoXPtmTeQJhKqcn",
      "verified": false,
      "flags": []
@@ -9622,7 +9622,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "Dp8fc49A73C1ycnTzRet8oEWNRSpUymqcCbYsse5pump",
-     "symbol": "",
+     "symbol": "GROKAN",
      "cost_usd": 1500.0,
      "proceeds_usd": 2125.72,
      "value_usd": 0.0,
@@ -9632,7 +9632,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1756843688,
      "last_trade_ts": 1756850832,
-     "launched_ts": null,
+     "launched_ts": 1756833787,
      "first_buy_sig": "Wc7eqjGVb8cv7VhqRj5DX5vXLHQk5nyqxtY7oHWN7xttnZikNcrcJ5idfmGP8dhysbdiLMPNhgkcuZLrwYNZBbu",
      "verified": false,
      "flags": []
@@ -9724,7 +9724,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "AWs2J3buZeyvvSE5pyoFVJQUNKa36g8sbouskt6W9fre",
-     "symbol": "FREYA",
+     "symbol": "",
      "cost_usd": 10000.0,
      "proceeds_usd": 9647.26,
      "value_usd": 0.0,
@@ -9734,14 +9734,14 @@ window.GEM_WALLETS = {
      "sells": 2,
      "first_buy_ts": 1756619291,
      "last_trade_ts": 1756620726,
-     "launched_ts": 1740621993,
+     "launched_ts": null,
      "first_buy_sig": "32EgBJLArXeYPhG8YtuTtirS76Cst93JC3BjdC2vrWoJia4WsmgtvD7sj5atCQjgCDNkNeKaAWjBZskqH8XdordE",
      "verified": false,
      "flags": []
     },
     {
      "mint": "B9iPvm8YybydhvMiKAuJuygEKuzspgxdavhFNzzUpump",
-     "symbol": "EMULITES",
+     "symbol": "",
      "cost_usd": 6600.0,
      "proceeds_usd": 26759.16,
      "value_usd": 0.0,
@@ -9751,7 +9751,7 @@ window.GEM_WALLETS = {
      "sells": 5,
      "first_buy_ts": 1756607083,
      "last_trade_ts": 1756649656,
-     "launched_ts": 1756564511,
+     "launched_ts": null,
      "first_buy_sig": "4aYXmrcef2T1wGTC9ui54vfpZ8Fi32yAb7BhYpPxhKtcYyqTzLQSqogDqdrP8HNUewBF9ifgK3T3FJr9Md44AZqh",
      "verified": false,
      "flags": []
@@ -10074,7 +10074,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "DnnmrZnCTqQn7bYbVAiWdJLreqrhg7HaSTkmhtzu8THy",
-     "symbol": "",
+     "symbol": "GACHA",
      "cost_usd": 28804.0,
      "proceeds_usd": 28636.2,
      "value_usd": 0.0,
@@ -10084,7 +10084,7 @@ window.GEM_WALLETS = {
      "sells": 2,
      "first_buy_ts": 1780266750,
      "last_trade_ts": 1780504538,
-     "launched_ts": null,
+     "launched_ts": 1779833720,
      "first_buy_sig": "458L7AHMf8YeLZEmgEA2Td3k8eBWqgA4jZSvJKPpSPze1ZNoB4Ua9udx8aqgX1kLJtQjhD5AKkSPSfNFiSqJcv6o",
      "verified": false,
      "flags": []
@@ -10261,7 +10261,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "v8ic5ww8fy6ejkq4Cr5CVpYnstaXjMsRGJZSWn5SS1t",
-     "symbol": "Pombon",
+     "symbol": "",
      "cost_usd": 10925.0,
      "proceeds_usd": 7993.81,
      "value_usd": 0.0,
@@ -10271,7 +10271,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1772213725,
      "last_trade_ts": 1772261325,
-     "launched_ts": 1772202947,
+     "launched_ts": null,
      "first_buy_sig": "4xcKBJAVYrC8jZLybZqSBhFZyLYZmT5iYzhWS92jS9s81Cr3RnP2GAgEpd7j8EiyNLTfQ9JDPyBeeHEwVUbMpN7b",
      "verified": false,
      "flags": []
@@ -10380,7 +10380,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "CFB4Ff7W87uN9Gf2DSj63L7prZycJvzQeg1MbGxwBcqC",
-     "symbol": "BLOWFISH",
+     "symbol": "",
      "cost_usd": 8432.0,
      "proceeds_usd": 5206.12,
      "value_usd": 0.0,
@@ -10390,7 +10390,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1770472187,
      "last_trade_ts": 1770518577,
-     "launched_ts": 1770235102,
+     "launched_ts": null,
      "first_buy_sig": "XBgmi5G52VgbmWkemdyb5yuU8S9ukVBb4DUwYVE6XCog9Bqixk1UP2CRPDPvpJEi1oUMpV28ERcxpczw4LRxzBE",
      "verified": false,
      "flags": []
@@ -10618,7 +10618,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "GLy5g87gQceq5fcrWn2UgDXACYzQa3pCGcQ1jSt5BAGS",
-     "symbol": "",
+     "symbol": "TAILWIND",
      "cost_usd": 5000.0,
      "proceeds_usd": 10098.98,
      "value_usd": 0.0,
@@ -10628,7 +10628,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1768575197,
      "last_trade_ts": 1768581142,
-     "launched_ts": null,
+     "launched_ts": 1768573987,
      "first_buy_sig": "2pinBSaCH28Rs4fq9HwZkqhnhgQF2ArXZaPpp7H6JtjZ9JMhoV8iFgmW4spUupcnjqi8qN5vonSYBxKx56miADCf",
      "verified": false,
      "flags": []
@@ -10652,7 +10652,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "HephxhDavKo6joaqQe7ELo4cu7r636f8RXFgg7evBAGS",
-     "symbol": "",
+     "symbol": "SLOPCRAFT",
      "cost_usd": 11000.0,
      "proceeds_usd": 10492.71,
      "value_usd": 0.0,
@@ -10662,7 +10662,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1768573686,
      "last_trade_ts": 1768576439,
-     "launched_ts": null,
+     "launched_ts": 1768136085,
      "first_buy_sig": "2ZP6PXypbdw1yJivv2UFyndcyaAVxRxS2ZtuYpfEs2qCU2GDvtHHwyotX7N9KohTuuSu7T99yzs5ee5f2ss1gc8i",
      "verified": false,
      "flags": []
@@ -10686,7 +10686,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "axUxN2q4AWzHaU6LXmjqQh7KEjaXDPKScjmzwEBpump",
-     "symbol": "",
+     "symbol": "Grandma",
      "cost_usd": 5000.0,
      "proceeds_usd": 4143.85,
      "value_usd": 0.0,
@@ -10696,7 +10696,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1768495842,
      "last_trade_ts": 1768521328,
-     "launched_ts": null,
+     "launched_ts": 1768366403,
      "first_buy_sig": "3wuEAC3Dyxq8AvEfmJD5HktrUQmtxph7WZbfBFkygnGgtUSRQomBxocdHoo4UAvcBRCxCcCq9zJbdVVWRaWNoSxv",
      "verified": false,
      "flags": []
@@ -10873,7 +10873,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "7EW5dDD6MYJK4PcZ89MGApJQwWeDEeNgH4NCVU4qpump",
-     "symbol": "",
+     "symbol": "PURCH",
      "cost_usd": 4361.0,
      "proceeds_usd": 1738.13,
      "value_usd": 0.0,
@@ -10883,14 +10883,14 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1766068675,
      "last_trade_ts": 1766139029,
-     "launched_ts": null,
+     "launched_ts": 1765992320,
      "first_buy_sig": "PbgutauZxWio7DeGES7DENCZqZwqoUkchKh6SYoqumwezTcE7n3JviJKVYQmp6SZeWRQz48Nk5aW5BMteYkXNCH",
      "verified": false,
      "flags": []
     },
     {
      "mint": "9XWWHExgN4yvyLRskzzfcr5AcBaqQ6UtwcDSVpUBsoar",
-     "symbol": "CPT",
+     "symbol": "",
      "cost_usd": 7000.0,
      "proceeds_usd": 5971.98,
      "value_usd": 0.0,
@@ -10900,7 +10900,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1765548995,
      "last_trade_ts": 1765551567,
-     "launched_ts": 1762459735,
+     "launched_ts": null,
      "first_buy_sig": "gdpxPx3a2hKJM5zWc2imvxPS96tfc1wU6oFirpxVrv4AyFNcEvTMcFMnpy6RXJ71otDL8a7jJyMBFcDhhWGkywd",
      "verified": true,
      "flags": []
@@ -11001,7 +11001,7 @@ window.GEM_WALLETS = {
     "gem_profit_usd": 0,
     "hit_rate": 0.0,
     "unverified": 54,
-    "tx_count": 2409
+    "tx_count": 2407
    },
    "reasons": [
     "0 winning trade(s) (5x+ on verified coins); needs 5",
@@ -11189,7 +11189,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "5bZvQWq86Ug54VAaNpxxebzR9cAHCLgo9AMVHnuANdev",
-     "symbol": "",
+     "symbol": "PANDORA",
      "cost_usd": 5000.0,
      "proceeds_usd": 4956.93,
      "value_usd": 0.0,
@@ -11199,7 +11199,7 @@ window.GEM_WALLETS = {
      "sells": 2,
      "first_buy_ts": 1761623707,
      "last_trade_ts": 1761624911,
-     "launched_ts": null,
+     "launched_ts": 1761609255,
      "first_buy_sig": "3htGGMvtBKuzSpZbahxZEPzu9HAosfxzCCgdigyFkwnzKZeTfB7VAgrZbUb3xui8mK4aDnWLVFW96U1ceNx4BUnc",
      "verified": false,
      "flags": []
@@ -11274,7 +11274,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "qnko6WJGEwEU3JYQFZakLe9V8dmS4YAXFARHeRipump",
-     "symbol": "",
+     "symbol": "LIL",
      "cost_usd": 4800.0,
      "proceeds_usd": 4830.86,
      "value_usd": 0.0,
@@ -11284,7 +11284,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1761566884,
      "last_trade_ts": 1761582586,
-     "launched_ts": null,
+     "launched_ts": 1760974010,
      "first_buy_sig": "2pvtaPvSGbtezajUB9vivwAmAs5EQdLQ4MQXRVkLtcB3k18hXSH4PF5NgMFP7BJ4ySR22wenZdyicQYRAr84KDrU",
      "verified": true,
      "flags": []
@@ -11325,7 +11325,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "CeFrV65BuLHSsa4XGjaJau1af8Jr8e6Kxqc1iixwpump",
-     "symbol": "klout",
+     "symbol": "",
      "cost_usd": 2500.0,
      "proceeds_usd": 2499.94,
      "value_usd": 0.0,
@@ -11335,7 +11335,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1761494010,
      "last_trade_ts": 1761495054,
-     "launched_ts": 1761157920,
+     "launched_ts": null,
      "first_buy_sig": "2uPfpbDKeN9wjDzdqYLTpRTGfU2vrRfid592x2J5PUTSVgPmitsCJm4G5cQ5sBwdQAzsDm7JaUTkVRjqXJHDhmCS",
      "verified": false,
      "flags": []
@@ -11488,14 +11488,14 @@ window.GEM_WALLETS = {
      "sells": 17,
      "first_buy_ts": 1761370248,
      "last_trade_ts": 1761401492,
-     "launched_ts": 1761833110,
+     "launched_ts": 1723042425,
      "first_buy_sig": "5ukUDvQsbNXKLZrL69R7H2b3Cvj6J7jQUaMbmbRy4ULsVw3E5X9VgcnsxxqruMJcdrDsTwBMPkCBXntxufimsv4o",
      "verified": true,
      "flags": []
     },
     {
      "mint": "CuXmQvh4DVTdWBdC2d3pNq8UXqbKJ3w9RPBTAALcKcTb",
-     "symbol": "DIRA",
+     "symbol": "",
      "cost_usd": 16500.0,
      "proceeds_usd": 20352.48,
      "value_usd": 0.0,
@@ -11505,7 +11505,7 @@ window.GEM_WALLETS = {
      "sells": 20,
      "first_buy_ts": 1761368093,
      "last_trade_ts": 1761376774,
-     "launched_ts": 1747229990,
+     "launched_ts": null,
      "first_buy_sig": "TUN8vxsuTFWgivfbhmAoU62798Twt811zRXjoUUmaWkee1pgKaPzV6KweP5Exj714YuHhLaEm1KTmBabpSjEtbY",
      "verified": false,
      "flags": []
@@ -11607,7 +11607,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1761225606,
      "last_trade_ts": 1761226323,
-     "launched_ts": 1761396180,
+     "launched_ts": 1761224400,
      "first_buy_sig": "2T97hTCV7FYnsWiRkSYSJAcRHgqhtT5AqnQupR4H8UASMHmNYfo5bcS6B72bFYV5bGh8vzx3cNwsNADUf1xBWrCP",
      "verified": true,
      "flags": []
@@ -11665,7 +11665,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "2hXQn7nJbh2XFTxvtyKb5mKfnScuoiC1Sm8rnWydpump",
-     "symbol": "BREW",
+     "symbol": "",
      "cost_usd": 11000.0,
      "proceeds_usd": 12070.89,
      "value_usd": 0.0,
@@ -11675,7 +11675,7 @@ window.GEM_WALLETS = {
      "sells": 7,
      "first_buy_ts": 1761063060,
      "last_trade_ts": 1761322998,
-     "launched_ts": 1739205296,
+     "launched_ts": null,
      "first_buy_sig": "2AF1c6hBdWVDUuPRfg4pVRTTnjqmYs78nzQQQigAwaRhcAVBzTpph6R2KLzqGAQZaehMHEgs8XjytbaKTNCXpMDj",
      "verified": false,
      "flags": []
@@ -11903,7 +11903,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "2dPkLQi1WLkrbQbBAS9d8GHARF4oWQXFXrUbMq7bstar",
-     "symbol": "",
+     "symbol": "STAR",
      "cost_usd": 12100.0,
      "proceeds_usd": 14296.92,
      "value_usd": 0.0,
@@ -11913,14 +11913,14 @@ window.GEM_WALLETS = {
      "sells": 17,
      "first_buy_ts": 1760451271,
      "last_trade_ts": 1760466418,
-     "launched_ts": null,
+     "launched_ts": 1751328735,
      "first_buy_sig": "5sRsd6CH5KyDAw9eCz1YJ1JtP5ktksZbFkCYjpYVvXoZPmzw895FoRxHPGymdY45NsMWvhWvXHt7eAX8MLiVgK6X",
      "verified": false,
      "flags": []
     },
     {
      "mint": "3MLpX3VviXDhzZzQwFMHXSRSdXvWWsycLEt3xcTapump",
-     "symbol": "",
+     "symbol": "WAGER",
      "cost_usd": 3900.0,
      "proceeds_usd": 4140.82,
      "value_usd": 0.0,
@@ -11930,7 +11930,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1760419396,
      "last_trade_ts": 1760427278,
-     "launched_ts": null,
+     "launched_ts": 1758260913,
      "first_buy_sig": "66pmc7unfV1rJwXpsDNNEYadmGT3GMek1CVTJiAgaSjdEn2aSAgG71b3KtaZxeky9HkPNLU6KrRxFRgF1BqAPa4r",
      "verified": false,
      "flags": []
@@ -12007,7 +12007,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "Egs8S3cnfyYHBHiczH5d6v2Xj47AiSaD8gXm9xLkBAGS",
-     "symbol": "TREMOR",
+     "symbol": "",
      "cost_usd": 5510.0,
      "proceeds_usd": 5500.2,
      "value_usd": 0.0,
@@ -12017,7 +12017,7 @@ window.GEM_WALLETS = {
      "sells": 2,
      "first_buy_ts": 1760356947,
      "last_trade_ts": 1760376880,
-     "launched_ts": 1757437131,
+     "launched_ts": null,
      "first_buy_sig": "FuGFXk6SAMXfFVQ4aRPVUK4aec1EZTMA7wcRz7WFSiQzKLFvECSX3eDvB56EAsNajgp4LcrhCiJpvuT2xpj4gbT",
      "verified": false,
      "flags": []
@@ -12067,7 +12067,7 @@ window.GEM_WALLETS = {
     "gem_profit_usd": 0,
     "hit_rate": 0.0,
     "unverified": 12,
-    "tx_count": 2847
+    "tx_count": 2858
    },
    "reasons": [
     "0 winning trade(s) (5x+ on verified coins); needs 5",
@@ -12206,7 +12206,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "7t1T28iMh5GsW8oTMx52x3u3M3hDbaY8psbL3rZ6BMrn",
-     "symbol": "",
+     "symbol": "TrackedBio",
      "cost_usd": 2000.0,
      "proceeds_usd": 3170.0,
      "value_usd": 0.0,
@@ -12216,7 +12216,7 @@ window.GEM_WALLETS = {
      "sells": 3,
      "first_buy_ts": 1777528494,
      "last_trade_ts": 1777830859,
-     "launched_ts": null,
+     "launched_ts": 1732191957,
      "first_buy_sig": "FsVQUGHBjSy3TUVrxdRCH1i1BGyzduVFA5GBTctR94tMwRNtR8UbsMipX6wyCsq1jvycaqmNyuPFYYgPC3b58QV",
      "verified": true,
      "flags": []
@@ -12233,7 +12233,7 @@ window.GEM_WALLETS = {
      "sells": 4,
      "first_buy_ts": 1773604997,
      "last_trade_ts": 1774465359,
-     "launched_ts": 1761833110,
+     "launched_ts": 1723042425,
      "first_buy_sig": "2uTXMfrQDCSkxjiCA4Lsd5zp1Js9iVy6r52Q92FR56Y4rXzjod5jXj4ALCGd3AbJXHxQyXBkySxJuMx3UwAz5WTz",
      "verified": true,
      "flags": []
@@ -12250,7 +12250,7 @@ window.GEM_WALLETS = {
      "sells": 29,
      "first_buy_ts": 1772516291,
      "last_trade_ts": 1794507409,
-     "launched_ts": 1730125547,
+     "launched_ts": 1730159833,
      "first_buy_sig": "2c9VqZJXptntgB1uyFGenWWw2g1Bgr9kTNiZiiw8epDgZPSPCe6oy72H2kuN2V6tJW5SKyD12JSStsegoETkk6e9",
      "verified": true,
      "flags": [
@@ -12330,9 +12330,9 @@ window.GEM_WALLETS = {
      "symbol": "MUSHU",
      "cost_usd": 5305.0,
      "proceeds_usd": 4.53,
-     "value_usd": 311.42,
+     "value_usd": 276.9,
      "profit_usd": -5300.47,
-     "multiple": 0.06,
+     "multiple": 0.05,
      "buys": 10,
      "sells": 1,
      "first_buy_ts": 1770438069,
@@ -12361,7 +12361,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "7EW5dDD6MYJK4PcZ89MGApJQwWeDEeNgH4NCVU4qpump",
-     "symbol": "",
+     "symbol": "PURCH",
      "cost_usd": 9913.8,
      "proceeds_usd": 9979.26,
      "value_usd": 0.0,
@@ -12371,7 +12371,7 @@ window.GEM_WALLETS = {
      "sells": 7,
      "first_buy_ts": 1769984896,
      "last_trade_ts": 1769993014,
-     "launched_ts": null,
+     "launched_ts": 1765992320,
      "first_buy_sig": "3PhusoYtSYAyvf23tdMgGdm5kcchW15BgjHVzVZro81i5kT8B4auF5hGPHFRyVX5VFnCoDgwvxhi3VtQVJrYezZd",
      "verified": false,
      "flags": []
@@ -12590,7 +12590,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "HBeaQ6Pn5n29iqzkffnXbC9ugWEdEJXUmdn6pGzbpump",
-     "symbol": "",
+     "symbol": "FATCAT",
      "cost_usd": 200.0,
      "proceeds_usd": 436.97,
      "value_usd": 0.0,
@@ -12600,7 +12600,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1786483960,
      "last_trade_ts": 1786561130,
-     "launched_ts": null,
+     "launched_ts": 1786218294,
      "first_buy_sig": "5NK6m7hRRuGSwwYuaTjv7LjjXdfZqJWKebWji1gi3DpLn17iy4nPi2nwYn8Zxxqtb44U5LcJpbbKNh45Zu3jHoAX",
      "verified": false,
      "flags": []
@@ -12624,7 +12624,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "3kC6gheQ5fxK8iKWWDHeomHU5Z6U2dUWfqEK6dpLpump",
-     "symbol": "learing",
+     "symbol": "",
      "cost_usd": 1000.0,
      "proceeds_usd": 360.85,
      "value_usd": 0.0,
@@ -12634,7 +12634,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1777402964,
      "last_trade_ts": 1777495159,
-     "launched_ts": 1766861811,
+     "launched_ts": null,
      "first_buy_sig": "3Eeuya3NQ2KWDDPfwUVqUguSgTQXRYAjo6bXRFH12iR5P4CW8VPDzhxEmzDextzVEZJj3c2jfywnnUC2pKPZeEHF",
      "verified": false,
      "flags": []
@@ -12675,7 +12675,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "CJUrENDAuSm4FxxziUgftnUJqqXjm4VL1zhJgwXupump",
-     "symbol": "HENRY",
+     "symbol": "",
      "cost_usd": 3000.0,
      "proceeds_usd": 2620.58,
      "value_usd": 0.0,
@@ -12685,7 +12685,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1777245281,
      "last_trade_ts": 1777260944,
-     "launched_ts": 1777173480,
+     "launched_ts": null,
      "first_buy_sig": "3utko2RrWdoKxu8EtV3d2sV9xm1v2EtwMQz5QkWGd2UHGdPKSAadvoM55yx9tcNQtMLF3eDKxUnx4UJ4RXAAErwt",
      "verified": false,
      "flags": []
@@ -12726,7 +12726,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "95AumfAbkHPRuE9TXkggPDcFjE77Wfi3KfAGHYzvpump",
-     "symbol": "Choppelganger",
+     "symbol": "",
      "cost_usd": 1000.0,
      "proceeds_usd": 330.76,
      "value_usd": 0.0,
@@ -12736,7 +12736,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1776900464,
      "last_trade_ts": 1776905207,
-     "launched_ts": 1776895196,
+     "launched_ts": null,
      "first_buy_sig": "3psR6UzU5yS93SPkg11JjLKRDLt75Qm2DeL8rU1VSFEhfHFxKKmbzLSvTZAr9WcLrKvR8RdmPX5QaJGVZkpqCDGL",
      "verified": false,
      "flags": []
@@ -12913,7 +12913,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "EtL967sgMgeDDSUrNhtQrbhe4T92idzqf4VuA6H7uGfQ",
-     "symbol": "",
+     "symbol": "MAYA",
      "cost_usd": 5000.0,
      "proceeds_usd": 4757.71,
      "value_usd": 0.0,
@@ -12923,14 +12923,14 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1771290816,
      "last_trade_ts": 1771291041,
-     "launched_ts": null,
+     "launched_ts": 1771287831,
      "first_buy_sig": "45hP98NpFTtHyCw59g3dwGezhPLEiftciLQyp9zNywiteikm5ZHHFLAN9rjxfS5GuNp3bQFmn4SpSJEDiQLBWHip",
      "verified": false,
      "flags": []
     },
     {
      "mint": "3GwPUbJauo9qRoX2h1ANj15RGn9L7GVLG67kWCAjbonk",
-     "symbol": "",
+     "symbol": "BONKWHEEL",
      "cost_usd": 1000.0,
      "proceeds_usd": 840.75,
      "value_usd": 0.0,
@@ -12940,7 +12940,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1770667759,
      "last_trade_ts": 1770667801,
-     "launched_ts": null,
+     "launched_ts": 1770667341,
      "first_buy_sig": "2z9yN8WPvyKwszD8XK7XeLp3ixDm7tdkHLWfs5p24UpSANkn5jjNwHhyW4SMMuaouDJ22p7aVf2aDatBMLzVVd35",
      "verified": false,
      "flags": []
@@ -12998,7 +12998,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "DEffWzJyaFRNyA4ogUox631hfHuv3KLeCcpBh2ipBAGS",
-     "symbol": "",
+     "symbol": "X1XHLOL",
      "cost_usd": 3500.0,
      "proceeds_usd": 3005.44,
      "value_usd": 0.0,
@@ -13008,14 +13008,14 @@ window.GEM_WALLETS = {
      "sells": 2,
      "first_buy_ts": 1769972154,
      "last_trade_ts": 1769976568,
-     "launched_ts": null,
+     "launched_ts": 1768579482,
      "first_buy_sig": "cmznDmgGzxe9n5wCvRvGmSRLtQ3CHzuKNK9jPmPD2sFcc7fa9JF56BvkYpLg4rhPYRF8iDHr2gXobMPfK8NEexe",
      "verified": false,
      "flags": []
     },
     {
      "mint": "7EW5dDD6MYJK4PcZ89MGApJQwWeDEeNgH4NCVU4qpump",
-     "symbol": "",
+     "symbol": "PURCH",
      "cost_usd": 59000.0,
      "proceeds_usd": 20795.97,
      "value_usd": 0.0,
@@ -13025,14 +13025,14 @@ window.GEM_WALLETS = {
      "sells": 7,
      "first_buy_ts": 1769970175,
      "last_trade_ts": 1770243645,
-     "launched_ts": null,
+     "launched_ts": 1765992320,
      "first_buy_sig": "2i8NDSwBqPN1sLDSMgB4kA6N92px31JDM7MqyyfY5j8teoLxn9JEzcPQAjBQV77uqUEEe71KyLRAiLJA8MxUTEGo",
      "verified": false,
      "flags": []
     },
     {
      "mint": "DgN9zcmQgWF98qkhoMEshq7G4eRDjxcHoXvijfffBAGS",
-     "symbol": "",
+     "symbol": "TOWN",
      "cost_usd": 9000.0,
      "proceeds_usd": 5788.2,
      "value_usd": 0.0,
@@ -13042,7 +13042,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1769872194,
      "last_trade_ts": 1769884986,
-     "launched_ts": null,
+     "launched_ts": 1769842718,
      "first_buy_sig": "3o8WwgHdy4vxqGeJzA6mz8AdUnDvtY7przqB4RbQEuoovr2v9wNh7kWeqq62AMFB9DXfC515MsdKcDbmHfUYw63V",
      "verified": false,
      "flags": []
@@ -13117,7 +13117,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "CTaQCjEs7UHscQmX4f5r3NqyiMFMxAHNgyNxxXhgpump",
-     "symbol": "",
+     "symbol": "Robobook",
      "cost_usd": 3500.0,
      "proceeds_usd": 2191.11,
      "value_usd": 0.0,
@@ -13127,14 +13127,14 @@ window.GEM_WALLETS = {
      "sells": 2,
      "first_buy_ts": 1769779934,
      "last_trade_ts": 1769781522,
-     "launched_ts": null,
+     "launched_ts": 1769776241,
      "first_buy_sig": "2rMiyrgzyXk5jbc5MTXe5AME2Jhf8nen5ADYJZiQsCD1fHuVHAKRPXkJBALu34TMoKw2Fkx2XUB5UYAMvw8DSGJG",
      "verified": false,
      "flags": []
     },
     {
      "mint": "HkBWJJiaUW5Kod4HpHWZiGD9PQVipmMiPDgiRPcNpump",
-     "symbol": "crust",
+     "symbol": "",
      "cost_usd": 1500.0,
      "proceeds_usd": 933.15,
      "value_usd": 0.0,
@@ -13144,7 +13144,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1769778880,
      "last_trade_ts": 1769782427,
-     "launched_ts": 1769761343,
+     "launched_ts": null,
      "first_buy_sig": "3Cbmf944ra8RwxTn2H1VLR6EXKJfh1CMhC2cAg8Xo2QRVK3uUGNDhJbsccGEJ3Tc2GmFhTsg6Ha2CfFmQz3dx67g",
      "verified": true,
      "flags": []
@@ -13287,7 +13287,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "HXU8HiXKeMBTZ9QCSxWrdGySBhbHeJLhGbY6b4z6BAGS",
-     "symbol": "",
+     "symbol": "GRU",
      "cost_usd": 200.0,
      "proceeds_usd": 195.95,
      "value_usd": 0.0,
@@ -13297,7 +13297,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1768966829,
      "last_trade_ts": 1768966841,
-     "launched_ts": null,
+     "launched_ts": 1768581820,
      "first_buy_sig": "3sjWNSxJ8f9vC1G8emizePNdKxXUQZodrSwcoGVWG5gTDmLRqoGyYLFaAT9QzxNJ8LzkmFA5hiHyL3kPpsTg2cUe",
      "verified": false,
      "flags": []
@@ -13338,7 +13338,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "9Wyb1S1mnm6KySHFPTnqi2uyyS6c1aE7c4Vpvw91BAGS",
-     "symbol": "",
+     "symbol": "ZACHXBT",
      "cost_usd": 1700.0,
      "proceeds_usd": 798.25,
      "value_usd": 0.0,
@@ -13348,7 +13348,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1768914147,
      "last_trade_ts": 1768916460,
-     "launched_ts": null,
+     "launched_ts": 1768910740,
      "first_buy_sig": "kZM328eZ76dbgGS4sVAbn5hwNQFUYe1tcgcUNtdnDsDZn6hyDsiVizKEi65PFh498P5tAyTxer8VrA9DWNAKtct",
      "verified": false,
      "flags": []
@@ -13400,6 +13400,44 @@ window.GEM_WALLETS = {
    ],
    "gem_hits_in_search": 0,
    "early_hits_in_search": 4,
+   "stats": {
+    "trades": 0,
+    "judged": 0,
+    "open": 0,
+    "gems": 0,
+    "wins_min_multiple": 0,
+    "losses": 0,
+    "min_multiple": null,
+    "median_multiple": null,
+    "best_multiple": null,
+    "invested_usd": 0,
+    "realized_usd": 0,
+    "gem_profit_usd": 0,
+    "hit_rate": null,
+    "unverified": 0,
+    "tx_count": 3000
+   },
+   "reasons": [
+    "too active (3,000+ transactions): bot / scalper, not a gem hunter",
+    "0 winning trade(s) (5x+ on verified coins); needs 5"
+   ],
+   "flags": [],
+   "notes": [],
+   "data_source": "helius",
+   "gems": [],
+   "trades": []
+  },
+  {
+   "wallet": "CHvWpTWTZXUMvWfX7jmy8vhHbAqn6YvLc8wBxXYi4KiW",
+   "tier": "REJECTED",
+   "labels": [
+    "early buyer on 3 big coins: ZCAT early $345, KNOTS early $632, RUSH early $95"
+   ],
+   "sources": [
+    "verified-early"
+   ],
+   "gem_hits_in_search": 0,
+   "early_hits_in_search": 3,
    "stats": {
     "trades": 0,
     "judged": 0,
@@ -13542,10 +13580,10 @@ window.GEM_WALLETS = {
    "trades": []
   },
   {
-   "wallet": "CHvWpTWTZXUMvWfX7jmy8vhHbAqn6YvLc8wBxXYi4KiW",
+   "wallet": "7CgG2UJ2WqirVGHKeRhBynQi5a2Tm9M7PtEmadrYepso",
    "tier": "REJECTED",
    "labels": [
-    "early buyer on 2 big coins: ZCAT early $345, RUSH early $95"
+    "early buyer on 2 big coins: ZCAT early $62, KNOTS early $103"
    ],
    "sources": [
     "verified-early"
@@ -13580,49 +13618,11 @@ window.GEM_WALLETS = {
    "trades": []
   },
   {
-   "wallet": "SF9TGdsfTPcA3ZVmPdPtYphgzRg6ZqUY4hnjPgjD1MW",
+   "wallet": "9BMzTpSo4URse1oN666pmexhdjpU1vA5p7LtroCFQdLU",
    "tier": "REJECTED",
    "labels": [
-    "early buyer on 2 big coins: Buttcoin early $140, MANIFEST early $43"
-   ],
-   "sources": [
-    "verified-early"
-   ],
-   "gem_hits_in_search": 0,
-   "early_hits_in_search": 2,
-   "stats": {
-    "trades": 0,
-    "judged": 0,
-    "open": 0,
-    "gems": 0,
-    "wins_min_multiple": 0,
-    "losses": 0,
-    "min_multiple": null,
-    "median_multiple": null,
-    "best_multiple": null,
-    "invested_usd": 0,
-    "realized_usd": 0,
-    "gem_profit_usd": 0,
-    "hit_rate": null,
-    "unverified": 0,
-    "tx_count": 3000
-   },
-   "reasons": [
-    "too active (3,000+ transactions): bot / scalper, not a gem hunter",
-    "0 winning trade(s) (5x+ on verified coins); needs 5"
-   ],
-   "flags": [],
-   "notes": [],
-   "data_source": "helius",
-   "gems": [],
-   "trades": []
-  },
-  {
-   "wallet": "3ctCh8gMEGJyMJ4LJVE4ba4TJhxsz66XojUUBRdVc7Lu",
-   "tier": "REJECTED",
-   "labels": [
-    "Pump.fun daily #8 RustyR ($23.7k)",
-    "Pump.fun weekly #8 RustyR ($57.8k)"
+    "Pump.fun daily #1 Aurelius ($137.1k)",
+    "Pump.fun weekly #7 Aurelius ($68.5k)"
    ],
    "sources": [
     "pump.fun daily",
@@ -13658,316 +13658,14 @@ window.GEM_WALLETS = {
    "trades": []
   },
   {
-   "wallet": "AcoNeFQsTPYs7ZrH8RMWaxxGJTTQJJ4H5aTXmptaz5UK",
-   "tier": "REJECTED",
-   "labels": [
-    "Pump.fun daily #3 ily ($30.7k)"
-   ],
-   "sources": [
-    "pump.fun daily"
-   ],
-   "gem_hits_in_search": 0,
-   "early_hits_in_search": 0,
-   "stats": {
-    "trades": 0,
-    "judged": 0,
-    "open": 0,
-    "gems": 0,
-    "wins_min_multiple": 0,
-    "losses": 0,
-    "min_multiple": null,
-    "median_multiple": null,
-    "best_multiple": null,
-    "invested_usd": 0,
-    "realized_usd": 0,
-    "gem_profit_usd": 0,
-    "hit_rate": null,
-    "unverified": 0,
-    "tx_count": 3000
-   },
-   "reasons": [
-    "too active (3,000+ transactions): bot / scalper, not a gem hunter",
-    "0 winning trade(s) (5x+ on verified coins); needs 5"
-   ],
-   "flags": [],
-   "notes": [],
-   "data_source": "helius",
-   "gems": [],
-   "trades": []
-  },
-  {
-   "wallet": "GgbCFRHHAPv5i1fqt1D1buf8FPNA31oKrkZvXDyZymsT",
-   "tier": "REJECTED",
-   "labels": [
-    "Pump.fun daily #4 losther ($28.9k)"
-   ],
-   "sources": [
-    "pump.fun daily"
-   ],
-   "gem_hits_in_search": 0,
-   "early_hits_in_search": 0,
-   "stats": {
-    "trades": 0,
-    "judged": 0,
-    "open": 0,
-    "gems": 0,
-    "wins_min_multiple": 0,
-    "losses": 0,
-    "min_multiple": null,
-    "median_multiple": null,
-    "best_multiple": null,
-    "invested_usd": 0,
-    "realized_usd": 0,
-    "gem_profit_usd": 0,
-    "hit_rate": null,
-    "unverified": 0,
-    "tx_count": 3000
-   },
-   "reasons": [
-    "too active (3,000+ transactions): bot / scalper, not a gem hunter",
-    "0 winning trade(s) (5x+ on verified coins); needs 5"
-   ],
-   "flags": [],
-   "notes": [],
-   "data_source": "helius",
-   "gems": [],
-   "trades": []
-  },
-  {
-   "wallet": "87rRdssFiTJKY4MGARa4G5vQ31hmR7MxSmhzeaJ5AAxJ",
-   "tier": "REJECTED",
-   "labels": [
-    "Pump.fun daily #5 Dior ($28.0k)"
-   ],
-   "sources": [
-    "pump.fun daily"
-   ],
-   "gem_hits_in_search": 0,
-   "early_hits_in_search": 0,
-   "stats": {
-    "trades": 0,
-    "judged": 0,
-    "open": 0,
-    "gems": 0,
-    "wins_min_multiple": 0,
-    "losses": 0,
-    "min_multiple": null,
-    "median_multiple": null,
-    "best_multiple": null,
-    "invested_usd": 0,
-    "realized_usd": 0,
-    "gem_profit_usd": 0,
-    "hit_rate": null,
-    "unverified": 0,
-    "tx_count": 3000
-   },
-   "reasons": [
-    "too active (3,000+ transactions): bot / scalper, not a gem hunter",
-    "0 winning trade(s) (5x+ on verified coins); needs 5"
-   ],
-   "flags": [],
-   "notes": [],
-   "data_source": "helius",
-   "gems": [],
-   "trades": []
-  },
-  {
-   "wallet": "FniZYxox48b6FPfJC9XZVAdVT3fQ6dUiXzQ5ZBjUCyz6",
-   "tier": "REJECTED",
-   "labels": [
-    "Pump.fun daily #6 CORLEONE888 ($26.4k)"
-   ],
-   "sources": [
-    "pump.fun daily"
-   ],
-   "gem_hits_in_search": 0,
-   "early_hits_in_search": 0,
-   "stats": {
-    "trades": 0,
-    "judged": 0,
-    "open": 0,
-    "gems": 0,
-    "wins_min_multiple": 0,
-    "losses": 0,
-    "min_multiple": null,
-    "median_multiple": null,
-    "best_multiple": null,
-    "invested_usd": 0,
-    "realized_usd": 0,
-    "gem_profit_usd": 0,
-    "hit_rate": null,
-    "unverified": 0,
-    "tx_count": 3000
-   },
-   "reasons": [
-    "too active (3,000+ transactions): bot / scalper, not a gem hunter",
-    "0 winning trade(s) (5x+ on verified coins); needs 5"
-   ],
-   "flags": [],
-   "notes": [],
-   "data_source": "helius",
-   "gems": [],
-   "trades": []
-  },
-  {
-   "wallet": "9qpucJgTkTVSbMPksG4fequu9STgFxr9AQmLN25MwiBV",
-   "tier": "REJECTED",
-   "labels": [
-    "Pump.fun daily #7 FrostxXBT ($26.3k)"
-   ],
-   "sources": [
-    "pump.fun daily"
-   ],
-   "gem_hits_in_search": 0,
-   "early_hits_in_search": 0,
-   "stats": {
-    "trades": 0,
-    "judged": 0,
-    "open": 0,
-    "gems": 0,
-    "wins_min_multiple": 0,
-    "losses": 0,
-    "min_multiple": null,
-    "median_multiple": null,
-    "best_multiple": null,
-    "invested_usd": 0,
-    "realized_usd": 0,
-    "gem_profit_usd": 0,
-    "hit_rate": null,
-    "unverified": 0,
-    "tx_count": 3000
-   },
-   "reasons": [
-    "too active (3,000+ transactions): bot / scalper, not a gem hunter",
-    "0 winning trade(s) (5x+ on verified coins); needs 5"
-   ],
-   "flags": [],
-   "notes": [],
-   "data_source": "helius",
-   "gems": [],
-   "trades": []
-  },
-  {
-   "wallet": "4hSXPtxZgXFpo6Vxq9yqxNjcBoqWN3VoaPJWonUtupzD",
-   "tier": "REJECTED",
-   "labels": [
-    "Pump.fun daily #9 PortaP ($23.5k)"
-   ],
-   "sources": [
-    "pump.fun daily"
-   ],
-   "gem_hits_in_search": 0,
-   "early_hits_in_search": 0,
-   "stats": {
-    "trades": 0,
-    "judged": 0,
-    "open": 0,
-    "gems": 0,
-    "wins_min_multiple": 0,
-    "losses": 0,
-    "min_multiple": null,
-    "median_multiple": null,
-    "best_multiple": null,
-    "invested_usd": 0,
-    "realized_usd": 0,
-    "gem_profit_usd": 0,
-    "hit_rate": null,
-    "unverified": 0,
-    "tx_count": 3000
-   },
-   "reasons": [
-    "too active (3,000+ transactions): bot / scalper, not a gem hunter",
-    "0 winning trade(s) (5x+ on verified coins); needs 5"
-   ],
-   "flags": [],
-   "notes": [],
-   "data_source": "helius",
-   "gems": [],
-   "trades": []
-  },
-  {
-   "wallet": "VJSDW6S74YXR4rRR9P4xwhMvLZJQMhrUb8XMFirUsy1",
-   "tier": "REJECTED",
-   "labels": [
-    "Pump.fun daily #10 beanzzsol ($23.3k)"
-   ],
-   "sources": [
-    "pump.fun daily"
-   ],
-   "gem_hits_in_search": 0,
-   "early_hits_in_search": 0,
-   "stats": {
-    "trades": 0,
-    "judged": 0,
-    "open": 0,
-    "gems": 0,
-    "wins_min_multiple": 0,
-    "losses": 0,
-    "min_multiple": null,
-    "median_multiple": null,
-    "best_multiple": null,
-    "invested_usd": 0,
-    "realized_usd": 0,
-    "gem_profit_usd": 0,
-    "hit_rate": null,
-    "unverified": 0,
-    "tx_count": 3000
-   },
-   "reasons": [
-    "too active (3,000+ transactions): bot / scalper, not a gem hunter",
-    "0 winning trade(s) (5x+ on verified coins); needs 5"
-   ],
-   "flags": [],
-   "notes": [],
-   "data_source": "helius",
-   "gems": [],
-   "trades": []
-  },
-  {
-   "wallet": "9BMzTpSo4URse1oN666pmexhdjpU1vA5p7LtroCFQdLU",
-   "tier": "REJECTED",
-   "labels": [
-    "Pump.fun weekly #1 Aurelius ($178.9k)"
-   ],
-   "sources": [
-    "pump.fun weekly"
-   ],
-   "gem_hits_in_search": 0,
-   "early_hits_in_search": 0,
-   "stats": {
-    "trades": 0,
-    "judged": 0,
-    "open": 0,
-    "gems": 0,
-    "wins_min_multiple": 0,
-    "losses": 0,
-    "min_multiple": null,
-    "median_multiple": null,
-    "best_multiple": null,
-    "invested_usd": 0,
-    "realized_usd": 0,
-    "gem_profit_usd": 0,
-    "hit_rate": null,
-    "unverified": 0,
-    "tx_count": 3000
-   },
-   "reasons": [
-    "too active (3,000+ transactions): bot / scalper, not a gem hunter",
-    "0 winning trade(s) (5x+ on verified coins); needs 5"
-   ],
-   "flags": [],
-   "notes": [],
-   "data_source": "helius",
-   "gems": [],
-   "trades": []
-  },
-  {
    "wallet": "4UrFSCrGxgoCtCUBAEZq7ZmPK3Pczkxx7PwYnkBMi1KR",
    "tier": "REJECTED",
    "labels": [
-    "Pump.fun weekly #2 J777Crypto ($172.3k)"
+    "Pump.fun daily #2 J777Crypto ($75.9k)",
+    "Pump.fun weekly #1 J777Crypto ($190.2k)"
    ],
    "sources": [
+    "pump.fun daily",
     "pump.fun weekly"
    ],
    "gem_hits_in_search": 0,
@@ -14003,9 +13701,11 @@ window.GEM_WALLETS = {
    "wallet": "Bmi9zf27MNN5pjCtyv2Y15TDQoYgcbcmPTxvEoQ6UwWs",
    "tier": "REJECTED",
    "labels": [
-    "Pump.fun weekly #3 Crypto_Keys ($126.6k)"
+    "Pump.fun daily #4 Crypto_Keys ($63.7k)",
+    "Pump.fun weekly #2 Crypto_Keys ($154.2k)"
    ],
    "sources": [
+    "pump.fun daily",
     "pump.fun weekly"
    ],
    "gem_hits_in_search": 0,
@@ -14038,88 +13738,14 @@ window.GEM_WALLETS = {
    "trades": []
   },
   {
-   "wallet": "EjhX8RakDRQzxg8YHAPDvVNPp2eog8bWX26KDmhivBhf",
+   "wallet": "HDixbrzwwLXczhDBk1JVrurPQsuLE8FUKnW2pucSXN3o",
    "tier": "REJECTED",
    "labels": [
-    "Pump.fun weekly #4 stanczyk ($101.8k)"
+    "Pump.fun daily #6 latentfish83215 ($48.8k)",
+    "Pump.fun weekly #10 latentfish83215 ($41.4k)"
    ],
    "sources": [
-    "pump.fun weekly"
-   ],
-   "gem_hits_in_search": 0,
-   "early_hits_in_search": 0,
-   "stats": {
-    "trades": 0,
-    "judged": 0,
-    "open": 0,
-    "gems": 0,
-    "wins_min_multiple": 0,
-    "losses": 0,
-    "min_multiple": null,
-    "median_multiple": null,
-    "best_multiple": null,
-    "invested_usd": 0,
-    "realized_usd": 0,
-    "gem_profit_usd": 0,
-    "hit_rate": null,
-    "unverified": 0,
-    "tx_count": 3000
-   },
-   "reasons": [
-    "too active (3,000+ transactions): bot / scalper, not a gem hunter",
-    "0 winning trade(s) (5x+ on verified coins); needs 5"
-   ],
-   "flags": [],
-   "notes": [],
-   "data_source": "helius",
-   "gems": [],
-   "trades": []
-  },
-  {
-   "wallet": "95TWoKkvv2z85EXBzd2z6NwbxH2f54AvwuCA9x3NoKep",
-   "tier": "REJECTED",
-   "labels": [
-    "Pump.fun weekly #5 killuacooks ($79.9k)"
-   ],
-   "sources": [
-    "pump.fun weekly"
-   ],
-   "gem_hits_in_search": 0,
-   "early_hits_in_search": 0,
-   "stats": {
-    "trades": 0,
-    "judged": 0,
-    "open": 0,
-    "gems": 0,
-    "wins_min_multiple": 0,
-    "losses": 0,
-    "min_multiple": null,
-    "median_multiple": null,
-    "best_multiple": null,
-    "invested_usd": 0,
-    "realized_usd": 0,
-    "gem_profit_usd": 0,
-    "hit_rate": null,
-    "unverified": 0,
-    "tx_count": 3000
-   },
-   "reasons": [
-    "too active (3,000+ transactions): bot / scalper, not a gem hunter",
-    "0 winning trade(s) (5x+ on verified coins); needs 5"
-   ],
-   "flags": [],
-   "notes": [],
-   "data_source": "helius",
-   "gems": [],
-   "trades": []
-  },
-  {
-   "wallet": "GNK5wwYHzBUUpJPzPbZJ8owZVgEy6pmtfkd2QwM27PG6",
-   "tier": "REJECTED",
-   "labels": [
-    "Pump.fun weekly #9 MetaJeff_86 ($53.6k)"
-   ],
-   "sources": [
+    "pump.fun daily",
     "pump.fun weekly"
    ],
    "gem_hits_in_search": 0,
@@ -14155,7 +13781,279 @@ window.GEM_WALLETS = {
    "wallet": "834ZWiqnaK9Byucxq2yWRK59qwjtUvP4pjYK2Zj1SZjS",
    "tier": "REJECTED",
    "labels": [
-    "Pump.fun weekly #10 vee_man ($52.5k)"
+    "Pump.fun daily #7 vee_man ($41.5k)",
+    "Pump.fun weekly #5 vee_man ($73.9k)"
+   ],
+   "sources": [
+    "pump.fun daily",
+    "pump.fun weekly"
+   ],
+   "gem_hits_in_search": 0,
+   "early_hits_in_search": 0,
+   "stats": {
+    "trades": 0,
+    "judged": 0,
+    "open": 0,
+    "gems": 0,
+    "wins_min_multiple": 0,
+    "losses": 0,
+    "min_multiple": null,
+    "median_multiple": null,
+    "best_multiple": null,
+    "invested_usd": 0,
+    "realized_usd": 0,
+    "gem_profit_usd": 0,
+    "hit_rate": null,
+    "unverified": 0,
+    "tx_count": 3000
+   },
+   "reasons": [
+    "too active (3,000+ transactions): bot / scalper, not a gem hunter",
+    "0 winning trade(s) (5x+ on verified coins); needs 5"
+   ],
+   "flags": [],
+   "notes": [],
+   "data_source": "helius",
+   "gems": [],
+   "trades": []
+  },
+  {
+   "wallet": "FniZYxox48b6FPfJC9XZVAdVT3fQ6dUiXzQ5ZBjUCyz6",
+   "tier": "REJECTED",
+   "labels": [
+    "Pump.fun daily #10 CORLEONE888 ($33.2k)",
+    "Pump.fun weekly #9 CORLEONE888 ($43.2k)"
+   ],
+   "sources": [
+    "pump.fun daily",
+    "pump.fun weekly"
+   ],
+   "gem_hits_in_search": 0,
+   "early_hits_in_search": 0,
+   "stats": {
+    "trades": 0,
+    "judged": 0,
+    "open": 0,
+    "gems": 0,
+    "wins_min_multiple": 0,
+    "losses": 0,
+    "min_multiple": null,
+    "median_multiple": null,
+    "best_multiple": null,
+    "invested_usd": 0,
+    "realized_usd": 0,
+    "gem_profit_usd": 0,
+    "hit_rate": null,
+    "unverified": 0,
+    "tx_count": 3000
+   },
+   "reasons": [
+    "too active (3,000+ transactions): bot / scalper, not a gem hunter",
+    "0 winning trade(s) (5x+ on verified coins); needs 5"
+   ],
+   "flags": [],
+   "notes": [],
+   "data_source": "helius",
+   "gems": [],
+   "trades": []
+  },
+  {
+   "wallet": "ardinRsN1mNYVeoJWTBsWeYeXvuR9UUDGMsCDKpb6AT",
+   "tier": "REJECTED",
+   "labels": [
+    "Pump.fun monthly #10 trunoest ($106.3k)",
+    "Kolscan daily #7 trunoest ($5,084)"
+   ],
+   "sources": [
+    "pump.fun monthly",
+    "kolscan"
+   ],
+   "gem_hits_in_search": 0,
+   "early_hits_in_search": 0,
+   "stats": {
+    "trades": 0,
+    "judged": 0,
+    "open": 0,
+    "gems": 0,
+    "wins_min_multiple": 0,
+    "losses": 0,
+    "min_multiple": null,
+    "median_multiple": null,
+    "best_multiple": null,
+    "invested_usd": 0,
+    "realized_usd": 0,
+    "gem_profit_usd": 0,
+    "hit_rate": null,
+    "unverified": 0,
+    "tx_count": 3000
+   },
+   "reasons": [
+    "too active (3,000+ transactions): bot / scalper, not a gem hunter",
+    "0 winning trade(s) (5x+ on verified coins); needs 5"
+   ],
+   "flags": [],
+   "notes": [],
+   "data_source": "helius",
+   "gems": [],
+   "trades": []
+  },
+  {
+   "wallet": "G46RzHEfW97Q5MjAy2117Y1d67wuBKqeknQkcSBNoARd",
+   "tier": "REJECTED",
+   "labels": [
+    "Pump.fun daily #5 3inchmonster ($63.6k)"
+   ],
+   "sources": [
+    "pump.fun daily"
+   ],
+   "gem_hits_in_search": 0,
+   "early_hits_in_search": 0,
+   "stats": {
+    "trades": 0,
+    "judged": 0,
+    "open": 0,
+    "gems": 0,
+    "wins_min_multiple": 0,
+    "losses": 0,
+    "min_multiple": null,
+    "median_multiple": null,
+    "best_multiple": null,
+    "invested_usd": 0,
+    "realized_usd": 0,
+    "gem_profit_usd": 0,
+    "hit_rate": null,
+    "unverified": 0,
+    "tx_count": 3000
+   },
+   "reasons": [
+    "too active (3,000+ transactions): bot / scalper, not a gem hunter",
+    "0 winning trade(s) (5x+ on verified coins); needs 5"
+   ],
+   "flags": [],
+   "notes": [],
+   "data_source": "helius",
+   "gems": [],
+   "trades": []
+  },
+  {
+   "wallet": "AcoNeFQsTPYs7ZrH8RMWaxxGJTTQJJ4H5aTXmptaz5UK",
+   "tier": "REJECTED",
+   "labels": [
+    "Pump.fun daily #8 ily ($38.5k)"
+   ],
+   "sources": [
+    "pump.fun daily"
+   ],
+   "gem_hits_in_search": 0,
+   "early_hits_in_search": 0,
+   "stats": {
+    "trades": 0,
+    "judged": 0,
+    "open": 0,
+    "gems": 0,
+    "wins_min_multiple": 0,
+    "losses": 0,
+    "min_multiple": null,
+    "median_multiple": null,
+    "best_multiple": null,
+    "invested_usd": 0,
+    "realized_usd": 0,
+    "gem_profit_usd": 0,
+    "hit_rate": null,
+    "unverified": 0,
+    "tx_count": 3000
+   },
+   "reasons": [
+    "too active (3,000+ transactions): bot / scalper, not a gem hunter",
+    "0 winning trade(s) (5x+ on verified coins); needs 5"
+   ],
+   "flags": [],
+   "notes": [],
+   "data_source": "helius",
+   "gems": [],
+   "trades": []
+  },
+  {
+   "wallet": "2M2vLX34LXMg24dMEnjWHvRXS1tshpEDRWzmXgV8ENNZ",
+   "tier": "REJECTED",
+   "labels": [
+    "Pump.fun daily #9 SossaDotKek ($38.3k)"
+   ],
+   "sources": [
+    "pump.fun daily"
+   ],
+   "gem_hits_in_search": 0,
+   "early_hits_in_search": 0,
+   "stats": {
+    "trades": 0,
+    "judged": 0,
+    "open": 0,
+    "gems": 0,
+    "wins_min_multiple": 0,
+    "losses": 0,
+    "min_multiple": null,
+    "median_multiple": null,
+    "best_multiple": null,
+    "invested_usd": 0,
+    "realized_usd": 0,
+    "gem_profit_usd": 0,
+    "hit_rate": null,
+    "unverified": 0,
+    "tx_count": 3000
+   },
+   "reasons": [
+    "too active (3,000+ transactions): bot / scalper, not a gem hunter",
+    "0 winning trade(s) (5x+ on verified coins); needs 5"
+   ],
+   "flags": [],
+   "notes": [],
+   "data_source": "helius",
+   "gems": [],
+   "trades": []
+  },
+  {
+   "wallet": "EjhX8RakDRQzxg8YHAPDvVNPp2eog8bWX26KDmhivBhf",
+   "tier": "REJECTED",
+   "labels": [
+    "Pump.fun weekly #4 stanczyk ($87.1k)"
+   ],
+   "sources": [
+    "pump.fun weekly"
+   ],
+   "gem_hits_in_search": 0,
+   "early_hits_in_search": 0,
+   "stats": {
+    "trades": 0,
+    "judged": 0,
+    "open": 0,
+    "gems": 0,
+    "wins_min_multiple": 0,
+    "losses": 0,
+    "min_multiple": null,
+    "median_multiple": null,
+    "best_multiple": null,
+    "invested_usd": 0,
+    "realized_usd": 0,
+    "gem_profit_usd": 0,
+    "hit_rate": null,
+    "unverified": 0,
+    "tx_count": 3000
+   },
+   "reasons": [
+    "too active (3,000+ transactions): bot / scalper, not a gem hunter",
+    "0 winning trade(s) (5x+ on verified coins); needs 5"
+   ],
+   "flags": [],
+   "notes": [],
+   "data_source": "helius",
+   "gems": [],
+   "trades": []
+  },
+  {
+   "wallet": "6hcX7fVMzeRpW3d7XhFsxYw2CuePfgSMmouZxSiNLj1U",
+   "tier": "REJECTED",
+   "labels": [
+    "Pump.fun weekly #8 Ataberkkkk ($52.6k)"
    ],
    "sources": [
     "pump.fun weekly"
@@ -14193,7 +14091,7 @@ window.GEM_WALLETS = {
    "wallet": "23cKMyD5BLnSyy7riTCjgbNj4sTbPQrC1Ei69X6HuAea",
    "tier": "REJECTED",
    "labels": [
-    "Pump.fun monthly #1 BoiledLongWhale ($237.4k)"
+    "Pump.fun monthly #1 BoiledLongWhale ($237.8k)"
    ],
    "sources": [
     "pump.fun monthly"
@@ -14231,7 +14129,7 @@ window.GEM_WALLETS = {
    "wallet": "BSWzqnWrir5s54Fa94GEwBi1CSAR1q6Nio9JGsPGFcy1",
    "tier": "REJECTED",
    "labels": [
-    "Pump.fun monthly #2 gtsby ($199.9k)"
+    "Pump.fun monthly #2 gtsby ($199.2k)"
    ],
    "sources": [
     "pump.fun monthly"
@@ -14269,7 +14167,7 @@ window.GEM_WALLETS = {
    "wallet": "8ZN71XTdVo8yRovnGLmNgW3Tgniw6A4J3JGLvPD686FP",
    "tier": "REJECTED",
    "labels": [
-    "Pump.fun monthly #3 NateNateNateNat ($143.5k)"
+    "Pump.fun monthly #3 NateNateNateNat ($142.8k)"
    ],
    "sources": [
     "pump.fun monthly"
@@ -14307,45 +14205,7 @@ window.GEM_WALLETS = {
    "wallet": "DADDY96nGXz3unXJhBzWRFgmB5kwGkEi6e7VEodneZoy",
    "tier": "REJECTED",
    "labels": [
-    "Pump.fun monthly #4 DADDY__ ($135.8k)"
-   ],
-   "sources": [
-    "pump.fun monthly"
-   ],
-   "gem_hits_in_search": 0,
-   "early_hits_in_search": 0,
-   "stats": {
-    "trades": 0,
-    "judged": 0,
-    "open": 0,
-    "gems": 0,
-    "wins_min_multiple": 0,
-    "losses": 0,
-    "min_multiple": null,
-    "median_multiple": null,
-    "best_multiple": null,
-    "invested_usd": 0,
-    "realized_usd": 0,
-    "gem_profit_usd": 0,
-    "hit_rate": null,
-    "unverified": 0,
-    "tx_count": 3000
-   },
-   "reasons": [
-    "too active (3,000+ transactions): bot / scalper, not a gem hunter",
-    "0 winning trade(s) (5x+ on verified coins); needs 5"
-   ],
-   "flags": [],
-   "notes": [],
-   "data_source": "helius",
-   "gems": [],
-   "trades": []
-  },
-  {
-   "wallet": "EqiFgyNw6kgrmYstWyrP8VjKhka7XEmKTZzHSmwpr1Zb",
-   "tier": "REJECTED",
-   "labels": [
-    "Pump.fun monthly #5 banval ($124.6k)"
+    "Pump.fun monthly #4 DADDY__ ($124.6k)"
    ],
    "sources": [
     "pump.fun monthly"
@@ -14383,7 +14243,7 @@ window.GEM_WALLETS = {
    "wallet": "GeUnv1jmtviRbR7Gu1JnXSGkUMUgFVBHuEVQVpTaUX1W",
    "tier": "REJECTED",
    "labels": [
-    "Pump.fun monthly #6 Gladey ($123.8k)"
+    "Pump.fun monthly #5 Gladey ($121.7k)"
    ],
    "sources": [
     "pump.fun monthly"
@@ -14421,7 +14281,7 @@ window.GEM_WALLETS = {
    "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
    "tier": "REJECTED",
    "labels": [
-    "Pump.fun monthly #7 notdecu ($118.6k)"
+    "Pump.fun monthly #6 notdecu ($119.5k)"
    ],
    "sources": [
     "pump.fun monthly"
@@ -14456,10 +14316,10 @@ window.GEM_WALLETS = {
    "trades": []
   },
   {
-   "wallet": "3JD7zrZVXfGozgaSrnn3GzAcGsHCM5ATazX8EqwJqZWY",
+   "wallet": "EqiFgyNw6kgrmYstWyrP8VjKhka7XEmKTZzHSmwpr1Zb",
    "tier": "REJECTED",
    "labels": [
-    "Pump.fun monthly #8 solpropp ($116.2k)"
+    "Pump.fun monthly #7 banval ($112.0k)"
    ],
    "sources": [
     "pump.fun monthly"
@@ -14497,7 +14357,7 @@ window.GEM_WALLETS = {
    "wallet": "E5KPzhc3NdWztE6qg1juWfZKTUHLdhD3efFCzBZUXWka",
    "tier": "REJECTED",
    "labels": [
-    "Pump.fun monthly #9 swaagsol ($109.3k)"
+    "Pump.fun monthly #8 swaagsol ($111.5k)"
    ],
    "sources": [
     "pump.fun monthly"
@@ -14532,51 +14392,13 @@ window.GEM_WALLETS = {
    "trades": []
   },
   {
-   "wallet": "ardinRsN1mNYVeoJWTBsWeYeXvuR9UUDGMsCDKpb6AT",
+   "wallet": "6DQAGJT7VZPVBsuG4kn3AvpyHCEi7B2RFFvMZdbqQqqP",
    "tier": "REJECTED",
    "labels": [
-    "Pump.fun monthly #10 trunoest ($105.0k)"
+    "Pump.fun monthly #9 cupsey ($109.5k)"
    ],
    "sources": [
     "pump.fun monthly"
-   ],
-   "gem_hits_in_search": 0,
-   "early_hits_in_search": 0,
-   "stats": {
-    "trades": 0,
-    "judged": 0,
-    "open": 0,
-    "gems": 0,
-    "wins_min_multiple": 0,
-    "losses": 0,
-    "min_multiple": null,
-    "median_multiple": null,
-    "best_multiple": null,
-    "invested_usd": 0,
-    "realized_usd": 0,
-    "gem_profit_usd": 0,
-    "hit_rate": null,
-    "unverified": 0,
-    "tx_count": 3000
-   },
-   "reasons": [
-    "too active (3,000+ transactions): bot / scalper, not a gem hunter",
-    "0 winning trade(s) (5x+ on verified coins); needs 5"
-   ],
-   "flags": [],
-   "notes": [],
-   "data_source": "helius",
-   "gems": [],
-   "trades": []
-  },
-  {
-   "wallet": "5B79fMkcFeRTiwm7ehsZsFiKsC7m7n1Bgv9yLxPp9q2X",
-   "tier": "REJECTED",
-   "labels": [
-    "Kolscan daily #1 bandit ($6,928)"
-   ],
-   "sources": [
-    "kolscan"
    ],
    "gem_hits_in_search": 0,
    "early_hits_in_search": 0,
@@ -14611,83 +14433,7 @@ window.GEM_WALLETS = {
    "wallet": "4Be9CvxqHW6BYiRAxW9Q3xu1ycTMWaL5z8NX4HR3ha7t",
    "tier": "REJECTED",
    "labels": [
-    "Kolscan daily #2 Mitch ($6,861)"
-   ],
-   "sources": [
-    "kolscan"
-   ],
-   "gem_hits_in_search": 0,
-   "early_hits_in_search": 0,
-   "stats": {
-    "trades": 0,
-    "judged": 0,
-    "open": 0,
-    "gems": 0,
-    "wins_min_multiple": 0,
-    "losses": 0,
-    "min_multiple": null,
-    "median_multiple": null,
-    "best_multiple": null,
-    "invested_usd": 0,
-    "realized_usd": 0,
-    "gem_profit_usd": 0,
-    "hit_rate": null,
-    "unverified": 0,
-    "tx_count": 3000
-   },
-   "reasons": [
-    "too active (3,000+ transactions): bot / scalper, not a gem hunter",
-    "0 winning trade(s) (5x+ on verified coins); needs 5"
-   ],
-   "flags": [],
-   "notes": [],
-   "data_source": "helius",
-   "gems": [],
-   "trades": []
-  },
-  {
-   "wallet": "FAicXNV5FVqtfbpn4Zccs71XcfGeyxBSGbqLDyDJZjke",
-   "tier": "REJECTED",
-   "labels": [
-    "Kolscan daily #3 radiance ($4,880)"
-   ],
-   "sources": [
-    "kolscan"
-   ],
-   "gem_hits_in_search": 0,
-   "early_hits_in_search": 0,
-   "stats": {
-    "trades": 0,
-    "judged": 0,
-    "open": 0,
-    "gems": 0,
-    "wins_min_multiple": 0,
-    "losses": 0,
-    "min_multiple": null,
-    "median_multiple": null,
-    "best_multiple": null,
-    "invested_usd": 0,
-    "realized_usd": 0,
-    "gem_profit_usd": 0,
-    "hit_rate": null,
-    "unverified": 0,
-    "tx_count": 3000
-   },
-   "reasons": [
-    "too active (3,000+ transactions): bot / scalper, not a gem hunter",
-    "0 winning trade(s) (5x+ on verified coins); needs 5"
-   ],
-   "flags": [],
-   "notes": [],
-   "data_source": "helius",
-   "gems": [],
-   "trades": []
-  },
-  {
-   "wallet": "GM7Hrz2bDq33ezMtL6KGidSWZXMWgZ6qBuugkb5H8NvN",
-   "tier": "REJECTED",
-   "labels": [
-    "Kolscan daily #4 Beaver ($4,634)"
+    "Kolscan daily #1 Mitch ($17.2k)"
    ],
    "sources": [
     "kolscan"
@@ -14725,159 +14471,7 @@ window.GEM_WALLETS = {
    "wallet": "J23qr98GjGJJqKq9CBEnyRhHbmkaVxtTJNNxKu597wsA",
    "tier": "REJECTED",
    "labels": [
-    "Kolscan daily #5 gr3g ($4,599)"
-   ],
-   "sources": [
-    "kolscan"
-   ],
-   "gem_hits_in_search": 0,
-   "early_hits_in_search": 0,
-   "stats": {
-    "trades": 0,
-    "judged": 0,
-    "open": 0,
-    "gems": 0,
-    "wins_min_multiple": 0,
-    "losses": 0,
-    "min_multiple": null,
-    "median_multiple": null,
-    "best_multiple": null,
-    "invested_usd": 0,
-    "realized_usd": 0,
-    "gem_profit_usd": 0,
-    "hit_rate": null,
-    "unverified": 0,
-    "tx_count": 3000
-   },
-   "reasons": [
-    "too active (3,000+ transactions): bot / scalper, not a gem hunter",
-    "0 winning trade(s) (5x+ on verified coins); needs 5"
-   ],
-   "flags": [],
-   "notes": [],
-   "data_source": "helius",
-   "gems": [],
-   "trades": []
-  },
-  {
-   "wallet": "862TYSvRYoiHAK3F3WwTRYAfuGiQaGdxedN9AGvRGWo2",
-   "tier": "REJECTED",
-   "labels": [
-    "Kolscan daily #6 Wugi ($4,255)"
-   ],
-   "sources": [
-    "kolscan"
-   ],
-   "gem_hits_in_search": 0,
-   "early_hits_in_search": 0,
-   "stats": {
-    "trades": 0,
-    "judged": 0,
-    "open": 0,
-    "gems": 0,
-    "wins_min_multiple": 0,
-    "losses": 0,
-    "min_multiple": null,
-    "median_multiple": null,
-    "best_multiple": null,
-    "invested_usd": 0,
-    "realized_usd": 0,
-    "gem_profit_usd": 0,
-    "hit_rate": null,
-    "unverified": 0,
-    "tx_count": 3000
-   },
-   "reasons": [
-    "too active (3,000+ transactions): bot / scalper, not a gem hunter",
-    "0 winning trade(s) (5x+ on verified coins); needs 5"
-   ],
-   "flags": [],
-   "notes": [],
-   "data_source": "helius",
-   "gems": [],
-   "trades": []
-  },
-  {
-   "wallet": "6aXFYXbFob1ZKAEDCcqZnX2vooA3TgEqDoy5dAQbeWoV",
-   "tier": "REJECTED",
-   "labels": [
-    "Kolscan daily #7 Flames ($3,776)"
-   ],
-   "sources": [
-    "kolscan"
-   ],
-   "gem_hits_in_search": 0,
-   "early_hits_in_search": 0,
-   "stats": {
-    "trades": 0,
-    "judged": 0,
-    "open": 0,
-    "gems": 0,
-    "wins_min_multiple": 0,
-    "losses": 0,
-    "min_multiple": null,
-    "median_multiple": null,
-    "best_multiple": null,
-    "invested_usd": 0,
-    "realized_usd": 0,
-    "gem_profit_usd": 0,
-    "hit_rate": null,
-    "unverified": 0,
-    "tx_count": 3000
-   },
-   "reasons": [
-    "too active (3,000+ transactions): bot / scalper, not a gem hunter",
-    "0 winning trade(s) (5x+ on verified coins); needs 5"
-   ],
-   "flags": [],
-   "notes": [],
-   "data_source": "helius",
-   "gems": [],
-   "trades": []
-  },
-  {
-   "wallet": "CXnf4Tt7qFz3KZNwn3Yve5MKaRyxGoAy2eDX3QT8e99m",
-   "tier": "REJECTED",
-   "labels": [
-    "Kolscan daily #8 trav ($3,674)"
-   ],
-   "sources": [
-    "kolscan"
-   ],
-   "gem_hits_in_search": 0,
-   "early_hits_in_search": 0,
-   "stats": {
-    "trades": 0,
-    "judged": 0,
-    "open": 0,
-    "gems": 0,
-    "wins_min_multiple": 0,
-    "losses": 0,
-    "min_multiple": null,
-    "median_multiple": null,
-    "best_multiple": null,
-    "invested_usd": 0,
-    "realized_usd": 0,
-    "gem_profit_usd": 0,
-    "hit_rate": null,
-    "unverified": 0,
-    "tx_count": 3000
-   },
-   "reasons": [
-    "too active (3,000+ transactions): bot / scalper, not a gem hunter",
-    "0 winning trade(s) (5x+ on verified coins); needs 5"
-   ],
-   "flags": [],
-   "notes": [],
-   "data_source": "helius",
-   "gems": [],
-   "trades": []
-  },
-  {
-   "wallet": "8AtQ4ka3dgtrH1z4Uq3Tm4YdMN3cK5RRj1eKuGNnvenm",
-   "tier": "REJECTED",
-   "labels": [
-    "Kolscan daily #9 peacefuldestroy ($3,171)"
+    "Kolscan daily #2 gr3g ($17.1k)"
    ],
    "sources": [
     "kolscan"
@@ -14915,7 +14509,235 @@ window.GEM_WALLETS = {
    "wallet": "Be24Gbf5KisDk1LcWWZsBn8dvB816By7YzYF5zWZnRR6",
    "tier": "REJECTED",
    "labels": [
-    "Kolscan daily #10 Chairman ² ($2,022)"
+    "Kolscan daily #3 Chairman ² ($16.5k)"
+   ],
+   "sources": [
+    "kolscan"
+   ],
+   "gem_hits_in_search": 0,
+   "early_hits_in_search": 0,
+   "stats": {
+    "trades": 0,
+    "judged": 0,
+    "open": 0,
+    "gems": 0,
+    "wins_min_multiple": 0,
+    "losses": 0,
+    "min_multiple": null,
+    "median_multiple": null,
+    "best_multiple": null,
+    "invested_usd": 0,
+    "realized_usd": 0,
+    "gem_profit_usd": 0,
+    "hit_rate": null,
+    "unverified": 0,
+    "tx_count": 3000
+   },
+   "reasons": [
+    "too active (3,000+ transactions): bot / scalper, not a gem hunter",
+    "0 winning trade(s) (5x+ on verified coins); needs 5"
+   ],
+   "flags": [],
+   "notes": [],
+   "data_source": "helius",
+   "gems": [],
+   "trades": []
+  },
+  {
+   "wallet": "2X4H5Y9C4Fy6Pf3wpq8Q4gMvLcWvfrrwDv2bdR8AAwQv",
+   "tier": "REJECTED",
+   "labels": [
+    "Kolscan daily #4 Orange ($9,602)"
+   ],
+   "sources": [
+    "kolscan"
+   ],
+   "gem_hits_in_search": 0,
+   "early_hits_in_search": 0,
+   "stats": {
+    "trades": 0,
+    "judged": 0,
+    "open": 0,
+    "gems": 0,
+    "wins_min_multiple": 0,
+    "losses": 0,
+    "min_multiple": null,
+    "median_multiple": null,
+    "best_multiple": null,
+    "invested_usd": 0,
+    "realized_usd": 0,
+    "gem_profit_usd": 0,
+    "hit_rate": null,
+    "unverified": 0,
+    "tx_count": 3000
+   },
+   "reasons": [
+    "too active (3,000+ transactions): bot / scalper, not a gem hunter",
+    "0 winning trade(s) (5x+ on verified coins); needs 5"
+   ],
+   "flags": [],
+   "notes": [],
+   "data_source": "helius",
+   "gems": [],
+   "trades": []
+  },
+  {
+   "wallet": "6HJetMbdHBuk3mLUainxAPpBpWzDgYbHGTS2TqDAUSX2",
+   "tier": "REJECTED",
+   "labels": [
+    "Kolscan daily #5 LJC ($8,362)"
+   ],
+   "sources": [
+    "kolscan"
+   ],
+   "gem_hits_in_search": 0,
+   "early_hits_in_search": 0,
+   "stats": {
+    "trades": 0,
+    "judged": 0,
+    "open": 0,
+    "gems": 0,
+    "wins_min_multiple": 0,
+    "losses": 0,
+    "min_multiple": null,
+    "median_multiple": null,
+    "best_multiple": null,
+    "invested_usd": 0,
+    "realized_usd": 0,
+    "gem_profit_usd": 0,
+    "hit_rate": null,
+    "unverified": 0,
+    "tx_count": 3000
+   },
+   "reasons": [
+    "too active (3,000+ transactions): bot / scalper, not a gem hunter",
+    "0 winning trade(s) (5x+ on verified coins); needs 5"
+   ],
+   "flags": [],
+   "notes": [],
+   "data_source": "helius",
+   "gems": [],
+   "trades": []
+  },
+  {
+   "wallet": "87rRdssFiTJKY4MGARa4G5vQ31hmR7MxSmhzeaJ5AAxJ",
+   "tier": "REJECTED",
+   "labels": [
+    "Kolscan daily #6 Dior ($7,893)"
+   ],
+   "sources": [
+    "kolscan"
+   ],
+   "gem_hits_in_search": 0,
+   "early_hits_in_search": 0,
+   "stats": {
+    "trades": 0,
+    "judged": 0,
+    "open": 0,
+    "gems": 0,
+    "wins_min_multiple": 0,
+    "losses": 0,
+    "min_multiple": null,
+    "median_multiple": null,
+    "best_multiple": null,
+    "invested_usd": 0,
+    "realized_usd": 0,
+    "gem_profit_usd": 0,
+    "hit_rate": null,
+    "unverified": 0,
+    "tx_count": 3000
+   },
+   "reasons": [
+    "too active (3,000+ transactions): bot / scalper, not a gem hunter",
+    "0 winning trade(s) (5x+ on verified coins); needs 5"
+   ],
+   "flags": [],
+   "notes": [],
+   "data_source": "helius",
+   "gems": [],
+   "trades": []
+  },
+  {
+   "wallet": "5o3kAZLwEzNF1kfVv8JSEqv6sSB88pZbHxF1oYTxgXzG",
+   "tier": "REJECTED",
+   "labels": [
+    "Kolscan daily #8 neo. ($4,712)"
+   ],
+   "sources": [
+    "kolscan"
+   ],
+   "gem_hits_in_search": 0,
+   "early_hits_in_search": 0,
+   "stats": {
+    "trades": 0,
+    "judged": 0,
+    "open": 0,
+    "gems": 0,
+    "wins_min_multiple": 0,
+    "losses": 0,
+    "min_multiple": null,
+    "median_multiple": null,
+    "best_multiple": null,
+    "invested_usd": 0,
+    "realized_usd": 0,
+    "gem_profit_usd": 0,
+    "hit_rate": null,
+    "unverified": 0,
+    "tx_count": 3000
+   },
+   "reasons": [
+    "too active (3,000+ transactions): bot / scalper, not a gem hunter",
+    "0 winning trade(s) (5x+ on verified coins); needs 5"
+   ],
+   "flags": [],
+   "notes": [],
+   "data_source": "helius",
+   "gems": [],
+   "trades": []
+  },
+  {
+   "wallet": "DrJ6SnDXkEsPeGdmSs93v5rwWumv5QMvAGSZjAyWSd5o",
+   "tier": "REJECTED",
+   "labels": [
+    "Kolscan daily #9 Iced ($3,644)"
+   ],
+   "sources": [
+    "kolscan"
+   ],
+   "gem_hits_in_search": 0,
+   "early_hits_in_search": 0,
+   "stats": {
+    "trades": 0,
+    "judged": 0,
+    "open": 0,
+    "gems": 0,
+    "wins_min_multiple": 0,
+    "losses": 0,
+    "min_multiple": null,
+    "median_multiple": null,
+    "best_multiple": null,
+    "invested_usd": 0,
+    "realized_usd": 0,
+    "gem_profit_usd": 0,
+    "hit_rate": null,
+    "unverified": 0,
+    "tx_count": 3000
+   },
+   "reasons": [
+    "too active (3,000+ transactions): bot / scalper, not a gem hunter",
+    "0 winning trade(s) (5x+ on verified coins); needs 5"
+   ],
+   "flags": [],
+   "notes": [],
+   "data_source": "helius",
+   "gems": [],
+   "trades": []
+  },
+  {
+   "wallet": "GM7Hrz2bDq33ezMtL6KGidSWZXMWgZ6qBuugkb5H8NvN",
+   "tier": "REJECTED",
+   "labels": [
+    "Kolscan daily #10 Beaver ($2,823)"
    ],
    "sources": [
     "kolscan"
@@ -17826,82 +17648,6 @@ window.GEM_WALLETS = {
    "trades": []
   },
   {
-   "wallet": "3neNZ7NxWhp5R92doeKkhoau8p7zVBtLQJzVrPXqsWEc",
-   "tier": "REJECTED",
-   "labels": [
-    "Pump.fun daily #1 xSickFish ($67.5k)",
-    "Pump.fun weekly #6 xSickFish ($67.2k)"
-   ],
-   "sources": [
-    "pump.fun daily",
-    "pump.fun weekly"
-   ],
-   "gem_hits_in_search": 0,
-   "early_hits_in_search": 0,
-   "stats": {
-    "trades": 2,
-    "judged": 2,
-    "open": 0,
-    "gems": 0,
-    "wins_min_multiple": 0,
-    "losses": 2,
-    "min_multiple": 0.32,
-    "median_multiple": 0.42,
-    "best_multiple": 0.51,
-    "invested_usd": 8176.08,
-    "realized_usd": -5331.96,
-    "gem_profit_usd": 0,
-    "hit_rate": 0.0,
-    "unverified": 2,
-    "tx_count": 541
-   },
-   "reasons": [
-    "0 winning trade(s) (5x+ on verified coins); needs 5",
-    "2 trade(s) under 5x (worst 0.32x)",
-    "2 trade(s) in coins Jupiter has not verified"
-   ],
-   "flags": [],
-   "notes": [],
-   "data_source": "helius",
-   "gems": [],
-   "trades": [
-    {
-     "mint": "C2WtD354XEvS9gzpJDLqzqkADq7wUtmJg1UzUdmL5a21",
-     "symbol": "",
-     "cost_usd": 7001.93,
-     "proceeds_usd": 2243.37,
-     "value_usd": 0.0,
-     "profit_usd": -4758.56,
-     "multiple": 0.32,
-     "buys": 3,
-     "sells": 1,
-     "first_buy_ts": 1789792086,
-     "last_trade_ts": 1790033543,
-     "launched_ts": null,
-     "first_buy_sig": "5PeXdcDDcTjAvexyzwsAwXhEmfA6coBBXMz1bCBcTtXJoy8sBPBmS9brRNLFJ4cifAWT7ks7mP4yxF3wpBUzmy99",
-     "verified": false,
-     "flags": []
-    },
-    {
-     "mint": "77rUTY78vqn1MAaWMFW2dFQ9fHNr2WubS8e6P3nhpump",
-     "symbol": "",
-     "cost_usd": 1174.16,
-     "proceeds_usd": 600.76,
-     "value_usd": 0.0,
-     "profit_usd": -573.4,
-     "multiple": 0.51,
-     "buys": 2,
-     "sells": 1,
-     "first_buy_ts": 1786150922,
-     "last_trade_ts": 1786672616,
-     "launched_ts": null,
-     "first_buy_sig": "2Gbd5tbm4NbYK1tTLCsWyTcCneGpyx8enGbeo9go5WvrLeZqLf5SK1PYBLjXL7FixPqivKDpFeDppSNmukAJ9dAx",
-     "verified": false,
-     "flags": []
-    }
-   ]
-  },
-  {
    "wallet": "4HQJjSG8dUTYBud71fjW4rNBoUJDTPfnMCxsMoLyyHk8",
    "tier": "REJECTED",
    "labels": [
@@ -17927,7 +17673,7 @@ window.GEM_WALLETS = {
     "gem_profit_usd": 0,
     "hit_rate": 0.0,
     "unverified": 16,
-    "tx_count": 474
+    "tx_count": 476
    },
    "reasons": [
     "0 winning trade(s) (5x+ on verified coins); needs 5",
@@ -18198,7 +17944,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "EwEJ5R1im54MowvsGwYUkyfWRMV1qcRL21PumVd4pump",
-     "symbol": "",
+     "symbol": "2016",
      "cost_usd": 5288.49,
      "proceeds_usd": 6907.2,
      "value_usd": 0.0,
@@ -18208,7 +17954,7 @@ window.GEM_WALLETS = {
      "sells": 3,
      "first_buy_ts": 1769187265,
      "last_trade_ts": 1769220491,
-     "launched_ts": null,
+     "launched_ts": 1755735234,
      "first_buy_sig": "3ZXfAtbLLWfJkA2pNkLRB7HxQ3awwXppWkMZmiKjpcZ4SYyYak2x7RAUCDc8jodvHmwXb8zXHuAzwmYMy5FTjWXw",
      "verified": false,
      "flags": []
@@ -18232,7 +17978,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "8ZfUjKFKCj66FCWmHjViT4m89WjpweqWqRYUyNNhBAGS",
-     "symbol": "",
+     "symbol": "AMEEN",
      "cost_usd": 1877.0,
      "proceeds_usd": 731.66,
      "value_usd": 0.0,
@@ -18242,7 +17988,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1767734257,
      "last_trade_ts": 1767751630,
-     "launched_ts": null,
+     "launched_ts": 1767720517,
      "first_buy_sig": "3bnMreK4egkcxrxDhy2ijJVVop9fsmxXkjGzKy27tEr9QBt8Y4eBDFBU99RuNwTj93z3FfT2ghrtThjsqj4sRa1b",
      "verified": false,
      "flags": []
@@ -18580,7 +18326,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "4y1gkKzCb4qAiH8pH8ft2xvezf6sazurmYDajWXwpump",
-     "symbol": "",
+     "symbol": "CREATURES",
      "cost_usd": 600.0,
      "proceeds_usd": 176.77,
      "value_usd": 0.0,
@@ -18590,14 +18336,14 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1777412273,
      "last_trade_ts": 1777473419,
-     "launched_ts": null,
+     "launched_ts": 1777361838,
      "first_buy_sig": "5LAshdYqK4W7C56Ti8KE9jM9oSaXAxhy7bp6e2jabwut3RX2xmGHFskf3KN4uonFbu3fRvUSWnzSqS1NxkUFhn2z",
      "verified": false,
      "flags": []
     },
     {
      "mint": "87n4vtsy5CN7EzpFeeD25YtGfyJpUbqwDZtAzNFnNtRZ",
-     "symbol": "KIPPAH",
+     "symbol": "",
      "cost_usd": 400.0,
      "proceeds_usd": 163.89,
      "value_usd": 0.0,
@@ -18607,7 +18353,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1777411410,
      "last_trade_ts": 1785871561,
-     "launched_ts": 1752603091,
+     "launched_ts": null,
      "first_buy_sig": "3bprqa5msHwK4ZbTVGpS9aQ99wodfGRfb55UzJKXqBAGVpdTQJmywzmNGatVdCP9ePNQyWszZE9NzbotkJGds4G1",
      "verified": false,
      "flags": []
@@ -18733,7 +18479,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "HBsbZz9hvxzi3EnCYWLLwvMPWgV4aeC74mEdvTg9bonk",
-     "symbol": "MACROHARD",
+     "symbol": "",
      "cost_usd": 1200.0,
      "proceeds_usd": 560.76,
      "value_usd": 0.0,
@@ -18743,7 +18489,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1773242266,
      "last_trade_ts": 1773247776,
-     "launched_ts": 1752444788,
+     "launched_ts": null,
      "first_buy_sig": "2zC7yigERYKG1Z2Sv3QCyjtnjaEJBZ8QeorRAyugJvxsnPkXRqrJBY2dn32xTgRwR57gN2H8pZ5gpkDUYpSAstxm",
      "verified": false,
      "flags": []
@@ -18767,7 +18513,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "G2ygAeUVpYUhpNsmrpvd2BHTWazyDV72kRpsQSEcbonk",
-     "symbol": "",
+     "symbol": "QX",
      "cost_usd": 5000.0,
      "proceeds_usd": 8.03,
      "value_usd": 0.0,
@@ -18777,7 +18523,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1772480128,
      "last_trade_ts": 1785892647,
-     "launched_ts": null,
+     "launched_ts": 1758474626,
      "first_buy_sig": "4PZUqynndz33q7f12AsFD8pG65u8h5NY2DPDYaFTjnGs7cwrRUPc6PnTJnpB9jVQsNxGYoTNZEwanuHB9AJPMNfS",
      "verified": false,
      "flags": []
@@ -18801,7 +18547,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "EtL967sgMgeDDSUrNhtQrbhe4T92idzqf4VuA6H7uGfQ",
-     "symbol": "",
+     "symbol": "MAYA",
      "cost_usd": 4000.0,
      "proceeds_usd": 4393.54,
      "value_usd": 0.0,
@@ -18811,14 +18557,14 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1771289419,
      "last_trade_ts": 1771298249,
-     "launched_ts": null,
+     "launched_ts": 1771287831,
      "first_buy_sig": "647sqj3QbmeW18TUSJo76d9qfaLm7A7tcp3cihY4NTML3YpeBFXnbztS3cJDz6fcMRY6Ju3ew6uj3eW5owmi18eQ",
      "verified": false,
      "flags": []
     },
     {
      "mint": "vg22WXeS483q1vsNgPwuE4iWdVbhVEw3MqSXTJNpump",
-     "symbol": "Seedance",
+     "symbol": "",
      "cost_usd": 2000.0,
      "proceeds_usd": 590.46,
      "value_usd": 0.0,
@@ -18828,14 +18574,14 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1770873478,
      "last_trade_ts": 1771258932,
-     "launched_ts": 1770535763,
+     "launched_ts": null,
      "first_buy_sig": "mpdU1Dfgf34H2ihjakSnZs8snhd3iLhfbJzMY8ngNvN7vwH6MLVXWy14mHepBZtu4iESu6KpR44EuNRYgVwa37S",
      "verified": false,
      "flags": []
     },
     {
      "mint": "9AyLH5Puifc7v9MkTgA36JabS4wiVTEZ3aEPeNoTpump",
-     "symbol": "CORTISOL",
+     "symbol": "",
      "cost_usd": 1200.0,
      "proceeds_usd": 1117.57,
      "value_usd": 0.0,
@@ -18845,14 +18591,14 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1770579227,
      "last_trade_ts": 1770579268,
-     "launched_ts": 1768268737,
+     "launched_ts": null,
      "first_buy_sig": "4Q84ogVmvvFeN67tn5peA9TgCtYKFTroLBMugVJQjkHHPK6YfR4jjgiAF2dN4aSXXu2AcWoTsUaE5evHBGeVST99",
      "verified": false,
      "flags": []
     },
     {
      "mint": "CFB4Ff7W87uN9Gf2DSj63L7prZycJvzQeg1MbGxwBcqC",
-     "symbol": "BLOWFISH",
+     "symbol": "",
      "cost_usd": 7000.0,
      "proceeds_usd": 2828.36,
      "value_usd": 0.0,
@@ -18862,7 +18608,7 @@ window.GEM_WALLETS = {
      "sells": 2,
      "first_buy_ts": 1770407128,
      "last_trade_ts": 1771266412,
-     "launched_ts": 1770235102,
+     "launched_ts": null,
      "first_buy_sig": "2ysiPbLgp8fZxJMoyVpSw98hGgQ7CdAmJW4oEcB3NhvDGA1yiU6NKfYX44BZocKDPtLjsNVVpKihx1Wt6tzpj9CA",
      "verified": false,
      "flags": []
@@ -18903,7 +18649,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "HkBWJJiaUW5Kod4HpHWZiGD9PQVipmMiPDgiRPcNpump",
-     "symbol": "crust",
+     "symbol": "",
      "cost_usd": 5000.0,
      "proceeds_usd": 4901.52,
      "value_usd": 0.0,
@@ -18913,7 +18659,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1769924245,
      "last_trade_ts": 1769924300,
-     "launched_ts": 1769761343,
+     "launched_ts": null,
      "first_buy_sig": "626gkFRr55NWcPMB1S35YJEjRvAf5hV4KWYrFEd1YQH8CGTPEemwLRNyTkRM8iWf2Vd1eUrjKwLoKow9eUrkcjzf",
      "verified": true,
      "flags": []
@@ -18937,7 +18683,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "7hBqjJVAS5EZRByvjZRxYEWd1gmtaXNoSjqE3ojJBAGS",
-     "symbol": "",
+     "symbol": "MORAN",
      "cost_usd": 2500.0,
      "proceeds_usd": 2068.01,
      "value_usd": 0.0,
@@ -18947,7 +18693,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1769656323,
      "last_trade_ts": 1769656374,
-     "launched_ts": null,
+     "launched_ts": 1769577054,
      "first_buy_sig": "5iTc5oro2g9w6iTUrz7pghZibp6rpvQLqRqcjj2ARr9wXAttYAoW6Kb9tFNRMPxhd6UitwZ7C45mi2RgRgVkGhAQ",
      "verified": false,
      "flags": []
@@ -19090,7 +18836,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "65C5dduDBr9LcAmqrQTafStAKPj3ksfk4iTTBKKGpump",
-     "symbol": "Edward",
+     "symbol": "",
      "cost_usd": 1500.0,
      "proceeds_usd": 2015.18,
      "value_usd": 0.0,
@@ -19100,7 +18846,7 @@ window.GEM_WALLETS = {
      "sells": 2,
      "first_buy_ts": 1768627826,
      "last_trade_ts": 1768855698,
-     "launched_ts": 1768283488,
+     "launched_ts": null,
      "first_buy_sig": "27PqPm2uP4Hjbjj6tuSKM42vhsLHWudyTfrGYCkXnKCmYgCpkjAUgN3SDdk7pcuViSgpmpBxSqnwtvBawXnSAGUz",
      "verified": false,
      "flags": []
@@ -19141,7 +18887,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "EwEJ5R1im54MowvsGwYUkyfWRMV1qcRL21PumVd4pump",
-     "symbol": "",
+     "symbol": "2016",
      "cost_usd": 3000.0,
      "proceeds_usd": 2894.11,
      "value_usd": 0.0,
@@ -19151,7 +18897,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1768517094,
      "last_trade_ts": 1768530589,
-     "launched_ts": null,
+     "launched_ts": 1755735234,
      "first_buy_sig": "tq39jKcDZa3VmYhXeJrNu6WLgCwE3nv2zd7Q3ELkuGmoJrEwmeWaUT6ih5nUZbVso6ziWEgLXBe2Fkd3E943wjq",
      "verified": false,
      "flags": []
@@ -19226,7 +18972,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "2YYfL9cdLhFL8miCt41casANy4JtgDGBQUuNTFxXpump",
-     "symbol": "",
+     "symbol": "Slopcoin",
      "cost_usd": 1500.0,
      "proceeds_usd": 319.19,
      "value_usd": 0.0,
@@ -19236,14 +18982,14 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1767896377,
      "last_trade_ts": 1767983733,
-     "launched_ts": null,
+     "launched_ts": 1767892625,
      "first_buy_sig": "2HvPMLqyJUBE25SWFWeyeudE6BhBscgDmZmFv5SQAYskARqwuQNuup8dMzzg5s8Jk2eWmjJkbZ4c8nh7NdjSUTfw",
      "verified": false,
      "flags": []
     },
     {
      "mint": "31BDeRd5WfJQeg9YxbJR1cYQzoeJBz2pExjmWFLxbonk",
-     "symbol": "",
+     "symbol": "hope",
      "cost_usd": 1250.0,
      "proceeds_usd": 1133.83,
      "value_usd": 0.0,
@@ -19253,7 +18999,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1767739985,
      "last_trade_ts": 1767740111,
-     "launched_ts": null,
+     "launched_ts": 1767724766,
      "first_buy_sig": "294zmKjR6TmHvV9pWE34hKCgVeDnVmsahtMqshAWcszeqnx6wY6bCsrVbHaTCcdmo7LJ4PUr61sYXgFyTDfjfazm",
      "verified": false,
      "flags": []
@@ -19362,7 +19108,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "Fqig6cL9dUQi1V4rUhA8xL6pXXjb33ypfrwDUKqVpump",
-     "symbol": "Yarn",
+     "symbol": "",
      "cost_usd": 2000.0,
      "proceeds_usd": 1401.66,
      "value_usd": 0.0,
@@ -19372,136 +19118,8 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1762279566,
      "last_trade_ts": 1762281077,
-     "launched_ts": 1762277872,
+     "launched_ts": null,
      "first_buy_sig": "661nPcAo48ATS3Zq3W96Gtwe3ev7ABwnCeJGEwiaNLjE7gqguirzQ3VajQb34LXo3ZFGzR9UQLm7zcVaQL5rWDqW",
-     "verified": false,
-     "flags": []
-    }
-   ]
-  },
-  {
-   "wallet": "BqhAPgnScqDUP9f7fFuqrZn8WRznduGT7VvPzbUjHnT7",
-   "tier": "REJECTED",
-   "labels": [
-    "Pump.fun daily #2 NRv_ ($53.2k)"
-   ],
-   "sources": [
-    "pump.fun daily"
-   ],
-   "gem_hits_in_search": 0,
-   "early_hits_in_search": 0,
-   "stats": {
-    "trades": 5,
-    "judged": 5,
-    "open": 0,
-    "gems": 0,
-    "wins_min_multiple": 0,
-    "losses": 5,
-    "min_multiple": 0.0,
-    "median_multiple": 0.56,
-    "best_multiple": 0.96,
-    "invested_usd": 109637.85,
-    "realized_usd": -50395.52,
-    "gem_profit_usd": 0,
-    "hit_rate": 0.0,
-    "unverified": 2,
-    "tx_count": 1096
-   },
-   "reasons": [
-    "0 winning trade(s) (5x+ on verified coins); needs 5",
-    "5 trade(s) under 5x (worst 0.00x)",
-    "2 trade(s) in coins Jupiter has not verified"
-   ],
-   "flags": [
-    "sold $7,533 of coins it never bought (received by transfer): possible insider / dev-linked wallet",
-    "1 weak trade(s) were coins sent to another wallet, so not necessarily real losses"
-   ],
-   "notes": [],
-   "data_source": "helius",
-   "gems": [],
-   "trades": [
-    {
-     "mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
-     "symbol": "STONK",
-     "cost_usd": 1.16,
-     "proceeds_usd": 0.0,
-     "value_usd": 0.0,
-     "profit_usd": -1.16,
-     "multiple": 0.0,
-     "buys": 1,
-     "sells": 0,
-     "first_buy_ts": 1792984202,
-     "last_trade_ts": 1792984259,
-     "launched_ts": 1786531900,
-     "first_buy_sig": "2gTqYCWcZmQpa6DAmD1z5W4qjEP9z3bCzgvowS6pW75Vt6R2xk3qTp3QxNevBKXJmFnudqzSdyHe1qCKZ1rGLFVh",
-     "verified": true,
-     "flags": []
-    },
-    {
-     "mint": "4MMQY9bwkxxTtsK3W227Q5ABT6yFY8Pmn9Ze7wmAXKY8",
-     "symbol": "ALLINU",
-     "cost_usd": 25318.22,
-     "proceeds_usd": 14074.71,
-     "value_usd": 0.0,
-     "profit_usd": -11243.51,
-     "multiple": 0.56,
-     "buys": 29,
-     "sells": 4,
-     "first_buy_ts": 1789178107,
-     "last_trade_ts": 1789191008,
-     "launched_ts": 1789156938,
-     "first_buy_sig": "3sPWoenwfcmbGzwr9S9Kj1rRATRQ5rKRo3waJ9VmUsWH1r1b3PWDRs1QJxWdnM1zbisvXoGRn517LV2sgLpjc4Dn",
-     "verified": false,
-     "flags": []
-    },
-    {
-     "mint": "AGi2s9zPRPHs3zEDPhPTroumTEXK5ufymYSfEFndCSSW",
-     "symbol": "LEVERCAT",
-     "cost_usd": 30968.98,
-     "proceeds_usd": 20813.56,
-     "value_usd": 0.0,
-     "profit_usd": -10155.42,
-     "multiple": 0.67,
-     "buys": 67,
-     "sells": 5,
-     "first_buy_ts": 1789022976,
-     "last_trade_ts": 1789190269,
-     "launched_ts": 1788780771,
-     "first_buy_sig": "63F1gtnfk8u1c7nuVJCcRqCaZbsKUBa6qrYjaTk4znv4oQNDkd35B7DRRnSTYda9JtXAe9d5MeoBTQSN7rjZaHmg",
-     "verified": true,
-     "flags": []
-    },
-    {
-     "mint": "H1kXUqEPkQNNeNjGNN5tuHf3nsQK2vB1jUA9c4RggpUf",
-     "symbol": "ATTN",
-     "cost_usd": 47312.74,
-     "proceeds_usd": 18538.48,
-     "value_usd": 0.0,
-     "profit_usd": -28774.26,
-     "multiple": 0.39,
-     "buys": 43,
-     "sells": 9,
-     "first_buy_ts": 1788887960,
-     "last_trade_ts": 1788920767,
-     "launched_ts": 1788883011,
-     "first_buy_sig": "2f5MV33LiJLPjSUEm1zQcxtwP9QWuioHMy4wGZRjB1JfejGGf53jjdkDxawfpqudEFFeW9mHNQDN33hqXWaJEheK",
-     "verified": true,
-     "flags": []
-    },
-    {
-     "mint": "7zW2s4GE5i4y3MCCmFSEh7n2CB7S8aRDfvJpYYAtsQ1H",
-     "symbol": "🕯️",
-     "cost_usd": 6036.76,
-     "proceeds_usd": 5815.58,
-     "value_usd": 0.0,
-     "profit_usd": -221.18,
-     "multiple": 0.96,
-     "buys": 31,
-     "sells": 6,
-     "first_buy_ts": 1788840905,
-     "last_trade_ts": 1788866072,
-     "launched_ts": 1788819081,
-     "first_buy_sig": "2p5nNUoBYXFEnFSVMSHDPLUPsrdwjr1adeysJCikLR18KG6MZSgdvYLvWdSvLJyPVytbbfx5p5ojZvpdZDDvGfsq",
      "verified": false,
      "flags": []
     }
@@ -19533,7 +19151,7 @@ window.GEM_WALLETS = {
     "gem_profit_usd": 0,
     "hit_rate": 0.0,
     "unverified": 31,
-    "tx_count": 2086
+    "tx_count": 2110
    },
    "reasons": [
     "0 winning trade(s) (5x+ on verified coins); needs 5",
@@ -19544,7 +19162,7 @@ window.GEM_WALLETS = {
     "1 weak trade(s) were coins sent to another wallet, so not necessarily real losses"
    ],
    "notes": [
-    "774 trade(s) placed through the Fomo app"
+    "776 trade(s) placed through the Fomo app"
    ],
    "data_source": "helius",
    "gems": [],
@@ -19588,7 +19206,7 @@ window.GEM_WALLETS = {
      "symbol": "RAWR",
      "cost_usd": 14757.79,
      "proceeds_usd": 0.0,
-     "value_usd": 10436.9,
+     "value_usd": 10411.29,
      "profit_usd": -14757.79,
      "multiple": 0.71,
      "buys": 8,
@@ -19612,7 +19230,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1793119342,
      "last_trade_ts": 1793481047,
-     "launched_ts": 1792866980,
+     "launched_ts": 1792729616,
      "first_buy_sig": "3xqxVh5qu8q3ZAMnjs4Rm1rPmLnJ5XC2XfMuDH5LCJZYXbkuqrwUkqTMwhFX5Ei25m2Acrb26TgivA7MGcGHCEJ7",
      "verified": false,
      "flags": []
@@ -19738,7 +19356,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "J7nejjwUAxiSbX3DpvTkURscfFSrK33saNoU2ovHpump",
-     "symbol": "",
+     "symbol": "CASHBACK",
      "cost_usd": 1121.67,
      "proceeds_usd": 2269.87,
      "value_usd": 0.0,
@@ -19748,7 +19366,7 @@ window.GEM_WALLETS = {
      "sells": 3,
      "first_buy_ts": 1782231438,
      "last_trade_ts": 1783482338,
-     "launched_ts": null,
+     "launched_ts": 1781984125,
      "first_buy_sig": "DUXVPjwLJvcUJoABYH4MN3R4bysaN55yQq3AWrKmb31iV6b9YW1cvAiL21Vdc52BvtYrJuK69LW3FrdcnaagcaU",
      "verified": false,
      "flags": []
@@ -19823,7 +19441,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "7newJUjH7LGsGPDfEq83gxxy2d1q39A84SeUKha8pump",
-     "symbol": "",
+     "symbol": "ATELIER",
      "cost_usd": 1374.44,
      "proceeds_usd": 2469.46,
      "value_usd": 0.0,
@@ -19833,14 +19451,14 @@ window.GEM_WALLETS = {
      "sells": 9,
      "first_buy_ts": 1776138695,
      "last_trade_ts": 1785262133,
-     "launched_ts": null,
+     "launched_ts": 1771957022,
      "first_buy_sig": "5yPe132L9LwXUm9ijNVCAp7rzDGas9GmZfWdUxLjhhSPkAbNnr9PLorNKmMTCFoCidY7aejVMwBcR9apegPQokFp",
      "verified": false,
      "flags": []
     },
     {
      "mint": "5Aru7v34QY1F69aWuY3mXKf5oxpg2CZNYcmo9hvPpump",
-     "symbol": "SCAN",
+     "symbol": "",
      "cost_usd": 6092.71,
      "proceeds_usd": 4506.07,
      "value_usd": 0.0,
@@ -19850,7 +19468,7 @@ window.GEM_WALLETS = {
      "sells": 2,
      "first_buy_ts": 1775681945,
      "last_trade_ts": 1777724512,
-     "launched_ts": 1772062768,
+     "launched_ts": null,
      "first_buy_sig": "4PGK5f4TWe1NrvLuZZ5tja4dzD44hLCLv8wBRBjnK3fmmhP3HyjynMHcGtvCfwQ1pHcNdUprg31Sd7KRS2ai8kNt",
      "verified": true,
      "flags": []
@@ -19891,7 +19509,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "38WpEwBXZykbwDtdSnvL6KboowyQUXdAb5MQHBHupump",
-     "symbol": "",
+     "symbol": "MONDAY",
      "cost_usd": 70.37,
      "proceeds_usd": 1.91,
      "value_usd": 0.0,
@@ -19901,7 +19519,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1774833949,
      "last_trade_ts": 1775063208,
-     "launched_ts": null,
+     "launched_ts": 1774515056,
      "first_buy_sig": "52U8e9SDjmuYVE5b1rbAToMNMcSyB2ocGuSRC317Ju8SsoaDqjAwCo47S1s5P515dyC6umH4muK6vcTCpfQw76oy",
      "verified": false,
      "flags": []
@@ -20081,9 +19699,9 @@ window.GEM_WALLETS = {
      "symbol": "TCG",
      "cost_usd": 17142.62,
      "proceeds_usd": 7360.24,
-     "value_usd": 6509.52,
+     "value_usd": 6397.87,
      "profit_usd": -9782.38,
-     "multiple": 0.81,
+     "multiple": 0.8,
      "buys": 13,
      "sells": 12,
      "first_buy_ts": 1768360565,
@@ -20139,7 +19757,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1763044560,
      "last_trade_ts": 1763611937,
-     "launched_ts": 1745887720,
+     "launched_ts": 1748545477,
      "first_buy_sig": "2eAhhQxidUyaNpKefhwNmA8QC3NVAr68ew7zGmTHDgpK9MgL3NnTGuvczwi9K8TAm5utND8TAL16EsNLtiyhV37",
      "verified": true,
      "flags": []
@@ -20197,7 +19815,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "2dPkLQi1WLkrbQbBAS9d8GHARF4oWQXFXrUbMq7bstar",
-     "symbol": "",
+     "symbol": "STAR",
      "cost_usd": 5000.0,
      "proceeds_usd": 6676.6,
      "value_usd": 0.0,
@@ -20207,14 +19825,14 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1760451642,
      "last_trade_ts": 1760458237,
-     "launched_ts": null,
+     "launched_ts": 1751328735,
      "first_buy_sig": "4xbbrUUYL3QjT7UJ7zjnMMitNYf2EEpfqPPLtKGxe3jEyNojNSZiAb9mDStqCNU7ezv8EWEUtsuULUbpKuZGGuid",
      "verified": false,
      "flags": []
     },
     {
      "mint": "SUhzKcEZdShM9ifMb7kDKwAdjy6R9MogwG4fWiZtime",
-     "symbol": "mert",
+     "symbol": "",
      "cost_usd": 1400.0,
      "proceeds_usd": 1480.88,
      "value_usd": 0.0,
@@ -20224,7 +19842,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1760386871,
      "last_trade_ts": 1762027831,
-     "launched_ts": 1740417043,
+     "launched_ts": null,
      "first_buy_sig": "5jA1ZhCpPvoNPeinTmpXfeXbLbb8UbG6Vy82xLpq583SG1bWrtYm9S5K2r8z9EP1YGrsrwJvwPd1a5UzvPLYFN5k",
      "verified": false,
      "flags": []
@@ -20265,7 +19883,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "HAs8hvTB8ZH6dBG26KQGik4fxitNYi41jnYd49bvtime",
-     "symbol": "Ansem",
+     "symbol": "",
      "cost_usd": 6000.0,
      "proceeds_usd": 4521.78,
      "value_usd": 0.0,
@@ -20275,7 +19893,7 @@ window.GEM_WALLETS = {
      "sells": 4,
      "first_buy_ts": 1760385969,
      "last_trade_ts": 1762027819,
-     "launched_ts": 1742963438,
+     "launched_ts": null,
      "first_buy_sig": "UL1gqTuiD4cPAad2CZDUmf2isjf14wom6p4gcLXAtKcT5ijW5jjrmEiyYu9bvaNDFqW7sdXPFsQEzD7iCcijq5c",
      "verified": true,
      "flags": []
@@ -20319,9 +19937,9 @@ window.GEM_WALLETS = {
      "symbol": "PUMPCADE",
      "cost_usd": 34548.64,
      "proceeds_usd": 34021.0,
-     "value_usd": 67027.22,
+     "value_usd": 62610.7,
      "profit_usd": -527.64,
-     "multiple": 2.92,
+     "multiple": 2.8,
      "buys": 8,
      "sells": 20,
      "first_buy_ts": 1759756830,
@@ -20479,7 +20097,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "FtSRgyCEhKTc1PPgEAXvuHN3NyiP6LS9uyB28KCN3CAP",
-     "symbol": "",
+     "symbol": "CAPTCHA",
      "cost_usd": 2000.0,
      "proceeds_usd": 1351.69,
      "value_usd": 0.0,
@@ -20489,7 +20107,7 @@ window.GEM_WALLETS = {
      "sells": 2,
      "first_buy_ts": 1774462985,
      "last_trade_ts": 1774490892,
-     "launched_ts": null,
+     "launched_ts": 1774377742,
      "first_buy_sig": "5EWWoDedWPxfbaZSYaXYwwSAvVgiQPtZfiyBt2aB11fAGGGxZMhRQ8TYp412sDXZqA4o2s1cKLSzDdbWNBk1XRqt",
      "verified": true,
      "flags": []
@@ -20540,7 +20158,7 @@ window.GEM_WALLETS = {
      "sells": 0,
      "first_buy_ts": 1772520480,
      "last_trade_ts": 1772923746,
-     "launched_ts": 1730125547,
+     "launched_ts": 1730159833,
      "first_buy_sig": "3LEGb5kttqANFnNjXMfR34cjDzJYWcTP3ap6tvDCUgPst1ZzuEU72Zxytpqh57beEWJPmaEnbgYFC4js2bwuq6bW",
      "verified": true,
      "flags": []
@@ -20598,7 +20216,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "DgN9zcmQgWF98qkhoMEshq7G4eRDjxcHoXvijfffBAGS",
-     "symbol": "",
+     "symbol": "TOWN",
      "cost_usd": 334.85,
      "proceeds_usd": 353.5,
      "value_usd": 0.0,
@@ -20608,7 +20226,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1769871999,
      "last_trade_ts": 1769872073,
-     "launched_ts": null,
+     "launched_ts": 1769842718,
      "first_buy_sig": "3p2zLG9Seow97QJ2fTx3gMGja4dmWv8rXYyx7gk9Agu9hoqsYjpErcc4eaPE11XiznFM4HSRXey3ZryDM9ZxoN38",
      "verified": false,
      "flags": []
@@ -20632,7 +20250,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "BqYJQ6hVYxYzGrSbUyXy52oP6aFduq1PRxUVSrFtuDgz",
-     "symbol": "ELON",
+     "symbol": "",
      "cost_usd": 500.0,
      "proceeds_usd": 552.79,
      "value_usd": 0.0,
@@ -20642,7 +20260,7 @@ window.GEM_WALLETS = {
      "sells": 3,
      "first_buy_ts": 1769731472,
      "last_trade_ts": 1769733506,
-     "launched_ts": 1718004365,
+     "launched_ts": null,
      "first_buy_sig": "5eTQfReok9ssQPpjXzNnYjeskxowKwq4RsszV34u3ovcFzYfjhrHxvDCZTFP5J1gGS5mPuK4LJgbjAYBJVbpdkpD",
      "verified": false,
      "flags": []
@@ -20989,7 +20607,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "J948jWGHJsf13FWuZxWdajRuBXxPpgLy1hMCzisvBAGS",
-     "symbol": "",
+     "symbol": "NPM",
      "cost_usd": 3253.91,
      "proceeds_usd": 1714.46,
      "value_usd": 0.0,
@@ -20999,7 +20617,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1768880626,
      "last_trade_ts": 1768880952,
-     "launched_ts": null,
+     "launched_ts": 1768863044,
      "first_buy_sig": "NCdmHYR1JEkoEAGRXD5QquVYYjQZNVNZ4CjRkxXiQuUdva8wGCqkSavDKUNwXAxpcyuZKUEmAe9MW2K5rHDdiRr",
      "verified": false,
      "flags": []
@@ -21244,7 +20862,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "Bw4hEZZSz2uff9wZLdpDikgbaWSd5fTEozQkV7KApump",
-     "symbol": "",
+     "symbol": "RAAAAAH",
      "cost_usd": 305.98,
      "proceeds_usd": 267.24,
      "value_usd": 0.0,
@@ -21254,14 +20872,14 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1767999998,
      "last_trade_ts": 1768011814,
-     "launched_ts": null,
+     "launched_ts": 1766525974,
      "first_buy_sig": "5eUSWPk9aJgyU5knr2bVYKjDvVGFQNHUWYbfFeXtthiCrqLyTbdQGNy5jYAfSBTDkWRYcDBx4DesrjAMd99rNYnW",
      "verified": false,
      "flags": []
     },
     {
      "mint": "CkTFDNGUtw58dBDEnMD9RW3tjTVKaoVXctcXdq8Gpump",
-     "symbol": "",
+     "symbol": "KERMIT",
      "cost_usd": 537.67,
      "proceeds_usd": 667.4,
      "value_usd": 0.0,
@@ -21271,7 +20889,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1766917693,
      "last_trade_ts": 1767224904,
-     "launched_ts": null,
+     "launched_ts": 1763161401,
      "first_buy_sig": "GrJnvrfBw41A3jXwnySaQfyWJ2T5jv9sDGMHxCGVQ62DidbGJtjZ7w5jsEngCyJt4YE5zCutNJW1u9YAt2Rsmp7",
      "verified": false,
      "flags": []
@@ -21423,7 +21041,7 @@ window.GEM_WALLETS = {
     "gem_profit_usd": 0,
     "hit_rate": 0.0,
     "unverified": 12,
-    "tx_count": 2414
+    "tx_count": 2416
    },
    "reasons": [
     "0 winning trade(s) (5x+ on verified coins); needs 5",
@@ -21687,7 +21305,7 @@ window.GEM_WALLETS = {
      "sells": 10,
      "first_buy_ts": 1762965215,
      "last_trade_ts": 1762989118,
-     "launched_ts": 1761833110,
+     "launched_ts": 1723042425,
      "first_buy_sig": "22WYKVjRGhxj4gS58ZbVRA9PvjBrcuqRk1E3xcBKhGbVLrS5vSLWVtrVyKY19GH3zH24pxwho84Vjb4zuvig69Hr",
      "verified": true,
      "flags": []
@@ -21738,7 +21356,7 @@ window.GEM_WALLETS = {
      "sells": 7,
      "first_buy_ts": 1761580196,
      "last_trade_ts": 1773547429,
-     "launched_ts": 1737191463,
+     "launched_ts": 1737215500,
      "first_buy_sig": "5SBe12JXhGnAz3ftRDaUyjNnwr27yTWUn8VDWeG8XdbbLeTSaqEQEtBx8rV37Y3bhdvUoLCPTjPDQYiSfe9m3CKT",
      "verified": true,
      "flags": []
@@ -21806,7 +21424,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1761402256,
      "last_trade_ts": 1761430751,
-     "launched_ts": 1761396180,
+     "launched_ts": 1761224400,
      "first_buy_sig": "3ziSrztT1i91tt1fv5J4dz36buGjF1RXJX6YW5Qc6oAQZggBszHdLRS4BXVEWQaG62XzVJtwLfbXstu7FNyTSLVz",
      "verified": true,
      "flags": []
@@ -21847,7 +21465,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "EkqrcmLhvh7VcRQ11d8dqcAWh3T43gPvb92iFU2pump",
-     "symbol": "",
+     "symbol": "POKE",
      "cost_usd": 5000.0,
      "proceeds_usd": 8355.49,
      "value_usd": 0.0,
@@ -21857,7 +21475,7 @@ window.GEM_WALLETS = {
      "sells": 2,
      "first_buy_ts": 1759718555,
      "last_trade_ts": 1759737883,
-     "launched_ts": null,
+     "launched_ts": 1759708481,
      "first_buy_sig": "3MqfAeb2D43hZShW43TcsVDTTmuz9eofbWbqoXDGBuM4VRgvm5SpUT1uQFiGkrHBTswU7fWXrbTk8V1GRZrtRdQp",
      "verified": false,
      "flags": []
@@ -22102,7 +21720,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "MUbEZ6mDVy39FrjNCQPyX3PM7CwSM3hQ754ii4wpump",
-     "symbol": "",
+     "symbol": "grow",
      "cost_usd": 999.21,
      "proceeds_usd": 657.98,
      "value_usd": 0.0,
@@ -22112,7 +21730,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1752001341,
      "last_trade_ts": 1752643902,
-     "launched_ts": null,
+     "launched_ts": 1748237469,
      "first_buy_sig": "3BYnScT3uYZgTXSHxCB9uqCPgoDo9McbNjCQSyJbRJW4vrAsrFKE5AWNGYUtUCNHC1g4d7HAqS4JueyN5YxfBvGX",
      "verified": false,
      "flags": []
@@ -22136,7 +21754,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "ENfpbQUM5xAnNP8ecyEQGFJ6KwbuPjMwv7ZjR29cDuAb",
-     "symbol": "GOONC",
+     "symbol": "",
      "cost_usd": 32182.72,
      "proceeds_usd": 15545.74,
      "value_usd": 0.0,
@@ -22146,7 +21764,7 @@ window.GEM_WALLETS = {
      "sells": 4,
      "first_buy_ts": 1747143794,
      "last_trade_ts": 1747456176,
-     "launched_ts": 1747102867,
+     "launched_ts": null,
      "first_buy_sig": "2mszBPzFFKWiBdPXFTEPCZQQe3758tGvsBSWNvVzqYY58Fjz5hiHBoB1djnoUSMKNtxguBhWoKeBWBzudAZRZFFW",
      "verified": false,
      "flags": []
@@ -22182,6 +21800,81 @@ window.GEM_WALLETS = {
      "last_trade_ts": 1746132945,
      "launched_ts": 1746044748,
      "first_buy_sig": "2G9p1wobsqiNpaYyxuyHCvBN96iUVCn54XJhQDkhaLhxMd1sJVVX4P7g91gRa4QVCKgkuqFVhHZ9Mg4MRyUjRUv1",
+     "verified": true,
+     "flags": []
+    }
+   ]
+  },
+  {
+   "wallet": "2QefNUdC4y6MBMbu7VDPaR8G7bwEaF9g9nfd7GvBkNm2",
+   "tier": "REJECTED",
+   "labels": [
+    "Pump.fun daily #3 LikeTrailLord ($64.2k)",
+    "Pump.fun weekly #3 LikeTrailLord ($96.9k)"
+   ],
+   "sources": [
+    "pump.fun daily",
+    "pump.fun weekly"
+   ],
+   "gem_hits_in_search": 0,
+   "early_hits_in_search": 0,
+   "stats": {
+    "trades": 2,
+    "judged": 2,
+    "open": 0,
+    "gems": 0,
+    "wins_min_multiple": 0,
+    "losses": 1,
+    "min_multiple": 0.84,
+    "median_multiple": 1.32,
+    "best_multiple": 1.8,
+    "invested_usd": 92670.23,
+    "realized_usd": -88445.26,
+    "gem_profit_usd": 0,
+    "hit_rate": 0.0,
+    "unverified": 0,
+    "tx_count": 1049
+   },
+   "reasons": [
+    "0 winning trade(s) (5x+ on verified coins); needs 5",
+    "2 trade(s) under 5x (worst 0.84x)"
+   ],
+   "flags": [],
+   "notes": [],
+   "data_source": "helius",
+   "gems": [],
+   "trades": [
+    {
+     "mint": "CGEDT9QZDvvH5GmVkWJH2BXiMJqMJySC9ihWyr7Spump",
+     "symbol": "BURNIE",
+     "cost_usd": 5000.16,
+     "proceeds_usd": 4224.96,
+     "value_usd": 0.0,
+     "profit_usd": -775.2,
+     "multiple": 0.84,
+     "buys": 3,
+     "sells": 2,
+     "first_buy_ts": 1794421666,
+     "last_trade_ts": 1794422145,
+     "launched_ts": 1775185717,
+     "first_buy_sig": "MdHwXZzS4LhAhBUyA1crCcFfAW2EExRS9cXLGdB7CPRRmSPCwFZ25oRYkKGFgbSGTGeW6shm5hppzttjQoQfaC5",
+     "verified": true,
+     "flags": []
+    },
+    {
+     "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+     "symbol": "CLAUDIA",
+     "cost_usd": 87670.07,
+     "proceeds_usd": 0.0,
+     "value_usd": 157559.41,
+     "profit_usd": -87670.07,
+     "multiple": 1.8,
+     "buys": 37,
+     "sells": 0,
+     "first_buy_ts": 1794112546,
+     "last_trade_ts": 1796618106,
+     "launched_ts": 1791337470,
+     "first_buy_sig": "3i4CoBnkRehAfJ7bGVpLa2jmh1nAuSVhENoiJdGcpeVe8D8DDfJpzVNdJ6Z2L3AQPeLiG7owTaRjDCcE8bQKppoZ",
      "verified": true,
      "flags": []
     }
@@ -22246,7 +21939,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "BQxzR4pLkDw46gzbrkRjFuUSsgvN5BhTWHh6EXUwf3F",
-     "symbol": "BINDER",
+     "symbol": "",
      "cost_usd": 2500.0,
      "proceeds_usd": 416.17,
      "value_usd": 0.0,
@@ -22256,14 +21949,14 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1791299111,
      "last_trade_ts": 1791374469,
-     "launched_ts": 1791298827,
+     "launched_ts": null,
      "first_buy_sig": "dE1xHyP6aHva8deGhJ9NVgnYdzfbMBsaRsastACasnqmhyMmxbBSr42iZzFNFMXJaehUjWbqEAEEo7PDqrKZ54C",
      "verified": false,
      "flags": []
     },
     {
      "mint": "CRaZHiaKgvEyykTjftkx4gMUeCA44bJtQ2HC27LBBWxh",
-     "symbol": "buck",
+     "symbol": "",
      "cost_usd": 256.6,
      "proceeds_usd": 31.99,
      "value_usd": 0.0,
@@ -22273,7 +21966,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1787858099,
      "last_trade_ts": 1787859232,
-     "launched_ts": 1787669381,
+     "launched_ts": null,
      "first_buy_sig": "3NJyZdKhZct23okv7TJRVLC5dPRL9DNVckvruVhz8dx4Eq5JC7uduLeKKh1yacvBDxp7xEZyxMkY18CSgB18jRjV",
      "verified": false,
      "flags": []
@@ -22297,7 +21990,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "2vdtGEGFjyiUc465ZsEzTgSyAQmrAbgthf5HZoHxniga",
-     "symbol": "BULLCALL",
+     "symbol": "",
      "cost_usd": 2003.71,
      "proceeds_usd": 44.58,
      "value_usd": 0.0,
@@ -22307,7 +22000,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1786059171,
      "last_trade_ts": 1786208769,
-     "launched_ts": 1786047296,
+     "launched_ts": null,
      "first_buy_sig": "48aCeKkzsNaccERdxreeFas6Y6S5auP5oSCx64AS5uVebEN3wYe7owKpFZYDAspRqX7dnaAcPqjJvCSXaJ3Eq6Y1",
      "verified": false,
      "flags": []
@@ -22331,7 +22024,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "AKXbMZ6HWnFHrnypuW66WGWfoKsdPbtT3aWN82V4fomo",
-     "symbol": "FOMO",
+     "symbol": "",
      "cost_usd": 1000.0,
      "proceeds_usd": 91.46,
      "value_usd": 0.0,
@@ -22341,7 +22034,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1784727014,
      "last_trade_ts": 1784738976,
-     "launched_ts": 1784725796,
+     "launched_ts": null,
      "first_buy_sig": "5aNg2RjVqHc6MZeSySMDCKVLGgpyu36bLHMjEXqSYJPo1HsvrqM5AtLw635CaBunWZZMman6ix6Vz2CiAEDKoKuh",
      "verified": false,
      "flags": []
@@ -22367,7 +22060,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "9ZkArkhhDMe19ToEUWnUiM75XWJxcTSF2vmKHM2Spump",
-     "symbol": "",
+     "symbol": "GOKHSHTEIN",
      "cost_usd": 3114.27,
      "proceeds_usd": 347.41,
      "value_usd": 0.0,
@@ -22377,7 +22070,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1782660671,
      "last_trade_ts": 1783495728,
-     "launched_ts": null,
+     "launched_ts": 1782630380,
      "first_buy_sig": "4MeELTDQUJD45jjPTsA9MuKM7EaiziCEKijtoqjVrqkkuZTixka2BJkjaimcQhFPtivDfuRbJzsAj7vo4tyucZM6",
      "verified": false,
      "flags": []
@@ -22418,7 +22111,7 @@ window.GEM_WALLETS = {
     },
     {
      "mint": "y4JiNFzBPofqiCpuDTcVq11nhUDQoDzeK1UBCoXxF9y",
-     "symbol": "CVT",
+     "symbol": "",
      "cost_usd": 5000.0,
      "proceeds_usd": 2212.2,
      "value_usd": 0.0,
@@ -22428,7 +22121,7 @@ window.GEM_WALLETS = {
      "sells": 1,
      "first_buy_ts": 1779707355,
      "last_trade_ts": 1781775375,
-     "launched_ts": 1778549840,
+     "launched_ts": null,
      "first_buy_sig": "5TG2ivZ39JNZSxdZyVf4xnpNztPVoZLVTjztCNXG3LBSh8zQ1vVnQeqiPRrtjRXY7J5DbpXLfJfYTetUkLPLdhom",
      "verified": false,
      "flags": []
