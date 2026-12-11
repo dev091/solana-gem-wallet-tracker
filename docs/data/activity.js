@@ -1,5 +1,5 @@
 window.GEM_ACTIVITY = {
- "updated_at": 1796898253,
+ "updated_at": 1796961104,
  "mode": "holdings",
  "tracked": [
   {
@@ -4643,19 +4643,9 @@ window.GEM_ACTIVITY = {
    "symbol": "Peppy",
    "wallets": [
     "3VUNtVtjjx5ckUojT7UocJ5fbuAJRsNUXNfTBnPte9vC",
-    "DzBiix17oG13oX83WuWToB97uwM3HJp6dnMa5WPMnJXF",
-    "GTX9cgCpbqfh4ZjZHvUXbiMFQjknbgkQnbQHwbuTzayJ"
+    "DzBiix17oG13oX83WuWToB97uwM3HJp6dnMa5WPMnJXF"
    ],
    "last_ts": 1796898250
-  },
-  {
-   "mint": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
-   "symbol": "NVDAx",
-   "wallets": [
-    "95TWoKkvv2z85EXBzd2z6NwbxH2f54AvwuCA9x3NoKep",
-    "J23qr98GjGJJqKq9CBEnyRhHbmkaVxtTJNNxKu597wsA"
-   ],
-   "last_ts": 1796898248
   }
  ]
 };
