@@ -1,27 +1,27 @@
 window.GEM_PAPER = {
- "updated_at": 1796961104,
+ "updated_at": 1797020325,
  "stake_usd": 20.0,
  "fee_pct_per_side": 2.0,
  "max_hold_hours": 48,
  "summary": {
   "overall": {
-   "trades": 751,
+   "trades": 767,
    "mirror": {
-    "pnl_usd": -1780.2,
-    "win_rate": 0.153,
-    "avg_return_pct": -11.9,
+    "pnl_usd": -1792.02,
+    "win_rate": 0.15,
+    "avg_return_pct": -11.7,
     "best_x": 20.33
    },
    "tp2x_half": {
-    "pnl_usd": -1985.55,
-    "win_rate": 0.158,
-    "avg_return_pct": -13.2,
+    "pnl_usd": -1997.37,
+    "win_rate": 0.155,
+    "avg_return_pct": -13.0,
     "best_x": 11.13
    },
    "hold_24h": {
-    "pnl_usd": -1999.35,
-    "win_rate": 0.146,
-    "avg_return_pct": -13.3,
+    "pnl_usd": -2009.13,
+    "win_rate": 0.143,
+    "avg_return_pct": -13.1,
     "best_x": 9.67
    }
   },
@@ -149,6 +149,30 @@ window.GEM_PAPER = {
    {
     "trades": 1,
     "mirror": {
+     "pnl_usd": -0.15,
+     "win_rate": 0.0,
+     "avg_return_pct": -0.8,
+     "best_x": 0.99
+    },
+    "tp2x_half": {
+     "pnl_usd": -0.15,
+     "win_rate": 0.0,
+     "avg_return_pct": -0.8,
+     "best_x": 0.99
+    },
+    "hold_24h": {
+     "pnl_usd": -0.14,
+     "win_rate": 0.0,
+     "avg_return_pct": -0.7,
+     "best_x": 0.99
+    },
+    "wallet": "DzBiix17oG13oX83WuWToB97uwM3HJp6dnMa5WPMnJXF",
+    "label": "small-money winner raremoneymaker",
+    "tier": "BOARD"
+   },
+   {
+    "trades": 1,
+    "mirror": {
      "pnl_usd": -0.39,
      "win_rate": 0.0,
      "avg_return_pct": -2.0,
@@ -216,30 +240,6 @@ window.GEM_PAPER = {
     },
     "wallet": "387FRwow6MKDhSwuMULhKjqeXuxoBY4BbbaSntdk9LaH",
     "label": "consistent Shawty (score 89)",
-    "tier": "BOARD"
-   },
-   {
-    "trades": 1,
-    "mirror": {
-     "pnl_usd": -0.8,
-     "win_rate": 0.0,
-     "avg_return_pct": -4.0,
-     "best_x": 0.96
-    },
-    "tp2x_half": {
-     "pnl_usd": -0.8,
-     "win_rate": 0.0,
-     "avg_return_pct": -4.0,
-     "best_x": 0.96
-    },
-    "hold_24h": {
-     "pnl_usd": -0.8,
-     "win_rate": 0.0,
-     "avg_return_pct": -4.0,
-     "best_x": 0.96
-    },
-    "wallet": "GTX9cgCpbqfh4ZjZHvUXbiMFQjknbgkQnbQHwbuTzayJ",
-    "label": "small-money winner _laadin",
     "tier": "BOARD"
    },
    {
@@ -336,6 +336,30 @@ window.GEM_PAPER = {
     },
     "wallet": "EqBQhoU88ty3a3aDphDRCBuiRirjUsFSFi4UHGY64qvv",
     "label": "consistent sadcrissy (score 11)",
+    "tier": "BOARD"
+   },
+   {
+    "trades": 14,
+    "mirror": {
+     "pnl_usd": -9.88,
+     "win_rate": 0.0,
+     "avg_return_pct": -3.5,
+     "best_x": 0.99
+    },
+    "tp2x_half": {
+     "pnl_usd": -9.88,
+     "win_rate": 0.0,
+     "avg_return_pct": -3.5,
+     "best_x": 0.99
+    },
+    "hold_24h": {
+     "pnl_usd": -9.82,
+     "win_rate": 0.0,
+     "avg_return_pct": -3.5,
+     "best_x": 0.99
+    },
+    "wallet": "GTX9cgCpbqfh4ZjZHvUXbiMFQjknbgkQnbQHwbuTzayJ",
+    "label": "small-money winner _laadin",
     "tier": "BOARD"
    },
    {
@@ -459,30 +483,6 @@ window.GEM_PAPER = {
     "tier": "BOARD"
    },
    {
-    "trades": 4,
-    "mirror": {
-     "pnl_usd": -19.76,
-     "win_rate": 0.0,
-     "avg_return_pct": -24.7,
-     "best_x": 0.97
-    },
-    "tp2x_half": {
-     "pnl_usd": -19.76,
-     "win_rate": 0.0,
-     "avg_return_pct": -24.7,
-     "best_x": 0.97
-    },
-    "hold_24h": {
-     "pnl_usd": -18.53,
-     "win_rate": 0.0,
-     "avg_return_pct": -23.2,
-     "best_x": 0.98
-    },
-    "wallet": "95TWoKkvv2z85EXBzd2z6NwbxH2f54AvwuCA9x3NoKep",
-    "label": "consistent killuacooks (score 91)",
-    "tier": "BOARD"
-   },
-   {
     "trades": 3,
     "mirror": {
      "pnl_usd": -20.46,
@@ -504,6 +504,30 @@ window.GEM_PAPER = {
     },
     "wallet": "ardinRsN1mNYVeoJWTBsWeYeXvuR9UUDGMsCDKpb6AT",
     "label": "consistent trunoest (score 106)",
+    "tier": "BOARD"
+   },
+   {
+    "trades": 5,
+    "mirror": {
+     "pnl_usd": -20.59,
+     "win_rate": 0.0,
+     "avg_return_pct": -20.6,
+     "best_x": 0.97
+    },
+    "tp2x_half": {
+     "pnl_usd": -20.59,
+     "win_rate": 0.0,
+     "avg_return_pct": -20.6,
+     "best_x": 0.97
+    },
+    "hold_24h": {
+     "pnl_usd": -18.59,
+     "win_rate": 0.0,
+     "avg_return_pct": -18.6,
+     "best_x": 1.0
+    },
+    "wallet": "95TWoKkvv2z85EXBzd2z6NwbxH2f54AvwuCA9x3NoKep",
+    "label": "consistent Killua (score 94)",
     "tier": "BOARD"
    },
    {
@@ -699,23 +723,23 @@ window.GEM_PAPER = {
     "tier": "BOARD"
    },
    {
-    "trades": 34,
+    "trades": 35,
     "mirror": {
-     "pnl_usd": -135.62,
-     "win_rate": 0.118,
-     "avg_return_pct": -19.9,
+     "pnl_usd": -137.38,
+     "win_rate": 0.114,
+     "avg_return_pct": -19.6,
      "best_x": 1.48
     },
     "tp2x_half": {
-     "pnl_usd": -135.62,
-     "win_rate": 0.118,
-     "avg_return_pct": -19.9,
+     "pnl_usd": -137.38,
+     "win_rate": 0.114,
+     "avg_return_pct": -19.6,
      "best_x": 1.48
     },
     "hold_24h": {
-     "pnl_usd": -134.39,
-     "win_rate": 0.147,
-     "avg_return_pct": -19.8,
+     "pnl_usd": -134.96,
+     "win_rate": 0.143,
+     "avg_return_pct": -19.3,
      "best_x": 1.48
     },
     "wallet": "pXGQ6J2ziRCvmYSLTT55FASf2jSHeCD6gju5xka31yV",
@@ -831,7 +855,7 @@ window.GEM_PAPER = {
    "entry": 5.16e-05,
    "peak": 5.16e-05,
    "last": 5.16e-05,
-   "price_24h": null,
+   "price_24h": 5.16e-05,
    "wallet_buy_usd": 186.41
   },
   {
@@ -843,8 +867,8 @@ window.GEM_PAPER = {
    "opened_at": 1796898253,
    "entry": 9.501e-06,
    "peak": 9.501e-06,
-   "last": 1.706e-06,
-   "price_24h": null,
+   "last": 1.643e-06,
+   "price_24h": 1.643e-06,
    "wallet_buy_usd": 242.37
   },
   {
@@ -856,8 +880,8 @@ window.GEM_PAPER = {
    "opened_at": 1796898253,
    "entry": 1.46e-05,
    "peak": 1.46e-05,
-   "last": 1.283e-05,
-   "price_24h": null,
+   "last": 1.941e-06,
+   "price_24h": 1.941e-06,
    "wallet_buy_usd": 433.0
   },
   {
@@ -869,8 +893,8 @@ window.GEM_PAPER = {
    "opened_at": 1796898253,
    "entry": 1.947170374539908e-06,
    "peak": 1.947170374539908e-06,
-   "last": 1.653e-06,
-   "price_24h": null,
+   "last": 1.6557666999303737e-06,
+   "price_24h": 1.6557666999303737e-06,
    "wallet_buy_usd": 37.79
   },
   {
@@ -882,8 +906,8 @@ window.GEM_PAPER = {
    "opened_at": 1796898253,
    "entry": 1.638e-05,
    "peak": 1.638e-05,
-   "last": 1.265e-05,
-   "price_24h": null,
+   "last": 1.21e-05,
+   "price_24h": 1.21e-05,
    "wallet_buy_usd": 502.2
   },
   {
@@ -895,8 +919,8 @@ window.GEM_PAPER = {
    "opened_at": 1796898253,
    "entry": 0.0001523,
    "peak": 0.0002323,
-   "last": 0.0002323,
-   "price_24h": null,
+   "last": 0.0001752,
+   "price_24h": 0.0001752,
    "wallet_buy_usd": 3058.47
   },
   {
@@ -908,8 +932,8 @@ window.GEM_PAPER = {
    "opened_at": 1796898253,
    "entry": 1.077e-05,
    "peak": 1.336e-05,
-   "last": 1.336e-05,
-   "price_24h": null,
+   "last": 8.728e-06,
+   "price_24h": 8.728e-06,
    "wallet_buy_usd": 305.76
   },
   {
@@ -921,8 +945,8 @@ window.GEM_PAPER = {
    "opened_at": 1796898253,
    "entry": 5.337e-05,
    "peak": 5.337e-05,
-   "last": 2.308e-05,
-   "price_24h": null,
+   "last": 2.524e-05,
+   "price_24h": 2.524e-05,
    "wallet_buy_usd": 860.29
   },
   {
@@ -934,8 +958,8 @@ window.GEM_PAPER = {
    "opened_at": 1796898253,
    "entry": 0.0002544,
    "peak": 0.0002544,
-   "last": 6.184e-05,
-   "price_24h": null,
+   "last": 2.905e-05,
+   "price_24h": 2.905e-05,
    "wallet_buy_usd": 1004.62
   },
   {
@@ -947,8 +971,8 @@ window.GEM_PAPER = {
    "opened_at": 1796898253,
    "entry": 133.44,
    "peak": 133.44,
-   "last": 124.56,
-   "price_24h": null,
+   "last": 128.27,
+   "price_24h": 128.27,
    "wallet_buy_usd": 32.89
   },
   {
@@ -960,8 +984,8 @@ window.GEM_PAPER = {
    "opened_at": 1796898253,
    "entry": 4.32e-06,
    "peak": 4.32e-06,
-   "last": 3.009e-06,
-   "price_24h": null,
+   "last": 2.9373355732850236e-06,
+   "price_24h": 2.9373355732850236e-06,
    "wallet_buy_usd": 62.25
   },
   {
@@ -972,9 +996,9 @@ window.GEM_PAPER = {
    "symbol": "SANTAHAT",
    "opened_at": 1796898253,
    "entry": 3.322e-05,
-   "peak": 3.418e-05,
-   "last": 3.418e-05,
-   "price_24h": null,
+   "peak": 4.505e-05,
+   "last": 4.505e-05,
+   "price_24h": 4.505e-05,
    "wallet_buy_usd": 183.39
   },
   {
@@ -986,7 +1010,7 @@ window.GEM_PAPER = {
    "opened_at": 1796854014,
    "entry": 1.2837660050333396e-05,
    "peak": 1.2837660050333396e-05,
-   "last": 1.514e-06,
+   "last": 1.409e-06,
    "price_24h": 1.514e-06,
    "wallet_buy_usd": 386.99
   },
@@ -999,7 +1023,7 @@ window.GEM_PAPER = {
    "opened_at": 1796854014,
    "entry": 6.855e-06,
    "peak": 6.855e-06,
-   "last": 1.783e-06,
+   "last": 1.682e-06,
    "price_24h": 1.783e-06,
    "wallet_buy_usd": 186.08
   },
@@ -1011,8 +1035,8 @@ window.GEM_PAPER = {
    "symbol": "bob",
    "opened_at": 1796854014,
    "entry": 3.273e-05,
-   "peak": 5.342e-05,
-   "last": 5.342e-05,
+   "peak": 9.028e-05,
+   "last": 9.028e-05,
    "price_24h": 5.342e-05,
    "wallet_buy_usd": 609.31
   },
@@ -1024,8 +1048,8 @@ window.GEM_PAPER = {
    "symbol": "NICKY",
    "opened_at": 1796854014,
    "entry": 5.816e-06,
-   "peak": 6.777e-06,
-   "last": 4.148e-06,
+   "peak": 6.872e-06,
+   "last": 6.872e-06,
    "price_24h": 4.148e-06,
    "wallet_buy_usd": 122.08
   },
@@ -1038,7 +1062,7 @@ window.GEM_PAPER = {
    "opened_at": 1796854014,
    "entry": 8.227e-06,
    "peak": 9.72e-06,
-   "last": 9.72e-06,
+   "last": 7.092e-06,
    "price_24h": 9.72e-06,
    "wallet_buy_usd": 278.43
   },
@@ -1051,7 +1075,7 @@ window.GEM_PAPER = {
    "opened_at": 1796854014,
    "entry": 0.002446,
    "peak": 0.00246,
-   "last": 0.002362,
+   "last": 0.00231,
    "price_24h": 0.002362,
    "wallet_buy_usd": 47.44
   },
@@ -1064,7 +1088,7 @@ window.GEM_PAPER = {
    "opened_at": 1796854014,
    "entry": 3.501e-06,
    "peak": 3.501e-06,
-   "last": 1.706e-06,
+   "last": 1.648e-06,
    "price_24h": 1.706e-06,
    "wallet_buy_usd": 106.87
   },
@@ -1077,7 +1101,7 @@ window.GEM_PAPER = {
    "opened_at": 1796854014,
    "entry": 9.694e-06,
    "peak": 2.645e-05,
-   "last": 2.645e-05,
+   "last": 2.519e-05,
    "price_24h": 2.645e-05,
    "wallet_buy_usd": 215.49
   },
@@ -1090,7 +1114,7 @@ window.GEM_PAPER = {
    "opened_at": 1796854014,
    "entry": 1.959e-05,
    "peak": 2.648e-05,
-   "last": 2.648e-05,
+   "last": 1.722e-05,
    "price_24h": 2.648e-05,
    "wallet_buy_usd": 368.94
   },
@@ -1103,7 +1127,7 @@ window.GEM_PAPER = {
    "opened_at": 1796854014,
    "entry": 0.0001802,
    "peak": 0.0001802,
-   "last": 7.879e-05,
+   "last": 4.536e-05,
    "price_24h": 7.879e-05,
    "wallet_buy_usd": 59.24
   },
@@ -1116,7 +1140,7 @@ window.GEM_PAPER = {
    "opened_at": 1796854014,
    "entry": 0.002203,
    "peak": 0.002259,
-   "last": 0.002065,
+   "last": 0.001987,
    "price_24h": 0.002065,
    "wallet_buy_usd": 2082.27
   },
@@ -1132,162 +1156,71 @@ window.GEM_PAPER = {
    "last": 0.0006708,
    "price_24h": 0.0006708,
    "wallet_buy_usd": 159.14
-  },
+  }
+ ],
+ "closed": [
   {
-   "wallet": "95TWoKkvv2z85EXBzd2z6NwbxH2f54AvwuCA9x3NoKep",
-   "label": "consistent Killua (score 94)",
+   "wallet": "GTX9cgCpbqfh4ZjZHvUXbiMFQjknbgkQnbQHwbuTzayJ",
+   "label": "small-money winner _laadin",
    "tier": "BOARD",
-   "mint": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
-   "symbol": "NVDAx",
+   "mint": "8e2pcYHPhH5S62SzXgxHP8rSmsc5RNURVZfijqmEdd4b",
+   "symbol": "PARALOOM",
    "opened_at": 1796798722,
-   "entry": 128.53,
-   "peak": 134.94,
-   "last": 124.56,
-   "price_24h": 133.44,
-   "wallet_buy_usd": 153.42
+   "entry": 0.0008,
+   "peak": 0.000811,
+   "last": 0.000811,
+   "price_24h": 0.0008108,
+   "wallet_buy_usd": 131.79,
+   "closed_at": 1797020325,
+   "exit": 0.000811,
+   "reason": "48h limit",
+   "returns": {
+    "mirror": 0.9736,
+    "tp2x_half": 0.9736,
+    "hold_24h": 0.9734
+   }
   },
   {
-   "wallet": "pXGQ6J2ziRCvmYSLTT55FASf2jSHeCD6gju5xka31yV",
-   "label": "consistent daddychilllll (score 89)",
-   "tier": "BOARD",
-   "mint": "DBDqhnAi5MjaHsk1JyUonAtUUrmRBJPjJi3GdiBLpump",
-   "symbol": "OGCALLERS",
-   "opened_at": 1796798722,
-   "entry": 2.136e-05,
-   "peak": 2.228e-05,
-   "last": 2.228e-05,
-   "price_24h": 2.161e-05,
-   "wallet_buy_usd": 213.6
-  },
-  {
-   "wallet": "DzBiix17oG13oX83WuWToB97uwM3HJp6dnMa5WPMnJXF",
-   "label": "small-money winner raremoneymaker",
+   "wallet": "GTX9cgCpbqfh4ZjZHvUXbiMFQjknbgkQnbQHwbuTzayJ",
+   "label": "small-money winner _laadin",
    "tier": "BOARD",
    "mint": "2kr5Q9TKBej9MViehoMDpEWDGjxwsgAdHg6D8jNFB7oU",
    "symbol": "Peppy",
    "opened_at": 1796798722,
    "entry": 0.00012,
    "peak": 0.0001241,
-   "last": 0.000123,
+   "last": 0.000124,
    "price_24h": 0.0001241,
-   "wallet_buy_usd": 848.95
+   "wallet_buy_usd": 116.68,
+   "closed_at": 1797020325,
+   "exit": 0.000124,
+   "reason": "48h limit",
+   "returns": {
+    "mirror": 0.9924,
+    "tp2x_half": 0.9924,
+    "hold_24h": 0.9932
+   }
   },
   {
    "wallet": "GTX9cgCpbqfh4ZjZHvUXbiMFQjknbgkQnbQHwbuTzayJ",
    "label": "small-money winner _laadin",
    "tier": "BOARD",
-   "mint": "6RLhPtPZGED9sdiwCKzhug6rej2tsL69rcPh4JHKK7cY",
-   "symbol": "POPCAT",
+   "mint": "47hWbSCwAVc6KqznKJkZfmEzEAQ18xhn8B4NsJv91Rmj",
+   "symbol": "TripleT",
    "opened_at": 1796798722,
-   "entry": 0.05309,
-   "peak": 0.05309,
-   "last": 0.05309,
-   "price_24h": 0.05309,
-   "wallet_buy_usd": 110.48
-  },
-  {
-   "wallet": "GTX9cgCpbqfh4ZjZHvUXbiMFQjknbgkQnbQHwbuTzayJ",
-   "label": "small-money winner _laadin",
-   "tier": "BOARD",
-   "mint": "737UbYrKMYvTXCCYKi4SmzaiX5oWkZKsotPTHFcREG4A",
-   "symbol": "FWC",
-   "opened_at": 1796798722,
-   "entry": 0.001109,
-   "peak": 0.00111,
-   "last": 0.00111,
-   "price_24h": 0.00111,
-   "wallet_buy_usd": 168.99
-  },
-  {
-   "wallet": "GTX9cgCpbqfh4ZjZHvUXbiMFQjknbgkQnbQHwbuTzayJ",
-   "label": "small-money winner _laadin",
-   "tier": "BOARD",
-   "mint": "98ZqwGWzZpWmPYYoEjGRuhjRaVz38dA4Xa5CmLpu3cLX",
-   "symbol": "CARDS",
-   "opened_at": 1796798722,
-   "entry": 0.1609,
-   "peak": 0.161,
-   "last": 0.15,
-   "price_24h": 0.161,
-   "wallet_buy_usd": 128.96
-  },
-  {
-   "wallet": "GTX9cgCpbqfh4ZjZHvUXbiMFQjknbgkQnbQHwbuTzayJ",
-   "label": "small-money winner _laadin",
-   "tier": "BOARD",
-   "mint": "3QE2j9TFXeArmRxXFhHjpez2t2TyvXExD2CDN82XXhki",
-   "symbol": "RICH",
-   "opened_at": 1796798722,
-   "entry": 0.002709,
-   "peak": 0.00271,
-   "last": 0.00271,
-   "price_24h": 0.00271,
-   "wallet_buy_usd": 125.5
-  },
-  {
-   "wallet": "GTX9cgCpbqfh4ZjZHvUXbiMFQjknbgkQnbQHwbuTzayJ",
-   "label": "small-money winner _laadin",
-   "tier": "BOARD",
-   "mint": "uirMARUBhpNbSJE4qnPAgKWaoZzxFFk1d2tmiX8oCkB",
-   "symbol": "ชัง",
-   "opened_at": 1796798722,
-   "entry": 0.000371,
-   "peak": 0.000371,
-   "last": 0.000371,
-   "price_24h": 0.000371,
-   "wallet_buy_usd": 122.28
-  },
-  {
-   "wallet": "GTX9cgCpbqfh4ZjZHvUXbiMFQjknbgkQnbQHwbuTzayJ",
-   "label": "small-money winner _laadin",
-   "tier": "BOARD",
-   "mint": "8ywxKyMnN4XWGiAmDjjSgtpBU4zk7xBr7j2VsbJ2wpSC",
-   "symbol": "zazu",
-   "opened_at": 1796798722,
-   "entry": 2.021e-05,
-   "peak": 2.021e-05,
-   "last": 2.02e-05,
-   "price_24h": 2.021e-05,
-   "wallet_buy_usd": 162.47
-  },
-  {
-   "wallet": "GTX9cgCpbqfh4ZjZHvUXbiMFQjknbgkQnbQHwbuTzayJ",
-   "label": "small-money winner _laadin",
-   "tier": "BOARD",
-   "mint": "BV9xPw66WCN5dNfz61iTixS72nd7sWzEUKSCsW5CS6UV",
-   "symbol": "VIRL",
-   "opened_at": 1796798722,
-   "entry": 0.00331,
-   "peak": 0.00331,
-   "last": 0.003309,
-   "price_24h": 0.00331,
-   "wallet_buy_usd": 134.89
-  },
-  {
-   "wallet": "GTX9cgCpbqfh4ZjZHvUXbiMFQjknbgkQnbQHwbuTzayJ",
-   "label": "small-money winner _laadin",
-   "tier": "BOARD",
-   "mint": "7ncqk3VodYW5aGSXwC5jAWfQGaDrpUWpQ8G5RcwQFRT3",
-   "symbol": "MAGA",
-   "opened_at": 1796798722,
-   "entry": 0.002909,
-   "peak": 0.00291,
-   "last": 0.002908,
-   "price_24h": 0.00291,
-   "wallet_buy_usd": 139.41
-  },
-  {
-   "wallet": "GTX9cgCpbqfh4ZjZHvUXbiMFQjknbgkQnbQHwbuTzayJ",
-   "label": "small-money winner _laadin",
-   "tier": "BOARD",
-   "mint": "HHx1VVL3wqSGyKxK3E9WxuhqbKak47pRHtRsSdxrSqS1",
-   "symbol": "TROLL",
-   "opened_at": 1796798722,
-   "entry": 0.08908,
-   "peak": 0.0891,
-   "last": 0.08908,
-   "price_24h": 0.0891,
-   "wallet_buy_usd": 154.88
+   "entry": 0.0069,
+   "peak": 0.00691,
+   "last": 0.006908,
+   "price_24h": 0.006908,
+   "wallet_buy_usd": 163.58,
+   "closed_at": 1797020325,
+   "exit": 0.006908,
+   "reason": "48h limit",
+   "returns": {
+    "mirror": 0.9615,
+    "tp2x_half": 0.9615,
+    "hold_24h": 0.9615
+   }
   },
   {
    "wallet": "GTX9cgCpbqfh4ZjZHvUXbiMFQjknbgkQnbQHwbuTzayJ",
@@ -1300,49 +1233,268 @@ window.GEM_PAPER = {
    "peak": 0.643,
    "last": 0.643,
    "price_24h": 0.6428,
-   "wallet_buy_usd": 160.05
+   "wallet_buy_usd": 160.05,
+   "closed_at": 1797020325,
+   "exit": 0.643,
+   "reason": "48h limit",
+   "returns": {
+    "mirror": 0.9751,
+    "tp2x_half": 0.9751,
+    "hold_24h": 0.9748
+   }
   },
   {
    "wallet": "GTX9cgCpbqfh4ZjZHvUXbiMFQjknbgkQnbQHwbuTzayJ",
    "label": "small-money winner _laadin",
    "tier": "BOARD",
-   "mint": "47hWbSCwAVc6KqznKJkZfmEzEAQ18xhn8B4NsJv91Rmj",
-   "symbol": "TripleT",
+   "mint": "HHx1VVL3wqSGyKxK3E9WxuhqbKak47pRHtRsSdxrSqS1",
+   "symbol": "TROLL",
    "opened_at": 1796798722,
-   "entry": 0.0069,
-   "peak": 0.00691,
-   "last": 0.00691,
-   "price_24h": 0.006908,
-   "wallet_buy_usd": 163.58
+   "entry": 0.08908,
+   "peak": 0.0891,
+   "last": 0.0891,
+   "price_24h": 0.0891,
+   "wallet_buy_usd": 154.88,
+   "closed_at": 1797020325,
+   "exit": 0.0891,
+   "reason": "48h limit",
+   "returns": {
+    "mirror": 0.9606,
+    "tp2x_half": 0.9606,
+    "hold_24h": 0.9606
+   }
   },
   {
    "wallet": "GTX9cgCpbqfh4ZjZHvUXbiMFQjknbgkQnbQHwbuTzayJ",
    "label": "small-money winner _laadin",
+   "tier": "BOARD",
+   "mint": "7ncqk3VodYW5aGSXwC5jAWfQGaDrpUWpQ8G5RcwQFRT3",
+   "symbol": "MAGA",
+   "opened_at": 1796798722,
+   "entry": 0.002909,
+   "peak": 0.00291,
+   "last": 0.002909,
+   "price_24h": 0.00291,
+   "wallet_buy_usd": 139.41,
+   "closed_at": 1797020325,
+   "exit": 0.002909,
+   "reason": "48h limit",
+   "returns": {
+    "mirror": 0.9604,
+    "tp2x_half": 0.9604,
+    "hold_24h": 0.9607
+   }
+  },
+  {
+   "wallet": "GTX9cgCpbqfh4ZjZHvUXbiMFQjknbgkQnbQHwbuTzayJ",
+   "label": "small-money winner _laadin",
+   "tier": "BOARD",
+   "mint": "BV9xPw66WCN5dNfz61iTixS72nd7sWzEUKSCsW5CS6UV",
+   "symbol": "VIRL",
+   "opened_at": 1796798722,
+   "entry": 0.00331,
+   "peak": 0.00331,
+   "last": 0.003309,
+   "price_24h": 0.00331,
+   "wallet_buy_usd": 134.89,
+   "closed_at": 1797020325,
+   "exit": 0.003309,
+   "reason": "48h limit",
+   "returns": {
+    "mirror": 0.9601,
+    "tp2x_half": 0.9601,
+    "hold_24h": 0.9604
+   }
+  },
+  {
+   "wallet": "GTX9cgCpbqfh4ZjZHvUXbiMFQjknbgkQnbQHwbuTzayJ",
+   "label": "small-money winner _laadin",
+   "tier": "BOARD",
+   "mint": "8ywxKyMnN4XWGiAmDjjSgtpBU4zk7xBr7j2VsbJ2wpSC",
+   "symbol": "zazu",
+   "opened_at": 1796798722,
+   "entry": 2.021e-05,
+   "peak": 2.021e-05,
+   "last": 2.02e-05,
+   "price_24h": 2.021e-05,
+   "wallet_buy_usd": 162.47,
+   "closed_at": 1797020325,
+   "exit": 2.02e-05,
+   "reason": "48h limit",
+   "returns": {
+    "mirror": 0.9599,
+    "tp2x_half": 0.9599,
+    "hold_24h": 0.9604
+   }
+  },
+  {
+   "wallet": "GTX9cgCpbqfh4ZjZHvUXbiMFQjknbgkQnbQHwbuTzayJ",
+   "label": "small-money winner _laadin",
+   "tier": "BOARD",
+   "mint": "uirMARUBhpNbSJE4qnPAgKWaoZzxFFk1d2tmiX8oCkB",
+   "symbol": "ชัง",
+   "opened_at": 1796798722,
+   "entry": 0.000371,
+   "peak": 0.000371,
+   "last": 0.000371,
+   "price_24h": 0.000371,
+   "wallet_buy_usd": 122.28,
+   "closed_at": 1797020325,
+   "exit": 0.000371,
+   "reason": "48h limit",
+   "returns": {
+    "mirror": 0.9604,
+    "tp2x_half": 0.9604,
+    "hold_24h": 0.9604
+   }
+  },
+  {
+   "wallet": "GTX9cgCpbqfh4ZjZHvUXbiMFQjknbgkQnbQHwbuTzayJ",
+   "label": "small-money winner _laadin",
+   "tier": "BOARD",
+   "mint": "3QE2j9TFXeArmRxXFhHjpez2t2TyvXExD2CDN82XXhki",
+   "symbol": "RICH",
+   "opened_at": 1796798722,
+   "entry": 0.002709,
+   "peak": 0.00271,
+   "last": 0.002709,
+   "price_24h": 0.00271,
+   "wallet_buy_usd": 125.5,
+   "closed_at": 1797020325,
+   "exit": 0.002709,
+   "reason": "48h limit",
+   "returns": {
+    "mirror": 0.9604,
+    "tp2x_half": 0.9604,
+    "hold_24h": 0.9608
+   }
+  },
+  {
+   "wallet": "GTX9cgCpbqfh4ZjZHvUXbiMFQjknbgkQnbQHwbuTzayJ",
+   "label": "small-money winner _laadin",
+   "tier": "BOARD",
+   "mint": "98ZqwGWzZpWmPYYoEjGRuhjRaVz38dA4Xa5CmLpu3cLX",
+   "symbol": "CARDS",
+   "opened_at": 1796798722,
+   "entry": 0.1609,
+   "peak": 0.161,
+   "last": 0.1609,
+   "price_24h": 0.161,
+   "wallet_buy_usd": 128.96,
+   "closed_at": 1797020325,
+   "exit": 0.1609,
+   "reason": "48h limit",
+   "returns": {
+    "mirror": 0.9604,
+    "tp2x_half": 0.9604,
+    "hold_24h": 0.961
+   }
+  },
+  {
+   "wallet": "GTX9cgCpbqfh4ZjZHvUXbiMFQjknbgkQnbQHwbuTzayJ",
+   "label": "small-money winner _laadin",
+   "tier": "BOARD",
+   "mint": "737UbYrKMYvTXCCYKi4SmzaiX5oWkZKsotPTHFcREG4A",
+   "symbol": "FWC",
+   "opened_at": 1796798722,
+   "entry": 0.001109,
+   "peak": 0.00111,
+   "last": 0.001109,
+   "price_24h": 0.00111,
+   "wallet_buy_usd": 168.99,
+   "closed_at": 1797020325,
+   "exit": 0.001109,
+   "reason": "48h limit",
+   "returns": {
+    "mirror": 0.9604,
+    "tp2x_half": 0.9604,
+    "hold_24h": 0.9613
+   }
+  },
+  {
+   "wallet": "GTX9cgCpbqfh4ZjZHvUXbiMFQjknbgkQnbQHwbuTzayJ",
+   "label": "small-money winner _laadin",
+   "tier": "BOARD",
+   "mint": "6RLhPtPZGED9sdiwCKzhug6rej2tsL69rcPh4JHKK7cY",
+   "symbol": "POPCAT",
+   "opened_at": 1796798722,
+   "entry": 0.05309,
+   "peak": 0.05309,
+   "last": 0.05309,
+   "price_24h": 0.05309,
+   "wallet_buy_usd": 110.48,
+   "closed_at": 1797020325,
+   "exit": 0.05309,
+   "reason": "48h limit",
+   "returns": {
+    "mirror": 0.9604,
+    "tp2x_half": 0.9604,
+    "hold_24h": 0.9604
+   }
+  },
+  {
+   "wallet": "DzBiix17oG13oX83WuWToB97uwM3HJp6dnMa5WPMnJXF",
+   "label": "small-money winner raremoneymaker",
    "tier": "BOARD",
    "mint": "2kr5Q9TKBej9MViehoMDpEWDGjxwsgAdHg6D8jNFB7oU",
    "symbol": "Peppy",
    "opened_at": 1796798722,
    "entry": 0.00012,
    "peak": 0.0001241,
-   "last": 0.000123,
+   "last": 0.000124,
    "price_24h": 0.0001241,
-   "wallet_buy_usd": 116.68
+   "wallet_buy_usd": 848.95,
+   "closed_at": 1797020325,
+   "exit": 0.000124,
+   "reason": "48h limit",
+   "returns": {
+    "mirror": 0.9924,
+    "tp2x_half": 0.9924,
+    "hold_24h": 0.9932
+   }
   },
   {
-   "wallet": "GTX9cgCpbqfh4ZjZHvUXbiMFQjknbgkQnbQHwbuTzayJ",
-   "label": "small-money winner _laadin",
+   "wallet": "pXGQ6J2ziRCvmYSLTT55FASf2jSHeCD6gju5xka31yV",
+   "label": "consistent daddychilllll (score 89)",
    "tier": "BOARD",
-   "mint": "8e2pcYHPhH5S62SzXgxHP8rSmsc5RNURVZfijqmEdd4b",
-   "symbol": "PARALOOM",
+   "mint": "DBDqhnAi5MjaHsk1JyUonAtUUrmRBJPjJi3GdiBLpump",
+   "symbol": "OGCALLERS",
    "opened_at": 1796798722,
-   "entry": 0.0008,
-   "peak": 0.000811,
-   "last": 0.000811,
-   "price_24h": 0.0008108,
-   "wallet_buy_usd": 131.79
-  }
- ],
- "closed": [
+   "entry": 2.136e-05,
+   "peak": 2.228e-05,
+   "last": 2.029e-05,
+   "price_24h": 2.161e-05,
+   "wallet_buy_usd": 213.6,
+   "closed_at": 1797020325,
+   "exit": 2.029e-05,
+   "reason": "48h limit",
+   "returns": {
+    "mirror": 0.9123,
+    "tp2x_half": 0.9123,
+    "hold_24h": 0.9716
+   }
+  },
+  {
+   "wallet": "95TWoKkvv2z85EXBzd2z6NwbxH2f54AvwuCA9x3NoKep",
+   "label": "consistent Killua (score 94)",
+   "tier": "BOARD",
+   "mint": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
+   "symbol": "NVDAx",
+   "opened_at": 1796798722,
+   "entry": 128.53,
+   "peak": 134.94,
+   "last": 128.27,
+   "price_24h": 133.44,
+   "wallet_buy_usd": 153.42,
+   "closed_at": 1797020325,
+   "exit": 128.27,
+   "reason": "48h limit",
+   "returns": {
+    "mirror": 0.9585,
+    "tp2x_half": 0.9585,
+    "hold_24h": 0.9971
+   }
+  },
   {
    "wallet": "GTX9cgCpbqfh4ZjZHvUXbiMFQjknbgkQnbQHwbuTzayJ",
    "label": "small-money winner _laadin",
@@ -7305,342 +7457,6 @@ window.GEM_PAPER = {
     "mirror": 1.169,
     "tp2x_half": 1.169,
     "hold_24h": 1.169
-   }
-  },
-  {
-   "wallet": "BQVz7fQ1WsQmSTMY3umdPEPPTm1sdcBcX9sP7o6kPRmB",
-   "label": "consistent Limfork.eth (score 82)",
-   "tier": "BOARD",
-   "mint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
-   "symbol": "ZEC",
-   "opened_at": 1794270796,
-   "entry": 1163.44,
-   "peak": 1163.44,
-   "last": 1091.77,
-   "price_24h": 1068.15,
-   "wallet_buy_usd": 25.48,
-   "closed_at": 1794347293,
-   "exit": 1068.15,
-   "reason": "wallet sold",
-   "returns": {
-    "mirror": 0.8817,
-    "tp2x_half": 0.8817,
-    "hold_24h": 0.8817
-   }
-  },
-  {
-   "wallet": "pXGQ6J2ziRCvmYSLTT55FASf2jSHeCD6gju5xka31yV",
-   "label": "consistent daddychilllll (score 68)",
-   "tier": "BOARD",
-   "mint": "6oGuFDbEeaSzTcvrmmd2MqfNYwHKXFoN7regcR22pump",
-   "symbol": "NEEGY",
-   "opened_at": 1794296726,
-   "entry": 2.925e-05,
-   "peak": 2.925e-05,
-   "last": 2.925e-05,
-   "price_24h": 2.529e-05,
-   "wallet_buy_usd": 516.26,
-   "closed_at": 1794326915,
-   "exit": 2.529e-05,
-   "reason": "wallet sold",
-   "returns": {
-    "mirror": 0.8304,
-    "tp2x_half": 0.8304,
-    "hold_24h": 0.8304
-   }
-  },
-  {
-   "wallet": "EqiFgyNw6kgrmYstWyrP8VjKhka7XEmKTZzHSmwpr1Zb",
-   "label": "consistent ban (score 97)",
-   "tier": "BOARD",
-   "mint": "64ESNzkfAqnqH83gJncHRw1pgVKnGhA87eS4UHgZpump",
-   "symbol": "Bufo",
-   "opened_at": 1794296726,
-   "entry": 4.326179098101376e-05,
-   "peak": 4.326179098101376e-05,
-   "last": 4.326179098101376e-05,
-   "price_24h": 1.1685983292538305e-05,
-   "wallet_buy_usd": 210.41,
-   "closed_at": 1794326915,
-   "exit": 1.1685983292538305e-05,
-   "reason": "wallet sold",
-   "returns": {
-    "mirror": 0.2594,
-    "tp2x_half": 0.2594,
-    "hold_24h": 0.2594
-   }
-  },
-  {
-   "wallet": "BQVz7fQ1WsQmSTMY3umdPEPPTm1sdcBcX9sP7o6kPRmB",
-   "label": "consistent Limfork.eth (score 81)",
-   "tier": "BOARD",
-   "mint": "FUqebvxLEu5WEfzGkwPnQ7rhSjxKizQVk92XF4vLpump",
-   "symbol": "Roo",
-   "opened_at": 1794105567,
-   "entry": 8.602e-06,
-   "peak": 1.302e-05,
-   "last": 5.83e-06,
-   "price_24h": 6.128e-06,
-   "wallet_buy_usd": 186.42,
-   "closed_at": 1794296726,
-   "exit": 5.83e-06,
-   "reason": "48h limit",
-   "returns": {
-    "mirror": 0.6509,
-    "tp2x_half": 0.6509,
-    "hold_24h": 0.6842
-   }
-  },
-  {
-   "wallet": "2X4H5Y9C4Fy6Pf3wpq8Q4gMvLcWvfrrwDv2bdR8AAwQv",
-   "label": "consistent Orange (score 66)",
-   "tier": "BOARD",
-   "mint": "FT6bnAW3LrEeDVAJtvWJSPK6XNJ4M4RRiApV4fbar6ea",
-   "symbol": "MEME",
-   "opened_at": 1794270796,
-   "entry": 0.0001149,
-   "peak": 0.0001149,
-   "last": 0.0001149,
-   "price_24h": 8.881e-05,
-   "wallet_buy_usd": 692.73,
-   "closed_at": 1794296726,
-   "exit": 8.881e-05,
-   "reason": "wallet sold",
-   "returns": {
-    "mirror": 0.7423,
-    "tp2x_half": 0.7423,
-    "hold_24h": 0.7423
-   }
-  },
-  {
-   "wallet": "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM",
-   "label": "consistent Schoen (score 68)",
-   "tier": "BOARD",
-   "mint": "HrVFmJkYn2DotFbfGYdbgXEAhYQvhgQQiTZcRdG2pump",
-   "symbol": "Monkichi",
-   "opened_at": 1794270796,
-   "entry": 4.312e-06,
-   "peak": 4.312e-06,
-   "last": 4.312e-06,
-   "price_24h": 2.471e-06,
-   "wallet_buy_usd": 152.09,
-   "closed_at": 1794296726,
-   "exit": 2.471e-06,
-   "reason": "wallet sold",
-   "returns": {
-    "mirror": 0.5504,
-    "tp2x_half": 0.5504,
-    "hold_24h": 0.5504
-   }
-  },
-  {
-   "wallet": "215nhcAHjQQGgwpQSJQ7zR26etbjjtVdW74NLzwEgQjP",
-   "label": "consistent OGAntD (score 70)",
-   "tier": "BOARD",
-   "mint": "BH5bq6NamreYUbu1hG6RQyCXXzrDvQ7Zi7w82mrbpump",
-   "symbol": "PERPULATOR",
-   "opened_at": 1794270796,
-   "entry": 0.0001694,
-   "peak": 0.0001694,
-   "last": 0.0001694,
-   "price_24h": 8.269e-06,
-   "wallet_buy_usd": 2443.64,
-   "closed_at": 1794296726,
-   "exit": 8.269e-06,
-   "reason": "wallet sold",
-   "returns": {
-    "mirror": 0.0469,
-    "tp2x_half": 0.0469,
-    "hold_24h": 0.0469
-   }
-  },
-  {
-   "wallet": "215nhcAHjQQGgwpQSJQ7zR26etbjjtVdW74NLzwEgQjP",
-   "label": "consistent OGAntD (score 70)",
-   "tier": "BOARD",
-   "mint": "FNxVZo25dGerP4Tw49f4aHg9xac5qw1FER9F7EzK9cTs",
-   "symbol": "HWAN",
-   "opened_at": 1794270796,
-   "entry": 7.216e-05,
-   "peak": 7.216e-05,
-   "last": 7.216e-05,
-   "price_24h": 6.028e-05,
-   "wallet_buy_usd": 603.0,
-   "closed_at": 1794296726,
-   "exit": 6.028e-05,
-   "reason": "wallet sold",
-   "returns": {
-    "mirror": 0.8023,
-    "tp2x_half": 0.8023,
-    "hold_24h": 0.8023
-   }
-  },
-  {
-   "wallet": "29yFzeBZgxf5zqrAkKXwgZtQehRf4pL8WbV2nRJikbw8",
-   "label": "consistent throatycrab1008 (score 81)",
-   "tier": "BOARD",
-   "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
-   "symbol": "Bonk",
-   "opened_at": 1794270796,
-   "entry": 2.791e-06,
-   "peak": 2.791e-06,
-   "last": 2.791e-06,
-   "price_24h": 2.824e-06,
-   "wallet_buy_usd": 26.16,
-   "closed_at": 1794296726,
-   "exit": 2.824e-06,
-   "reason": "wallet sold",
-   "returns": {
-    "mirror": 0.9718,
-    "tp2x_half": 0.9718,
-    "hold_24h": 0.9718
-   }
-  },
-  {
-   "wallet": "F9zT1F46HAoPanR4NC1Yw7TyP8Z9tCavTe48mrzK7aN4",
-   "label": "consistent BraveSmallCub (score 65)",
-   "tier": "BOARD",
-   "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
-   "symbol": "CLAUDIA",
-   "opened_at": 1794094072,
-   "entry": 0.00557,
-   "peak": 0.008829,
-   "last": 0.005866,
-   "price_24h": 0.006358,
-   "wallet_buy_usd": 1288.3,
-   "closed_at": 1794270796,
-   "exit": 0.005866,
-   "reason": "48h limit",
-   "returns": {
-    "mirror": 1.0114,
-    "tp2x_half": 1.0114,
-    "hold_24h": 1.0963
-   }
-  },
-  {
-   "wallet": "BQVz7fQ1WsQmSTMY3umdPEPPTm1sdcBcX9sP7o6kPRmB",
-   "label": "consistent Limfork.eth (score 81)",
-   "tier": "BOARD",
-   "mint": "BTZK1B3pCoBDD1vy5e4bDBM4bwvvhkKUMTuKABkGWwGp",
-   "symbol": "ANT",
-   "opened_at": 1794094072,
-   "entry": 0.000252,
-   "peak": 0.0002905,
-   "last": 0.0002905,
-   "price_24h": 0.0001083,
-   "wallet_buy_usd": 2931.8,
-   "closed_at": 1794270796,
-   "exit": 0.0002905,
-   "reason": "48h limit",
-   "returns": {
-    "mirror": 1.1071,
-    "tp2x_half": 1.1071,
-    "hold_24h": 0.4127
-   }
-  },
-  {
-   "wallet": "9LXWa7V3AE15VfBupcx5gDts2ix3Y9NzbcKZKjkkq6hV",
-   "label": "consistent rikz_ (score 66)",
-   "tier": "BOARD",
-   "mint": "D8evB2QNNNnAufiGwRZd4QRW2cV9CFPgCuempsLF3ZVg",
-   "symbol": "Cucksey",
-   "opened_at": 1794242831,
-   "entry": 2.711e-06,
-   "peak": 2.711e-06,
-   "last": 2.711e-06,
-   "price_24h": 2.478e-06,
-   "wallet_buy_usd": 90.37,
-   "closed_at": 1794270796,
-   "exit": 2.478e-06,
-   "reason": "wallet sold",
-   "returns": {
-    "mirror": 0.8779,
-    "tp2x_half": 0.8779,
-    "hold_24h": 0.8779
-   }
-  },
-  {
-   "wallet": "3VUNtVtjjx5ckUojT7UocJ5fbuAJRsNUXNfTBnPte9vC",
-   "label": "consistent buddhaaaaa (score 69)",
-   "tier": "BOARD",
-   "mint": "98sMhvDwXj1RQi5c5Mndm3vPe9cBqPrbLaufMXFNMh5g",
-   "symbol": "HYPE",
-   "opened_at": 1794242831,
-   "entry": 74.87,
-   "peak": 74.87,
-   "last": 74.87,
-   "price_24h": 74.78,
-   "wallet_buy_usd": 26.15,
-   "closed_at": 1794270796,
-   "exit": 74.78,
-   "reason": "wallet sold",
-   "returns": {
-    "mirror": 0.9592,
-    "tp2x_half": 0.9592,
-    "hold_24h": 0.9592
-   }
-  },
-  {
-   "wallet": "BQVz7fQ1WsQmSTMY3umdPEPPTm1sdcBcX9sP7o6kPRmB",
-   "label": "consistent Limfork.eth (score 81)",
-   "tier": "BOARD",
-   "mint": "2x3kudsxqCWdWeZA1vSNr9uKkHUBQG81m5mBGRAPpump",
-   "symbol": "PAWS",
-   "opened_at": 1794182545,
-   "entry": 3.242e-05,
-   "peak": 3.315e-05,
-   "last": 3.285e-05,
-   "price_24h": 3.18e-05,
-   "wallet_buy_usd": 799.74,
-   "closed_at": 1794270796,
-   "exit": 3.18e-05,
-   "reason": "wallet sold",
-   "returns": {
-    "mirror": 0.942,
-    "tp2x_half": 0.942,
-    "hold_24h": 0.942
-   }
-  },
-  {
-   "wallet": "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM",
-   "label": "consistent Schoen (score 67)",
-   "tier": "BOARD",
-   "mint": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
-   "symbol": "PUMP",
-   "opened_at": 1794042987,
-   "entry": 0.003921,
-   "peak": 0.003921,
-   "last": 0.003612,
-   "price_24h": 0.003656,
-   "wallet_buy_usd": 82.27,
-   "closed_at": 1794242831,
-   "exit": 0.003612,
-   "reason": "48h limit",
-   "returns": {
-    "mirror": 0.8847,
-    "tp2x_half": 0.8847,
-    "hold_24h": 0.8955
-   }
-  },
-  {
-   "wallet": "pXGQ6J2ziRCvmYSLTT55FASf2jSHeCD6gju5xka31yV",
-   "label": "consistent daddychilllll (score 68)",
-   "tier": "BOARD",
-   "mint": "FLv2zo64vVwNBQ9q7n69FRqqyqThEH3Q69DrmezTpump",
-   "symbol": "GPU",
-   "opened_at": 1794205696,
-   "entry": 4.204e-06,
-   "peak": 4.204e-06,
-   "last": 4.204e-06,
-   "price_24h": 2.897e-06,
-   "wallet_buy_usd": 166.34,
-   "closed_at": 1794242831,
-   "exit": 2.897e-06,
-   "reason": "wallet sold",
-   "returns": {
-    "mirror": 0.6618,
-    "tp2x_half": 0.6618,
-    "hold_24h": 0.6618
    }
   }
  ]
