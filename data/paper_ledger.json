@@ -38,6 +38,32 @@
    "last": 5.57e-05,
    "price_24h": 5.57e-05,
    "wallet_buy_usd": 173.93
+  },
+  {
+   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
+   "label": "consistent notdecu (score 194)",
+   "tier": "BOARD",
+   "mint": "BNhmjoeKUFLStgo9jNLCbbe8kfcQrbe8trDF4FhL2ig1",
+   "symbol": "UNKNOWN",
+   "opened_at": 1797230771,
+   "entry": 5.612e-05,
+   "peak": 5.612e-05,
+   "last": 5.612e-05,
+   "price_24h": null,
+   "wallet_buy_usd": 163.35
+  },
+  {
+   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
+   "label": "consistent notdecu (score 194)",
+   "tier": "BOARD",
+   "mint": "Haxq9SiBxD6HWHtuhYYvtijRHF2Ua9ZwCPyLtSQ2Gq77",
+   "symbol": "Hax",
+   "opened_at": 1797230771,
+   "entry": 0.1664,
+   "peak": 0.1664,
+   "last": 0.1664,
+   "price_24h": null,
+   "wallet_buy_usd": 369.74
   }
  ],
  "closed": [
