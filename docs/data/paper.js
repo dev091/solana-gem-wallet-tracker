@@ -1,5 +1,5 @@
 window.GEM_PAPER = {
- "updated_at": 1797303282,
+ "updated_at": 1797374928,
  "stake_usd": 20.0,
  "fee_pct_per_side": 2.0,
  "max_hold_hours": 48,
@@ -879,7 +879,7 @@ window.GEM_PAPER = {
    "entry": 5.612e-05,
    "peak": 5.612e-05,
    "last": 5.612e-05,
-   "price_24h": null,
+   "price_24h": 5.612e-05,
    "wallet_buy_usd": 163.35
   },
   {
@@ -891,8 +891,8 @@ window.GEM_PAPER = {
    "opened_at": 1797230771,
    "entry": 0.1664,
    "peak": 0.1664,
-   "last": 3.02e-05,
-   "price_24h": null,
+   "last": 3.048e-05,
+   "price_24h": 3.048e-05,
    "wallet_buy_usd": 369.74
   }
  ],
