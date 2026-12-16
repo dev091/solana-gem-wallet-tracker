@@ -61,7 +61,8 @@
     "2026-11-27",
     "2026-11-28",
     "2026-11-29",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-16"
    ],
    "pump.fun weekly": [
     "2026-10-08",
@@ -81,7 +82,8 @@
     "2026-11-25",
     "2026-11-26",
     "2026-11-27",
-    "2026-11-29"
+    "2026-11-29",
+    "2026-12-16"
    ],
    "pump.fun monthly": [
     "2026-10-17",
@@ -103,7 +105,7 @@
    "pump.fun weekly": 14,
    "pump.fun monthly": 29
   },
-  "last_seen": 1797256910
+  "last_seen": 1797400584
  },
  "G3sYJ99sqZy39m98qSP9De543Ae2zHy8B6we7tb7z3jT": {
   "name": "roovera",
@@ -227,14 +229,15 @@
     "2026-12-10",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 6,
    "kolscan daily": 1
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "catK9v3gp2dd32bkUxDEst4BarwDoCL3pkFfVoVjcgi": {
   "name": "bulkytuna85591",
@@ -308,7 +311,8 @@
     "2026-12-09",
     "2026-12-11",
     "2026-12-13",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-16"
    ],
    "pump.fun weekly": [
     "2026-12-11",
@@ -321,7 +325,7 @@
    "pump.fun daily": 8,
    "pump.fun weekly": 52
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "3sCJX5jC7PQCBHbWg7eUcoJdCy9D5r76k3dTDQXUeGg9": {
   "name": "DustArrowLan",
@@ -505,7 +509,8 @@
     "2026-10-22",
     "2026-12-11",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun monthly": [
     "2026-10-09",
@@ -543,7 +548,7 @@
    "pump.fun weekly": 11,
    "pump.fun monthly": 23
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "6S8GezkxYUfZy9JPtYnanbcZTMB87Wjt1qx3c6ELajKC": {
   "name": "nyhrox_0c410ffa",
@@ -1217,7 +1222,8 @@
     "2026-12-11",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun monthly": [
     "2026-10-07",
@@ -1270,7 +1276,8 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "kolscan daily": [
     "2026-10-07",
@@ -1342,7 +1349,8 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
@@ -1351,7 +1359,7 @@
    "pump.fun monthly": 5,
    "kolscan daily": 1
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "831yhv67QpKqLBJjbmw2xoDUeeFHGUx8RnuRj9imeoEs": {
   "name": "Trey",
@@ -1379,14 +1387,15 @@
     "2026-12-01",
     "2026-12-02",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 30,
    "kolscan daily": 4
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "3H4GRCwM7Vuqbss84JDENECskVMzHx8LMNbwDh9j2PWJ": {
   "name": "req1017",
@@ -1673,7 +1682,7 @@
   "last_seen": 1797086779
  },
  "3JD7zrZVXfGozgaSrnn3GzAcGsHCM5ATazX8EqwJqZWY": {
-  "name": "solpropp",
+  "name": "Prop",
   "days": {
    "pump.fun daily": [
     "2026-10-07",
@@ -1771,20 +1780,22 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "kolscan daily": [
     "2026-12-11",
-    "2026-12-12"
+    "2026-12-12",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 28,
    "pump.fun weekly": 22,
    "pump.fun monthly": 4,
-   "kolscan daily": 23
+   "kolscan daily": 19
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "3CPHk5b7SRvAsTsocehAu1bA5YKMXJYMr3qc2SuMFkWY": {
   "name": "runecrypto_",
@@ -1878,7 +1889,8 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun monthly": [
     "2026-10-07",
@@ -1931,7 +1943,8 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
@@ -1939,7 +1952,7 @@
    "pump.fun weekly": 4,
    "pump.fun monthly": 2
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "9sCTLsLFfhvHpEwyftEYsvejn3CGKj8p8KvdXEn62mT5": {
   "name": "doubleseal24141",
@@ -2032,7 +2045,7 @@
   "last_seen": 1797197584
  },
  "H31vEBxSJk1nQdUN11qZgZyhScyShhscKhvhZZU3dQoU": {
-  "name": "Megga",
+  "name": "megga",
   "days": {
    "pump.fun daily": [
     "2026-10-07",
@@ -2122,7 +2135,8 @@
     "2026-12-11",
     "2026-12-12",
     "2026-12-13",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
@@ -2131,7 +2145,7 @@
    "pump.fun weekly": 78,
    "pump.fun monthly": 45
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "4w7HzF73v6mhd4Jf4Cx6VVNDPJn3aVCiJDV7SfqqaWEk": {
   "name": "cubicmanta24780",
@@ -2350,7 +2364,8 @@
     "2026-12-08",
     "2026-12-12",
     "2026-12-13",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-16"
    ],
    "pump.fun weekly": [
     "2026-10-07",
@@ -2379,7 +2394,8 @@
     "2026-11-30",
     "2026-12-12",
     "2026-12-13",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-16"
    ],
    "pump.fun monthly": [
     "2026-10-20",
@@ -2425,7 +2441,7 @@
    "pump.fun weekly": 2,
    "pump.fun monthly": 1
   },
-  "last_seen": 1797256910
+  "last_seen": 1797400584
  },
  "HFGiUYGvaAAorLn1Rjyugt8uaXDhTRnEtpdrrwdrPpws": {
   "name": "Bilngineer",
@@ -2813,7 +2829,7 @@
   "last_seen": 1791405444
  },
  "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9": {
-  "name": "notdecu",
+  "name": "decu",
   "days": {
    "pump.fun daily": [
     "2026-10-07",
@@ -2896,7 +2912,8 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun monthly": [
     "2026-10-07",
@@ -2949,7 +2966,8 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "kolscan daily": [
     "2026-10-07",
@@ -3020,7 +3038,8 @@
     "2026-12-11",
     "2026-12-12",
     "2026-12-13",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-16"
    ]
   },
   "best": {
@@ -3029,7 +3048,7 @@
    "pump.fun monthly": 2,
    "kolscan daily": 1
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "86AEJExyjeNNgcp7GrAvCXTDicf5aGWgoERbXFiG1EdD": {
   "name": "publixplayz",
@@ -3122,7 +3141,8 @@
     "2026-12-07",
     "2026-12-11",
     "2026-12-12",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun monthly": [
     "2026-10-08"
@@ -3142,7 +3162,7 @@
    "pump.fun monthly": 100,
    "pump.fun weekly": 40
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "GfXQesPe3Zuwg8JhAt6Cg8euJDTVx751enp9EQQmhzPH": {
   "name": "Spuno",
@@ -3485,7 +3505,8 @@
     "2026-12-01",
     "2026-12-04",
     "2026-12-06",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-16"
    ],
    "pump.fun weekly": [
     "2026-10-29",
@@ -3493,10 +3514,10 @@
    ]
   },
   "best": {
-   "pump.fun daily": 30,
+   "pump.fun daily": 18,
    "pump.fun weekly": 80
   },
-  "last_seen": 1796610743
+  "last_seen": 1797400584
  },
  "xDy8oGDcD5eHgb5BP87oSrTjwwRivTnUMH9ujP96V5L": {
   "name": "madwhale14056",
@@ -3596,7 +3617,7 @@
   "last_seen": 1796895328
  },
  "8MaVa9kdt3NW4Q5HyNAm1X5LbR8PQRVDc1W8NMVK88D5": {
-  "name": "daumen",
+  "name": "Daumen",
   "days": {
    "pump.fun daily": [
     "2026-10-07",
@@ -3652,7 +3673,8 @@
     "2026-12-05",
     "2026-12-11",
     "2026-12-12",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-16"
    ],
    "pump.fun monthly": [
     "2026-10-07",
@@ -3679,19 +3701,21 @@
     "2026-10-28",
     "2026-10-29",
     "2026-10-30",
-    "2026-11-01"
+    "2026-11-01",
+    "2026-12-16"
    ],
    "pump.fun weekly": [
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 30,
    "kolscan daily": 14,
    "pump.fun monthly": 76,
-   "pump.fun weekly": 73
+   "pump.fun weekly": 29
   },
-  "last_seen": 1797256910
+  "last_seen": 1797400584
  },
  "5NquBKkVm8UKZF3KZnZeXByuh4ULAAPYrBe6hYnsZ1PV": {
   "name": "lunacat6969",
@@ -4116,7 +4140,8 @@
     "2026-12-11",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun monthly": [
     "2026-10-07",
@@ -4169,7 +4194,8 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
@@ -4177,7 +4203,7 @@
    "pump.fun weekly": 24,
    "pump.fun monthly": 14
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "8mrP2irGGzjfCLywd4dFfbnmMxBNjwXA3WYux893ZdqB": {
   "name": "dirtyintentions",
@@ -4419,7 +4445,8 @@
     "2026-12-10",
     "2026-12-12",
     "2026-12-13",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
@@ -4428,7 +4455,7 @@
    "pump.fun monthly": 29,
    "kolscan daily": 15
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "HZXdwRRw27kfpYtTqc7bMfrRgK3LSUaiKDFtqoEihik8": {
   "name": "Euris",
@@ -4453,14 +4480,15 @@
     "2026-10-24",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 16,
-   "pump.fun weekly": 14
+   "pump.fun weekly": 13
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "7x6AHogMm2SYoYmJwiRm691ro3eWTQoVz4taHK6Q19AR": {
   "name": "Skroot",
@@ -4651,7 +4679,8 @@
     "2026-11-24",
     "2026-11-25",
     "2026-11-29",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
@@ -4659,7 +4688,7 @@
    "pump.fun monthly": 3,
    "pump.fun daily": 1
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "EnPjBjzy6zaufzpZ2m3Q8nPS3KpyiRxNLKtcSiMYwWCa": {
   "name": "collectible",
@@ -4933,7 +4962,7 @@
   "last_seen": 1797141460
  },
  "BQVz7fQ1WsQmSTMY3umdPEPPTm1sdcBcX9sP7o6kPRmB": {
-  "name": "limfork",
+  "name": "Limfork.eth",
   "days": {
    "pump.fun weekly": [
     "2026-10-07",
@@ -5049,7 +5078,8 @@
     "2026-12-09",
     "2026-12-10",
     "2026-12-11",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-16"
    ],
    "pump.fun daily": [
     "2026-10-09",
@@ -5081,7 +5111,7 @@
    "kolscan daily": 2,
    "pump.fun daily": 16
   },
-  "last_seen": 1797197584
+  "last_seen": 1797400584
  },
  "AimUs5AnmPfyCzDdUhvz4BTvb2fGsNonAb8uuSyHByw9": {
   "name": "JuubCooks",
@@ -5548,7 +5578,8 @@
     "2026-10-17",
     "2026-10-18",
     "2026-10-19",
-    "2026-10-20"
+    "2026-10-20",
+    "2026-12-16"
    ],
    "pump.fun monthly": [
     "2026-10-07",
@@ -5600,7 +5631,7 @@
    "pump.fun monthly": 16,
    "pump.fun daily": 4
   },
-  "last_seen": 1797197584
+  "last_seen": 1797400584
  },
  "45oN2tCsfzG325wEPnJPvMYpuY2tgASYHmgRPdnMZB5a": {
   "name": "Royalchestnut",
@@ -5899,7 +5930,8 @@
     "2026-12-10",
     "2026-12-12",
     "2026-12-13",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
@@ -5907,7 +5939,7 @@
    "pump.fun monthly": 1,
    "pump.fun daily": 1
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "8MoW9mtbEz6z3gPuAdYb1yWhjCAxQSYqpcTb1CQgN5qb": {
   "name": "Ashtoshiiii",
@@ -6079,7 +6111,8 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
@@ -6087,7 +6120,7 @@
    "pump.fun daily": 11,
    "pump.fun monthly": 11
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "Cb6DNhpNsJWJwGq6F78bS2JHobBvdnhLtQijSNVva4da": {
   "name": "Wickfiller",
@@ -6969,7 +7002,8 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun daily": [
     "2026-10-13",
@@ -6982,7 +7016,7 @@
    "pump.fun monthly": 35,
    "pump.fun daily": 48
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "88ptYxT15D5AJUZMrau6ZhZBwkFxU43R7tmbTwuPusbW": {
   "name": "xyztrader1",
@@ -7074,7 +7108,8 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun daily": [
     "2026-10-10",
@@ -7088,7 +7123,7 @@
    "pump.fun monthly": 37,
    "pump.fun daily": 51
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "3qFD7tnVLqQXvakXUec2jmvQb5D6Tvtbo62vFyfFvVax": {
   "name": "water_sol",
@@ -7267,7 +7302,8 @@
     "2026-12-11",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
@@ -7276,7 +7312,7 @@
    "pump.fun daily": 50,
    "kolscan daily": 12
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "BtHnhjh8Ta2vGZkrL76AmXMur1ADo3tpRo2kQMe2BCSU": {
   "name": "stricttuna77011",
@@ -7350,7 +7386,8 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun daily": [
     "2026-10-10",
@@ -7364,7 +7401,7 @@
    "pump.fun monthly": 36,
    "pump.fun daily": 55
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "93kk52HkrH5pHEPyb2KM62mP4cWA1N5DaSgBgDzA2uT9": {
   "name": "DotFlaxenFact",
@@ -7418,7 +7455,8 @@
     "2026-10-31",
     "2026-11-01",
     "2026-11-02",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-16"
    ],
    "pump.fun daily": [
     "2026-10-16",
@@ -7433,7 +7471,7 @@
    "pump.fun monthly": 40,
    "pump.fun daily": 38
   },
-  "last_seen": 1796968318
+  "last_seen": 1797400584
  },
  "3BLjRcxWGtR7WRshJ3hL25U3RjWr5Ud98wMcczQqk4Ei": {
   "name": "Sebastian",
@@ -7591,7 +7629,8 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
@@ -7599,7 +7638,7 @@
    "pump.fun daily": 17,
    "pump.fun monthly": 20
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "DJQwtiowTJmAvAu4vhCaFgPiS3nnKD5r5agZgBQEdHK2": {
   "name": "bymotionnn",
@@ -7897,7 +7936,8 @@
   "days": {
    "pump.fun weekly": [
     "2026-10-07",
-    "2026-10-08"
+    "2026-10-08",
+    "2026-12-16"
    ],
    "pump.fun monthly": [
     "2026-10-07",
@@ -7926,7 +7966,7 @@
    "pump.fun monthly": 47,
    "pump.fun daily": 78
   },
-  "last_seen": 1792583280
+  "last_seen": 1797400584
  },
  "HQLeWLJRfhnzq4Ucdn3V1vgSw5ZLxRXT6QQa5bASXSdu": {
   "name": "markvsol",
@@ -8027,7 +8067,7 @@
   "last_seen": 1796968318
  },
  "EqiFgyNw6kgrmYstWyrP8VjKhka7XEmKTZzHSmwpr1Zb": {
-  "name": "ban",
+  "name": "banval",
   "days": {
    "pump.fun weekly": [
     "2026-10-07",
@@ -8122,7 +8162,8 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "kolscan daily": [
     "2026-10-07",
@@ -8216,7 +8257,7 @@
    "kolscan daily": 1,
    "pump.fun daily": 16
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "36YdEpphGT1P7WCNFa5XxPfLP5b8gJFr7Jtck5UYpB6N": {
   "name": "kanpai",
@@ -8296,7 +8337,8 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun daily": [
     "2026-10-10",
@@ -8346,7 +8388,8 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
@@ -8354,7 +8397,7 @@
    "pump.fun daily": 1,
    "pump.fun weekly": 1
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "2M2vLX34LXMg24dMEnjWHvRXS1tshpEDRWzmXgV8ENNZ": {
   "name": "SossaDotKek",
@@ -8402,7 +8445,8 @@
     "2026-12-08",
     "2026-12-09",
     "2026-12-11",
-    "2026-12-12"
+    "2026-12-12",
+    "2026-12-16"
    ],
    "pump.fun weekly": [
     "2026-10-14",
@@ -8433,7 +8477,7 @@
    "pump.fun daily": 1,
    "pump.fun weekly": 1
   },
-  "last_seen": 1797141460
+  "last_seen": 1797400584
  },
  "ESVPiw89EPDawTyqXWmot6nJ8D92MMNHH5fmDmficY32": {
   "name": "glassyotter6054",
@@ -8591,7 +8635,8 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
@@ -8599,7 +8644,7 @@
    "pump.fun daily": 16,
    "pump.fun weekly": 19
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "21rgbFW6sujQovCw3qt6R2EdE97Yzzvk8sSc37Bb72Cm": {
   "name": "hexiecs",
@@ -8688,7 +8733,8 @@
     "2026-12-10",
     "2026-12-12",
     "2026-12-13",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun daily": [
     "2026-10-11",
@@ -8717,7 +8763,8 @@
     "2026-12-09",
     "2026-12-10",
     "2026-12-12",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-16"
    ],
    "pump.fun weekly": [
     "2026-10-21",
@@ -8741,7 +8788,7 @@
    "pump.fun daily": 13,
    "pump.fun weekly": 11
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "EVqxB3F6iUBeWsTpBFQqWwxpqUS8s4NrzgxBvQ2VRbTq": {
   "name": "boosteryting",
@@ -8750,7 +8797,8 @@
     "2026-10-07",
     "2026-10-08",
     "2026-10-09",
-    "2026-10-12"
+    "2026-10-12",
+    "2026-12-16"
    ],
    "pump.fun daily": [
     "2026-10-09",
@@ -8778,7 +8826,8 @@
     "2026-12-06",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-12"
+    "2026-12-12",
+    "2026-12-16"
    ],
    "pump.fun weekly": [
     "2026-10-14",
@@ -8805,7 +8854,7 @@
    "pump.fun daily": 2,
    "pump.fun weekly": 5
   },
-  "last_seen": 1797086779
+  "last_seen": 1797400584
  },
  "CP8EA1BnR2bnHa7BJps9c53zZwxaubrBtQCbREaZVibe": {
   "name": "lvvpumpy",
@@ -9255,7 +9304,8 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun weekly": [
     "2026-10-12",
@@ -9275,7 +9325,8 @@
     "2026-11-27",
     "2026-11-28",
     "2026-12-11",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
@@ -9284,7 +9335,7 @@
    "kolscan daily": 1,
    "pump.fun weekly": 11
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "4UwK5AE6Djdf3MfwtPGE8pFYD47MhU9fiStDVmSHJVMB": {
   "name": "CottagePvP",
@@ -9300,15 +9351,16 @@
     "2026-12-15"
    ],
    "pump.fun weekly": [
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun monthly": 47,
    "pump.fun daily": 59,
-   "pump.fun weekly": 69
+   "pump.fun weekly": 47
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "Fv7ubG15npHzRTKqg8AkAwNNMLaaTgecGWt3yoTmfUWT": {
   "name": "realgainzy",
@@ -9343,7 +9395,8 @@
     "2026-10-29",
     "2026-10-30",
     "2026-10-31",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
@@ -9351,7 +9404,7 @@
    "pump.fun daily": 1,
    "pump.fun weekly": 23
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "6qudAN2kV8mtCcYJxb5QQ6Vr15itdHHdeVbYm99NKMhy": {
   "name": "thedetective",
@@ -9554,7 +9607,8 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun daily": [
     "2026-10-13",
@@ -9591,10 +9645,10 @@
    "pump.fun daily": 51,
    "pump.fun weekly": 54
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "6AeqrhqsmUtRE1V1FQvwetjCFFnXazqZLM9PUrzPLiGy": {
-  "name": "bobdotjpg",
+  "name": "brokstar",
   "days": {
    "pump.fun monthly": [
     "2026-10-07",
@@ -9605,14 +9659,19 @@
     "2026-10-09",
     "2026-10-11",
     "2026-10-17",
-    "2026-10-18"
+    "2026-10-18",
+    "2026-12-16"
+   ],
+   "pump.fun weekly": [
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun monthly": 58,
-   "pump.fun daily": 75
+   "pump.fun daily": 30,
+   "pump.fun weekly": 81
   },
-  "last_seen": 1792338722
+  "last_seen": 1797400584
  },
  "49fAsUF3Nk8qbfpSrQND2sULKXanemwibYLGk5Jpn9bY": {
   "name": "GodCallouts69",
@@ -10180,7 +10239,8 @@
     "2026-12-08",
     "2026-12-09",
     "2026-12-10",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun weekly": [
     "2026-10-12",
@@ -10200,7 +10260,8 @@
     "2026-10-27",
     "2026-10-28",
     "2026-10-29",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
@@ -10209,7 +10270,7 @@
    "kolscan daily": 2,
    "pump.fun weekly": 27
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "4XVFYAg8fHinxnNTjicpq2Xti5JGz5oJx3ZNbCvR9eTB": {
   "name": "0xElyy",
@@ -10378,7 +10439,8 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun daily": [
     "2026-10-11",
@@ -10412,7 +10474,8 @@
     "2026-12-10",
     "2026-12-12",
     "2026-12-13",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun weekly": [
     "2026-10-21",
@@ -10440,7 +10503,8 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
@@ -10448,7 +10512,7 @@
    "pump.fun daily": 2,
    "pump.fun weekly": 1
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "47mWG2nceU3CgNnqcFnqvWPGyT8EJwaVwkaRgcm5L9Ft": {
   "name": "CoupDeGrace",
@@ -10542,7 +10606,8 @@
     "2026-10-24",
     "2026-10-25",
     "2026-10-26",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "kolscan daily": [
     "2026-10-11",
@@ -10586,7 +10651,8 @@
     "2026-12-11",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun daily": [
     "2026-10-13",
@@ -10601,7 +10667,8 @@
    "pump.fun weekly": [
     "2026-10-17",
     "2026-10-18",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
@@ -10610,7 +10677,7 @@
    "pump.fun daily": 27,
    "pump.fun weekly": 68
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "2X4H5Y9C4Fy6Pf3wpq8Q4gMvLcWvfrrwDv2bdR8AAwQv": {
   "name": "Orange",
@@ -11045,7 +11112,8 @@
     "2026-12-10",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun weekly": [
     "2026-10-09",
@@ -11063,7 +11131,8 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-16"
    ],
    "pump.fun daily": [
     "2026-10-17",
@@ -11076,7 +11145,7 @@
    "pump.fun weekly": 43,
    "pump.fun daily": 79
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "AuPp4YTMTyqxYXQnHc5KUc6pUuCSsHQpBJhgnD45yqrf": {
   "name": "Dani",
@@ -11287,7 +11356,8 @@
     "2026-12-10",
     "2026-12-11",
     "2026-12-13",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-16"
    ],
    "pump.fun weekly": [
     "2026-12-07",
@@ -11298,7 +11368,8 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun monthly": [
     "2026-12-08",
@@ -11308,7 +11379,8 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
@@ -11317,7 +11389,7 @@
    "pump.fun weekly": 1,
    "pump.fun monthly": 3
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "2me9wCkJYNbDSnvVrcS9pqdczinUpZ3V7PfSWrPxCvad": {
   "name": "Yakuza Daddy",
@@ -11559,7 +11631,8 @@
     "2026-12-08",
     "2026-12-10",
     "2026-12-11",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-16"
    ],
    "pump.fun daily": [
     "2026-10-13",
@@ -11589,10 +11662,10 @@
    "pump.fun daily": 12,
    "pump.fun weekly": 30
   },
-  "last_seen": 1797256910
+  "last_seen": 1797400584
  },
  "7Js5gmq57y9jG2sseKrAeJt3vbncSWSFFHDEsyJDnyVm": {
-  "name": "Yami 𓃵",
+  "name": "yamipnl",
   "days": {
    "kolscan daily": [
     "2026-10-07",
@@ -11641,12 +11714,16 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-15"
+   ],
+   "pump.fun monthly": [
+    "2026-12-16"
    ]
   },
   "best": {
-   "kolscan daily": 17
+   "kolscan daily": 17,
+   "pump.fun monthly": 99
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "99i9uVA7Q56bY22ajKKUfTZTgTeP5yCtVGsrG9J4pDYQ": {
   "name": "99i9",
@@ -11727,7 +11804,8 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun monthly": [
     "2026-11-22",
@@ -11749,16 +11827,17 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "kolscan daily": 2,
    "pump.fun daily": 20,
    "pump.fun weekly": 16,
-   "pump.fun monthly": 30
+   "pump.fun monthly": 28
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "5dzH7gh5FjtrxUwtfBufJyTBA4fyCUGheZsdYQsE9vag": {
   "name": "hermes",
@@ -11824,16 +11903,17 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "kolscan daily": 1,
    "pump.fun daily": 40,
    "pump.fun weekly": 5,
-   "pump.fun monthly": 19
+   "pump.fun monthly": 13
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "Cxe1d5zFifK4a4UZoHQaCK7sfqd84XjcKy1qtjnz3bge": {
   "name": "DJ.Σn",
@@ -12011,7 +12091,7 @@
   "last_seen": 1793580256
  },
  "2T5NgDDidkvhJQg8AHDi74uCFwgp25pYFMRZXBaCUNBH": {
-  "name": "Idontpaytaxes",
+  "name": "untaxxable",
   "days": {
    "kolscan daily": [
     "2026-10-07",
@@ -12060,14 +12140,18 @@
    "pump.fun weekly": [
     "2026-11-25",
     "2026-11-26"
+   ],
+   "pump.fun monthly": [
+    "2026-12-16"
    ]
   },
   "best": {
    "kolscan daily": 11,
    "pump.fun daily": 77,
-   "pump.fun weekly": 67
+   "pump.fun weekly": 67,
+   "pump.fun monthly": 98
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "C8XfXrChczdqWcEpByKiHj15gSyFpscSGAGN1a6EQdA1": {
   "name": "mashlands",
@@ -12122,7 +12206,8 @@
     "2026-12-07",
     "2026-12-09",
     "2026-12-12",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-16"
    ],
    "pump.fun weekly": [
     "2026-10-20",
@@ -12147,7 +12232,7 @@
    "pump.fun daily": 3,
    "pump.fun weekly": 23
   },
-  "last_seen": 1797197584
+  "last_seen": 1797400584
  },
  "3Ps5KnpG8nxeeKXmag427GYzwB2hUWjNorMQqbi1JWpx": {
   "name": "GrokuC",
@@ -12581,19 +12666,21 @@
     "2026-12-05",
     "2026-12-11",
     "2026-12-12",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-16"
    ],
    "pump.fun weekly": [
     "2026-10-12",
     "2026-10-13",
-    "2026-10-14"
+    "2026-10-14",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 18,
-   "pump.fun weekly": 70
+   "pump.fun weekly": 59
   },
-  "last_seen": 1797197584
+  "last_seen": 1797400584
  },
  "64jMgeLRNtToj6Vxh9jGNhY9fZcGfKP6C5DT5vDjbfsP": {
   "name": "Echo_Shade",
@@ -12646,7 +12733,8 @@
     "2026-12-11",
     "2026-12-12",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun weekly": [
     "2026-10-07",
@@ -12678,7 +12766,8 @@
     "2026-12-08",
     "2026-12-09",
     "2026-12-10",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun monthly": [
     "2026-10-20",
@@ -12702,7 +12791,7 @@
    "pump.fun weekly": 13,
    "pump.fun monthly": 17
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "8UfkYXd2cSE8CXmcfnbtF7DcgUeJJoQpt2TmSHrkCvD6": {
   "name": "payki_flip",
@@ -12986,7 +13075,8 @@
     "2026-12-08",
     "2026-12-11",
     "2026-12-12",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun weekly": [
     "2026-10-12",
@@ -12999,7 +13089,7 @@
    "kolscan daily": 1,
    "pump.fun weekly": 69
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "2jgmHtkCkJXm3Xq4dp9DgippkQjXLK3rhaREAz7oG7s7": {
   "name": "six666888eight",
@@ -13529,7 +13619,8 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-16"
    ],
    "pump.fun weekly": [
     "2026-10-20",
@@ -13548,7 +13639,7 @@
    "pump.fun daily": 8,
    "pump.fun weekly": 21
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "AMAoBmUM6LzYkRBa7GmKy6apZg5LGDakMDMPrAFsbGRo": {
   "name": "amapump",
@@ -14004,13 +14095,14 @@
     "2026-12-11",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "kolscan daily": 3
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "BtMBMPkoNbnLF9Xn552guQq528KKXcsNBNNBre3oaQtr": {
   "name": "Letterbomb",
@@ -14720,7 +14812,8 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-12",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-16"
    ],
    "pump.fun daily": [
     "2026-10-09",
@@ -14746,7 +14839,7 @@
    "kolscan daily": 1,
    "pump.fun daily": 3
   },
-  "last_seen": 1797141460
+  "last_seen": 1797400584
  },
  "5YRgrP3mjGzrzirYYN5HAQH19cTYREYwGxW6XRJQUzij": {
   "name": "slingoor",
@@ -14806,7 +14899,8 @@
     "2026-12-09",
     "2026-12-11",
     "2026-12-12",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-16"
    ],
    "pump.fun daily": [
     "2026-10-11",
@@ -14838,7 +14932,7 @@
    "pump.fun daily": 5,
    "pump.fun weekly": 16
   },
-  "last_seen": 1797197584
+  "last_seen": 1797400584
  },
  "4Be9CvxqHW6BYiRAxW9Q3xu1ycTMWaL5z8NX4HR3ha7t": {
   "name": "Mitch",
@@ -14884,7 +14978,8 @@
     "2026-12-08",
     "2026-12-10",
     "2026-12-11",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-16"
    ],
    "pump.fun daily": [
     "2026-10-12",
@@ -14917,7 +15012,7 @@
    "pump.fun monthly": 72,
    "pump.fun weekly": 28
   },
-  "last_seen": 1797197584
+  "last_seen": 1797400584
  },
  "Hw5UKBU5k3YudnGwaykj5E8cYUidNMPuEewRRar5Xoc7": {
   "name": "Trenchman",
@@ -14947,7 +15042,8 @@
     "2026-12-08",
     "2026-12-11",
     "2026-12-13",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-16"
    ],
    "pump.fun weekly": [
     "2026-10-09"
@@ -14965,7 +15061,7 @@
    "pump.fun weekly": 52,
    "pump.fun daily": 28
   },
-  "last_seen": 1797256910
+  "last_seen": 1797400584
  },
  "Cv5GgkpXvtXcsrMcKCJvx46BpMjiM61mpPU1j8RbbbVL": {
   "name": "R4",
@@ -15244,13 +15340,14 @@
     "2026-11-22",
     "2026-11-23",
     "2026-12-09",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "kolscan daily": 16
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "J9TYAsWWidbrcZybmLSfrLzryANf4CgJBLdvwdGuC8MB": {
   "name": "Johnson",
@@ -16222,7 +16319,8 @@
     "2026-12-05",
     "2026-12-06",
     "2026-12-07",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-16"
    ]
   },
   "best": {
@@ -16230,7 +16328,7 @@
    "pump.fun weekly": 32,
    "pump.fun monthly": 48
   },
-  "last_seen": 1797256910
+  "last_seen": 1797400584
  },
  "HSuePEXhaSnZJEK2D2sB4PDNNF3m8kdFsGmahE6tRmKo": {
   "name": "__cryptogod__",
@@ -16285,7 +16383,8 @@
     "2026-12-04",
     "2026-12-06",
     "2026-12-12",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-16"
    ],
    "pump.fun weekly": [
     "2026-10-28",
@@ -16304,7 +16403,7 @@
    "pump.fun weekly": 30,
    "pump.fun monthly": 79
   },
-  "last_seen": 1797141460
+  "last_seen": 1797400584
  },
  "HRQfqHxmj126YSJKrEtYZuWXJmkUwWFXJ4DACpDHyCGG": {
   "name": "GemSuperSlide",
@@ -16516,7 +16615,8 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun weekly": [
     "2026-10-08",
@@ -16542,7 +16642,7 @@
    "pump.fun weekly": 61,
    "pump.fun daily": 42
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "CUHBzSPSaNS3tArEtM3maSV6pNdJhHJFYZpurPPK9P7H": {
   "name": "samsrep",
@@ -16641,7 +16741,8 @@
     "2026-11-25",
     "2026-11-26",
     "2026-11-28",
-    "2026-11-29"
+    "2026-11-29",
+    "2026-12-16"
    ],
    "pump.fun daily": [
     "2026-11-28",
@@ -16652,7 +16753,7 @@
    "kolscan daily": 1,
    "pump.fun daily": 15
   },
-  "last_seen": 1795937152
+  "last_seen": 1797400584
  },
  "719sfKUjiMThumTt2u39VMGn612BZyCcwbM5Pe8SqFYz": {
   "name": "Fashr",
@@ -16692,7 +16793,8 @@
     "2026-12-11",
     "2026-12-12",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun daily": [
     "2026-10-31",
@@ -16708,7 +16810,7 @@
    "pump.fun daily": 20,
    "pump.fun weekly": 44
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "5ZuV8eqkvzYFVEKbLvGBdexL2tFv7E5BCd2HZpjqbdg": {
   "name": "Doji",
@@ -16862,7 +16964,8 @@
     "2026-12-03",
     "2026-12-04",
     "2026-12-07",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-16"
    ],
    "pump.fun daily": [
     "2026-10-17",
@@ -16889,7 +16992,7 @@
    "pump.fun daily": 4,
    "pump.fun weekly": 23
   },
-  "last_seen": 1796895328
+  "last_seen": 1797400584
  },
  "91sP85Ds9A4EXJ3gU3iHyLtUNJimxz8LrxRb2qhBNod9": {
   "name": "hood",
@@ -17407,7 +17510,8 @@
     "2026-12-04",
     "2026-12-11",
     "2026-12-12",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-16"
    ],
    "pump.fun weekly": [
     "2026-11-24",
@@ -17419,7 +17523,7 @@
    "kolscan daily": 1,
    "pump.fun weekly": 11
   },
-  "last_seen": 1797141460
+  "last_seen": 1797400584
  },
  "8mZ3cEZhHu2eBVt4TyPaKs655FmAggVjZkg4jhGDVqG9": {
   "name": "DikusMaximus",
@@ -18108,13 +18212,18 @@
    "pump.fun daily": [
     "2026-10-09",
     "2026-10-10",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
+   ],
+   "pump.fun weekly": [
+    "2026-12-16"
    ]
   },
   "best": {
-   "pump.fun daily": 23
+   "pump.fun daily": 6,
+   "pump.fun weekly": 23
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "BNs4xFtWjDJZ8ApbcWc44hiQHDZD6S9f1cPUUHVpRaHX": {
   "name": "FischerGold",
@@ -18583,7 +18692,8 @@
     "2026-12-08",
     "2026-12-09",
     "2026-12-11",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-16"
    ],
    "pump.fun monthly": [
     "2026-10-10",
@@ -18601,7 +18711,8 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun weekly": [
     "2026-10-10",
@@ -18636,10 +18747,10 @@
   },
   "best": {
    "pump.fun daily": 6,
-   "pump.fun monthly": 24,
+   "pump.fun monthly": 19,
    "pump.fun weekly": 6
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "FRwfpS8JK5hedZu4sjVHxpdRvVrhctjRsxxmdEoCy62v": {
   "name": "Apacrypto",
@@ -18866,7 +18977,8 @@
     "2026-12-11",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun daily": [
     "2026-10-16",
@@ -18884,7 +18996,7 @@
    "pump.fun daily": 75,
    "pump.fun monthly": 86
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "DCRSAhR9Q4RVSKX19oc2Zq7j8qCw3V4X632etRRX8Lr4": {
   "name": "Cheiff",
@@ -19430,7 +19542,8 @@
     "2026-10-20",
     "2026-10-29",
     "2026-11-02",
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-16"
    ],
    "pump.fun weekly": [
     "2026-11-02",
@@ -19445,7 +19558,7 @@
    "pump.fun daily": 28,
    "pump.fun weekly": 25
   },
-  "last_seen": 1796649753
+  "last_seen": 1797400584
  },
  "FJhAQDpJPgxHp2bPh6cyaUcqaRSBHjT5BZ13X3JxbXoy": {
   "name": "YTNBA",
@@ -19535,7 +19648,8 @@
     "2026-12-07",
     "2026-12-12",
     "2026-12-13",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-16"
    ]
   },
   "best": {
@@ -19543,7 +19657,7 @@
    "pump.fun weekly": 5,
    "pump.fun monthly": 27
   },
-  "last_seen": 1797256910
+  "last_seen": 1797400584
  },
  "8w13dqaMfMmGCfKBf1cuw7bSL3ojrGP5C28jTgYAecbi": {
   "name": "honestcallouts",
@@ -19721,13 +19835,14 @@
     "2026-11-29",
     "2026-12-06",
     "2026-12-07",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "kolscan daily": 1
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "7zTnUTHMd5qFUpZrrbXazpvGwC1Hvb3g5rFjnFAygLSo": {
   "name": "Apollo",
@@ -19748,13 +19863,14 @@
     "2026-12-06",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-16"
    ]
   },
   "best": {
    "kolscan daily": 14
   },
-  "last_seen": 1797197584
+  "last_seen": 1797400584
  },
  "FajxNukkjDLGXfB5V3L1msrU9qgzuzhN4s4YQfefSCKp": {
   "name": "Divix",
@@ -21301,13 +21417,14 @@
     "2026-12-11",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "kolscan daily": 7
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "An68XCxJvfXc9NRWjNXGSFY55dyFVKjfgtpt8AKGJ2dE": {
   "name": "bihoz",
@@ -21355,7 +21472,8 @@
     "2026-12-11",
     "2026-12-12",
     "2026-12-13",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun daily": [
     "2026-10-15"
@@ -21365,7 +21483,7 @@
    "kolscan daily": 11,
    "pump.fun daily": 88
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "FgCiyAWyDC2WC39ivWdHL5cCPB34GHkQ7jF44z1GE3NC": {
   "name": "machineghost123",
@@ -21556,7 +21674,8 @@
     "2026-12-08",
     "2026-12-09",
     "2026-12-11",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-16"
    ],
    "pump.fun weekly": [
     "2026-11-22",
@@ -21578,7 +21697,8 @@
    ],
    "pump.fun monthly": [
     "2026-11-24",
-    "2026-11-25"
+    "2026-11-25",
+    "2026-12-16"
    ]
   },
   "best": {
@@ -21586,7 +21706,7 @@
    "pump.fun weekly": 6,
    "pump.fun monthly": 35
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "6s1H4NEejNCfd7AkgW6S2r9nGadE4q7AXQDCWKXM36Jg": {
   "name": "GoldStarCapital",
@@ -21611,14 +21731,15 @@
     "2026-10-17",
     "2026-10-18",
     "2026-10-19",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 2,
    "pump.fun weekly": 6
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "TdEJ9s6UkFbbDMBdPaTHf52vogM6rHLJ8PSDHvm6b1o": {
   "name": "geegboy",
@@ -21826,13 +21947,14 @@
     "2026-10-19",
     "2026-10-24",
     "2026-10-25",
-    "2026-11-01"
+    "2026-11-01",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 41
   },
-  "last_seen": 1793561936
+  "last_seen": 1797400584
  },
  "JDomNchA9FguguCPnLhGVkiVtGCf72JrmxhugCjSDess": {
   "name": "AyooLinq",
@@ -21975,7 +22097,8 @@
     "2026-10-31",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
@@ -21983,7 +22106,7 @@
    "pump.fun daily": 12,
    "pump.fun weekly": 52
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "JDd3hy3gQn2V982mi1zqhNqUw1GfV2UL6g76STojCJPN": {
   "name": "West",
@@ -22591,13 +22714,14 @@
     "2026-10-17",
     "2026-10-18",
     "2026-11-01",
-    "2026-11-02"
+    "2026-11-02",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 5
   },
-  "last_seen": 1793617467
+  "last_seen": 1797400584
  },
  "9c1HoKb3Zxzi5mCok94ZE8634L8RWpiRQFkPS4jdeUa5": {
   "name": "K33gz",
@@ -23593,7 +23717,8 @@
     "2026-12-09",
     "2026-12-10",
     "2026-12-12",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-16"
    ],
    "pump.fun weekly": [
     "2026-10-21",
@@ -23633,7 +23758,7 @@
    "pump.fun weekly": 1,
    "pump.fun monthly": 6
   },
-  "last_seen": 1797256910
+  "last_seen": 1797400584
  },
  "6xaV44nKE3GSkQbMpPDRK3SrnaST39jvk8mr9pLME8xB": {
   "name": "picklepumpkin",
@@ -23868,13 +23993,18 @@
     "2026-10-11",
     "2026-10-12",
     "2026-12-11",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-16"
+   ],
+   "pump.fun weekly": [
+    "2026-12-16"
    ]
   },
   "best": {
-   "pump.fun daily": 22
+   "pump.fun daily": 22,
+   "pump.fun weekly": 77
   },
-  "last_seen": 1797256910
+  "last_seen": 1797400584
  },
  "Ez2j6rjNafdzpwF8xWoXrVANnMDvtZ36cuuXQnXquSfu": {
   "name": "hungryhaaland",
@@ -24189,7 +24319,8 @@
     "2026-12-10",
     "2026-12-11",
     "2026-12-13",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun daily": [
     "2026-10-22",
@@ -24200,7 +24331,7 @@
    "kolscan daily": 6,
    "pump.fun daily": 47
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "7j7AA3HZR2zEjwAQEKPFh2qucLY4fqZpB9iodf39w8xW": {
   "name": "Maze",
@@ -24499,7 +24630,8 @@
     "2026-12-11",
     "2026-12-12",
     "2026-12-13",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
@@ -24508,7 +24640,7 @@
    "pump.fun weekly": 18,
    "pump.fun monthly": 48
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "D1H83ueSw5Nxy5okxH7VBfV4jRnqAK5Mm1tm3JAj3m5t": {
   "name": "Jeets",
@@ -24572,7 +24704,8 @@
     "2026-11-08",
     "2026-11-20",
     "2026-11-21",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-16"
    ],
    "pump.fun daily": [
     "2026-10-29",
@@ -24585,7 +24718,7 @@
    "kolscan daily": 6,
    "pump.fun daily": 15
   },
-  "last_seen": 1797141460
+  "last_seen": 1797400584
  },
  "5d3jQcuUvsuHyZkhdp78FFqc7WogrzZpTtec1X9VNkuE": {
   "name": "tech",
@@ -24776,14 +24909,15 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 29,
    "pump.fun weekly": 17
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "5Wyomj9DVxctin48nB6anVc9D3iu4vf7784C2wVr4gp3": {
   "name": "Ank0991",
@@ -25062,13 +25196,14 @@
     "2026-12-07",
     "2026-12-09",
     "2026-12-13",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "kolscan daily": 28
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "Dv32u9mvSXGVNshf7xM7afuMoPRifQxzuzEjfmfMysZY": {
   "name": "deecayz ⌐◨-◨",
@@ -25135,13 +25270,14 @@
     "2026-12-01",
     "2026-12-03",
     "2026-12-04",
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-16"
    ]
   },
   "best": {
    "kolscan daily": 9
   },
-  "last_seen": 1796471755
+  "last_seen": 1797400584
  },
  "9rSmaSya7pUuyq2JHhcbq6rkuXCvLR3wteC5p7eta6Y8": {
   "name": "AliAnsar",
@@ -25165,13 +25301,14 @@
   "days": {
    "pump.fun daily": [
     "2026-10-12",
-    "2026-10-31"
+    "2026-10-31",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 47
   },
-  "last_seen": 1793425173
+  "last_seen": 1797400584
  },
  "FFravSxZ4htmpgeUYnUALN2BiaiE1sH926w83vd8eahc": {
   "name": "memente",
@@ -25417,7 +25554,8 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
@@ -25425,7 +25563,7 @@
    "pump.fun weekly": 7,
    "pump.fun monthly": 31
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "Cqs7HRBE87a9zq3pC2aLTYQDJ5HsgTWCaRFQqzHY7XBS": {
   "name": "duckcuck",
@@ -25681,7 +25819,8 @@
     "2026-12-09",
     "2026-12-11",
     "2026-12-13",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-16"
    ],
    "pump.fun weekly": [
     "2026-10-13",
@@ -25700,14 +25839,19 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
+   ],
+   "pump.fun monthly": [
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 1,
-   "pump.fun weekly": 4
+   "pump.fun weekly": 4,
+   "pump.fun monthly": 85
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "5gB3BqzQ2AiyB5ackz5kwuc2iU2aj9AZmShBgJftWvR4": {
   "name": "Brickstoflip",
@@ -26734,7 +26878,8 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun daily": [
     "2026-10-13",
@@ -26764,7 +26909,7 @@
    "pump.fun daily": 73,
    "pump.fun weekly": 66
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "3uz65G8e463MA5FxcSu1rTUyWRtrRLRZYskKtEHHj7qn": {
   "name": "Felix",
@@ -27410,7 +27555,8 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
@@ -27419,7 +27565,7 @@
    "pump.fun weekly": 2,
    "pump.fun monthly": 3
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "BAr5csYtpWoNpwhUjixX7ZPHXkUciFZzjBp9uNxZXJPh": {
   "name": "jackduvalcalls",
@@ -27455,15 +27601,16 @@
    ],
    "pump.fun weekly": [
     "2026-12-13",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "kolscan daily": 1,
    "pump.fun daily": 5,
-   "pump.fun weekly": 58
+   "pump.fun weekly": 43
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "9cdZg6xR4c9kZiqKSzqjn4QHCXNQuC9HEWBzzMJ3mzqw": {
   "name": "pikalosi",
@@ -28063,20 +28210,22 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun monthly": [
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 8,
    "pump.fun weekly": 7,
-   "pump.fun monthly": 58
+   "pump.fun monthly": 50
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "GNPiydv6dcQoeC7HVvjqjdDWpdqDkov2jqr5HpGvqahd": {
   "name": "absolutgae",
@@ -28128,14 +28277,15 @@
     "2026-10-28",
     "2026-12-12",
     "2026-12-13",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 19,
    "pump.fun weekly": 41
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "B3hbgMYehhUK92hWATNbrwQXJdfFeqhhN4Au7P23G3V7": {
   "name": "0xiamfake",
@@ -28223,14 +28373,15 @@
    ],
    "pump.fun weekly": [
     "2026-11-22",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 75,
-   "pump.fun weekly": 73
+   "pump.fun weekly": 70
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "GsTkWMLsrL5SSSK3j7DRGc8x2LYsMJyNpnrWaw7czZ73": {
   "name": "remikun",
@@ -28592,14 +28743,15 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 28,
    "pump.fun weekly": 28
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "7cr6VxjS9dxK99s9uaFMFR3KHSe8VpSdhGytq1kR72GL": {
   "name": "Esoterical",
@@ -28673,13 +28825,14 @@
     "2026-11-27",
     "2026-12-09",
     "2026-12-11",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-16"
    ]
   },
   "best": {
    "kolscan daily": 6
   },
-  "last_seen": 1797256910
+  "last_seen": 1797400584
  },
  "B799XD2RtgkxYRvv5Q9CFnSpVifrsJErWz6MpvBdYFdR": {
   "name": "guidusty",
@@ -28698,14 +28851,18 @@
     "2026-11-22",
     "2026-11-23",
     "2026-11-24"
+   ],
+   "pump.fun monthly": [
+    "2026-12-16"
    ]
   },
   "best": {
    "kolscan daily": 38,
    "pump.fun daily": 90,
-   "pump.fun weekly": 68
+   "pump.fun weekly": 68,
+   "pump.fun monthly": 100
   },
-  "last_seen": 1795527714
+  "last_seen": 1797400584
  },
  "7nB56jAXaU6qdQcDCH4MvPbztoemeZvAGpworbEHnPKW": {
   "name": "livingsquid2565",
@@ -29619,7 +29776,8 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun daily": [
     "2026-10-17",
@@ -29636,7 +29794,7 @@
    "pump.fun monthly": 31,
    "pump.fun daily": 40
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "239rMT5K9nZEWde5WPnGqFjwxTqq3TMVukh6TnFJ8umb": {
   "name": "Myoshka",
@@ -29696,7 +29854,8 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun monthly": [
     "2026-10-18",
@@ -29714,7 +29873,8 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
@@ -29722,7 +29882,7 @@
    "pump.fun weekly": 44,
    "pump.fun monthly": 58
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "2YBhBMhZxKTaN2VemU2AYBvZC57fcE4bhkdhZfj9zeiV": {
   "name": "MonetPushy",
@@ -29828,7 +29988,8 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
@@ -29836,7 +29997,7 @@
    "pump.fun weekly": 45,
    "pump.fun monthly": 28
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "GR2RsM31d2eTghNHSTfv27nUGh66r6UfZTgPWwG3P3RL": {
   "name": "smallzy",
@@ -30938,7 +31099,8 @@
     "2026-11-30",
     "2026-12-01",
     "2026-12-02",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun monthly": [
     "2026-10-16",
@@ -30952,7 +31114,7 @@
    "pump.fun weekly": 7,
    "pump.fun monthly": 36
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "YTtLx4nqBkfGyMnUPe8AHZTmSrksBJqHWRy2i6P47WB": {
   "name": "FewVerbenaSalsa",
@@ -31034,16 +31196,17 @@
     "2026-12-08"
    ],
    "pump.fun monthly": [
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "kolscan daily": 19,
    "pump.fun daily": 96,
    "pump.fun weekly": 87,
-   "pump.fun monthly": 100
+   "pump.fun monthly": 88
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "55zdqS3Y174qSAowPbhSC3WYWvy98neZraQqPUm7xksy": {
   "name": "Oaktastic",
@@ -31125,17 +31288,18 @@
   "last_seen": 1792193704
  },
  "FwtA4hDdLVVYHNLVQpeEPSq7FBw1bC2o2EevAcC6oxR8": {
-  "name": "ABTus",
+  "name": "Ash78",
   "days": {
    "pump.fun daily": [
     "2026-10-16",
-    "2026-10-17"
+    "2026-10-17",
+    "2026-12-16"
    ]
   },
   "best": {
-   "pump.fun daily": 47
+   "pump.fun daily": 40
   },
-  "last_seen": 1792211094
+  "last_seen": 1797400584
  },
  "5He5nrTeAKw4VjnUYuKgiLpFZpc1NgQB78Hw4onpF6nk": {
   "name": "0xTurboToad",
@@ -31452,7 +31616,8 @@
     "2026-12-11",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
@@ -31460,7 +31625,7 @@
    "pump.fun weekly": 62,
    "kolscan daily": 2
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "DPiQs7yP5WnBxN7RwttMKkrndmeTzeVZ69sxeAswxm8r": {
   "name": "suggss",
@@ -31660,13 +31825,17 @@
     "2026-12-05",
     "2026-12-06",
     "2026-12-07"
+   ],
+   "pump.fun monthly": [
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 10,
-   "pump.fun weekly": 39
+   "pump.fun weekly": 39,
+   "pump.fun monthly": 66
   },
-  "last_seen": 1796649753
+  "last_seen": 1797400584
  },
  "AQ46kfYT3hW28Xg5gWHrJkzFSz1oGWBHC3FsTbqgMEco": {
   "name": "Yug1_tm",
@@ -31793,14 +31962,15 @@
     "2026-12-11",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 39,
    "pump.fun weekly": 59
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "7VZeKKn1FyAvBywntWaY32WSp2v6uN5kYLtD6UN6rRVq": {
   "name": "tanisha17",
@@ -31885,7 +32055,8 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
@@ -31893,7 +32064,7 @@
    "pump.fun weekly": 7,
    "pump.fun monthly": 24
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "FpD6n8gfoZNxyAN6QqNH4TFQdV9vZEgcv5W4H2YL8k4X": {
   "name": "Hesi",
@@ -32688,7 +32859,8 @@
     "2026-12-08",
     "2026-12-10",
     "2026-12-11",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-16"
    ],
    "pump.fun daily": [
     "2026-12-03",
@@ -32699,7 +32871,7 @@
    "kolscan daily": 3,
    "pump.fun daily": 41
   },
-  "last_seen": 1797256910
+  "last_seen": 1797400584
  },
  "DwCp9GZw3ueoXPykHSPUkRZEwcTVbJH2i9Sf1cXYicWf": {
   "name": "wizard",
@@ -32964,20 +33136,22 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun monthly": [
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 4,
    "pump.fun weekly": 3,
-   "pump.fun monthly": 15
+   "pump.fun monthly": 7
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "69aiAKU3uJMxMLRkUEGFNt6nQ43PiVimE4ZbErJ7VSM1": {
   "name": "asdfghdev",
@@ -33334,7 +33508,8 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun monthly": [
     "2026-10-19"
@@ -33345,7 +33520,7 @@
    "pump.fun weekly": 9,
    "pump.fun monthly": 44
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "BNahnx13rLru9zxuWNGBD7vVv1pGQXB11Q7qeTyupdWf": {
   "name": "rayan",
@@ -33597,7 +33772,8 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
@@ -33605,7 +33781,7 @@
    "pump.fun weekly": 2,
    "pump.fun monthly": 2
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "5f6Gu2sErjj7iyitf1D3i9xDAYhUM4gHtvpFxKoCqM5i": {
   "name": "bananas6942069",
@@ -33936,13 +34112,14 @@
     "2026-10-18",
     "2026-10-19",
     "2026-10-20",
-    "2026-10-29"
+    "2026-10-29",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 26
   },
-  "last_seen": 1793267847
+  "last_seen": 1797400584
  },
  "Fbne8zgqyAXLozydtUzd6yBbXzznwAd9zrD5UAKnSYqw": {
   "name": "HodlBlueSardine",
@@ -34333,7 +34510,8 @@
     "2026-12-11",
     "2026-12-12",
     "2026-12-13",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun monthly": [
     "2026-11-22",
@@ -34356,7 +34534,7 @@
    "pump.fun monthly": 27,
    "pump.fun weekly": 76
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "5vwrSC7TWPAm1dn5mYwqWxNaGkJgLPaeKvtZ9VdfMRbZ": {
   "name": "notakol69",
@@ -34616,15 +34794,16 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 79,
    "pump.fun weekly": 13,
-   "pump.fun monthly": 26
+   "pump.fun monthly": 22
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "88sjs91Yq7Qs1KGX122rSaggqHcXAY97B4pmeVwEc4q1": {
   "name": "SollessTrencher",
@@ -34853,15 +35032,16 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 60,
    "pump.fun weekly": 6,
-   "pump.fun monthly": 24
+   "pump.fun monthly": 21
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "ELseopE8dGKGTBBBXGZJMcMTeCdNRyq59Lu5NmBtaPxs": {
   "name": "TheBrownBull",
@@ -35054,13 +35234,14 @@
    "pump.fun daily": [
     "2026-10-19",
     "2026-11-02",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 62
   },
-  "last_seen": 1796968318
+  "last_seen": 1797400584
  },
  "9BvPQTeipmg7UZvBtknQkadPdgZ5ekyWVPg1LrSbTYP8": {
   "name": "jiggaxd",
@@ -35272,7 +35453,8 @@
     "2026-12-08",
     "2026-12-09",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun daily": [
     "2026-12-08"
@@ -35282,7 +35464,7 @@
    "kolscan daily": 5,
    "pump.fun daily": 77
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "G3CaEuingKVjqsoHf7SpSQuLvRAJA69dikaQYxBqvwEr": {
   "name": "✶",
@@ -35381,10 +35563,11 @@
   "last_seen": 1792540321
  },
  "LeenseyyUU3ccdBPCFCrrZ8oKU2B3T2uToGGZ7eVABY": {
-  "name": "Leens",
+  "name": "leensfun",
   "days": {
    "pump.fun daily": [
-    "2026-10-20"
+    "2026-10-20",
+    "2026-12-16"
    ],
    "kolscan daily": [
     "2026-10-26",
@@ -35396,7 +35579,7 @@
    "pump.fun daily": 86,
    "kolscan daily": 15
   },
-  "last_seen": 1793192032
+  "last_seen": 1797400584
  },
  "EgdePuRtgG2CHoCmnKjn23KkjbrznNveSRkojZZQcZLu": {
   "name": "LilyFawns",
@@ -35561,13 +35744,18 @@
     "2026-11-17",
     "2026-11-18",
     "2026-12-09",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-16"
+   ],
+   "pump.fun daily": [
+    "2026-12-16"
    ]
   },
   "best": {
-   "kolscan daily": 20
+   "kolscan daily": 4,
+   "pump.fun daily": 94
   },
-  "last_seen": 1797256910
+  "last_seen": 1797400584
  },
  "CXBxh3RfwkNwEtD1nizGx3mrDyz6M2M1b5kuk7QmyPPZ": {
   "name": "ceightkju",
@@ -36330,14 +36518,15 @@
    "pump.fun weekly": [
     "2026-12-11",
     "2026-12-12",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 13,
-   "pump.fun weekly": 74
+   "pump.fun weekly": 73
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "G3r5Y5xWsthGRYH2RB3E2nk6tpBzFMDSvf7HxWy8Shph": {
   "name": "monarchofct",
@@ -36666,7 +36855,8 @@
     "2026-11-11",
     "2026-11-18",
     "2026-11-24",
-    "2026-11-25"
+    "2026-11-25",
+    "2026-12-16"
    ],
    "pump.fun daily": [
     "2026-10-23",
@@ -36679,7 +36869,7 @@
    "kolscan daily": 1,
    "pump.fun daily": 43
   },
-  "last_seen": 1795634090
+  "last_seen": 1797400584
  },
  "F8WtsrLzexRkjv11b1sgA3Qj7E889RGYa1jFLGoPwKTB": {
   "name": "kz",
@@ -36821,7 +37011,8 @@
     "2026-12-10",
     "2026-12-12",
     "2026-12-13",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun monthly": [
     "2026-10-24",
@@ -36841,7 +37032,7 @@
    "pump.fun weekly": 2,
    "pump.fun monthly": 2
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "3vXNqvraYSMQmyu4m3FskT3hYAXbCn8j4LgJ8epBqDXm": {
   "name": "oldmarlin26724",
@@ -37106,7 +37297,8 @@
     "2026-12-10",
     "2026-12-11",
     "2026-12-13",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-16"
    ],
    "pump.fun weekly": [
     "2026-10-22",
@@ -37128,7 +37320,8 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun monthly": [
     "2026-12-10",
@@ -37136,15 +37329,16 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 9,
    "pump.fun weekly": 5,
-   "pump.fun monthly": 18
+   "pump.fun monthly": 11
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "ErQn9Kwqd2jUnCke84i8GEeaA5cWZ4dtsQJZazs2mTTA": {
   "name": "poorplumber",
@@ -37287,7 +37481,8 @@
     "2026-12-09",
     "2026-12-10",
     "2026-12-12",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-16"
    ],
    "pump.fun weekly": [
     "2026-10-23",
@@ -37302,7 +37497,8 @@
    ],
    "pump.fun monthly": [
     "2026-12-13",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
@@ -37310,7 +37506,7 @@
    "pump.fun weekly": 8,
    "pump.fun monthly": 43
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "8SagSQNk734JeVALyqdUBp1cy334HoYc2FUH91NLJfTZ": {
   "name": "IAmMoon",
@@ -37489,7 +37685,8 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun daily": [
     "2026-11-25",
@@ -37500,7 +37697,7 @@
    "kolscan daily": 7,
    "pump.fun daily": 46
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "G7rqjHxGnmBJuJc4EMf8GsuMT1n7fzC6EJmK5S7wXcXn": {
   "name": "johnnystarr",
@@ -38607,13 +38804,14 @@
     "2026-12-05",
     "2026-12-06",
     "2026-12-08",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-16"
    ]
   },
   "best": {
-   "kolscan daily": 28
+   "kolscan daily": 22
   },
-  "last_seen": 1796968318
+  "last_seen": 1797400584
  },
  "Crg4yePLW6aRb7vpbo6tTQx8q8T5Myfjf9xokzXU8i1s": {
   "name": "Sska71",
@@ -38826,7 +39024,8 @@
     "2026-12-06",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-16"
    ],
    "pump.fun monthly": [
     "2026-10-25",
@@ -38837,7 +39036,8 @@
     "2026-10-30",
     "2026-10-31",
     "2026-11-01",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
@@ -38845,20 +39045,21 @@
    "pump.fun daily": 4,
    "pump.fun monthly": 11
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "7cQjAvzJsmdePPMk8TiW8hYHHhCfdNtEaaNK3o46YP12": {
   "name": "parsiiix",
   "days": {
    "kolscan daily": [
     "2026-10-23",
-    "2026-10-24"
+    "2026-10-24",
+    "2026-12-16"
    ]
   },
   "best": {
    "kolscan daily": 18
   },
-  "last_seen": 1792816536
+  "last_seen": 1797400584
  },
  "5fM9cY5GMo8QtTmxuvNx7bWFUoNhdQ1H5w8bMdXGVtaH": {
   "name": "Alpha wallet 4",
@@ -39540,12 +39741,16 @@
     "2026-11-01",
     "2026-11-02",
     "2026-11-03"
+   ],
+   "pump.fun weekly": [
+    "2026-12-16"
    ]
   },
   "best": {
-   "kolscan daily": 17
+   "kolscan daily": 17,
+   "pump.fun weekly": 86
   },
-  "last_seen": 1793748144
+  "last_seen": 1797400584
  },
  "9Hzn1UBizDV62psvzcCEFpXj9qoRALPeU9nmu7XrUd3F": {
   "name": "chiefdom",
@@ -39562,7 +39767,8 @@
     "2026-12-10",
     "2026-12-11",
     "2026-12-13",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-16"
    ],
    "pump.fun weekly": [
     "2026-10-24",
@@ -39574,7 +39780,8 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun monthly": [
     "2026-11-22",
@@ -39590,15 +39797,16 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 4,
    "pump.fun weekly": 3,
-   "pump.fun monthly": 21
+   "pump.fun monthly": 18
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "RVngYDdf1hZwndVKpv98VgixR9wYFBjzF2tSnboLPfq": {
   "name": "alphaXQuant",
@@ -39856,7 +40064,8 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
@@ -39864,7 +40073,7 @@
    "pump.fun weekly": 3,
    "pump.fun monthly": 12
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "Drm7RutuXmaxPVKXR6z62BzP85vB6afu7R4vTDvxKbV5": {
   "name": "xHeme",
@@ -40723,7 +40932,8 @@
     "2026-12-08",
     "2026-12-09",
     "2026-12-11",
-    "2026-12-12"
+    "2026-12-12",
+    "2026-12-16"
    ],
    "pump.fun weekly": [
     "2026-11-22",
@@ -40744,15 +40954,16 @@
     "2026-12-13"
    ],
    "pump.fun monthly": [
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 12,
    "pump.fun weekly": 18,
-   "pump.fun monthly": 77
+   "pump.fun monthly": 47
   },
-  "last_seen": 1797256910
+  "last_seen": 1797400584
  },
  "CC3VHiS7u4i4E7vDWwdYDPTJjopPnuhsxVqstPwDSY33": {
   "name": "ChadSableWar",
@@ -40841,7 +41052,8 @@
     "2026-12-09",
     "2026-12-10",
     "2026-12-12",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-16"
    ],
    "pump.fun weekly": [
     "2026-10-31",
@@ -40855,10 +41067,10 @@
    ]
   },
   "best": {
-   "pump.fun daily": 14,
+   "pump.fun daily": 9,
    "pump.fun weekly": 19
   },
-  "last_seen": 1797141460
+  "last_seen": 1797400584
  },
  "Ah5bQDFT3s3NUtgcU81AeSgw7EJW871Y9YwrvyVFbBc4": {
   "name": "Ewonmusq",
@@ -40966,7 +41178,8 @@
     "2026-12-08",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun daily": [
     "2026-11-24"
@@ -40976,7 +41189,7 @@
    "kolscan daily": 7,
    "pump.fun daily": 86
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "A4ege1RE19ZjRsHqCqDRTdRoZynv9YUH6aG4bapUatCJ": {
   "name": "wheresmyarc",
@@ -41010,15 +41223,16 @@
     "2026-12-11",
     "2026-12-12",
     "2026-12-13",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 47,
    "pump.fun weekly": 32,
-   "pump.fun monthly": 66
+   "pump.fun monthly": 59
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "EMUhe45GKfaxo7EoHGPADz28VzKxFSAEweFtm2VsdPor": {
   "name": "imViriOfficial",
@@ -41334,12 +41548,16 @@
     "2026-10-26",
     "2026-12-13",
     "2026-12-15"
+   ],
+   "pump.fun weekly": [
+    "2026-12-16"
    ]
   },
   "best": {
-   "pump.fun daily": 83
+   "pump.fun daily": 83,
+   "pump.fun weekly": 75
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "BaiyK1aJeypxRszgWEUvAanVjNhdkDhk1Zbcu49XVeXq": {
   "name": "tookprofits",
@@ -41463,13 +41681,14 @@
     "2026-12-11",
     "2026-12-12",
     "2026-12-13",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "kolscan daily": 9
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "9oZ8EiqmiqVWr2e4J3p6JqVZwtrEJDAXpUWKj7rZyBg5": {
   "name": "RuneArcMiley",
@@ -42137,13 +42356,17 @@
    ],
    "pump.fun daily": [
     "2026-10-29"
+   ],
+   "pump.fun monthly": [
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun weekly": 31,
-   "pump.fun daily": 33
+   "pump.fun daily": 33,
+   "pump.fun monthly": 96
   },
-  "last_seen": 1795564414
+  "last_seen": 1797400584
  },
  "GnLfNqMKqLubnsPYEN9SjjFUHKqwy8ramRBamyRwRRYX": {
   "name": "Lubed",
@@ -42373,13 +42596,17 @@
     "2026-12-05",
     "2026-12-14",
     "2026-12-15"
+   ],
+   "pump.fun weekly": [
+    "2026-12-16"
    ]
   },
   "best": {
    "kolscan daily": 39,
-   "pump.fun daily": 24
+   "pump.fun daily": 24,
+   "pump.fun weekly": 80
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "hahaA2GjzZbwgAwwryjmTb8VkmLt68hdZVHhtcpknpT": {
   "name": "Aspect",
@@ -42414,7 +42641,8 @@
     "2026-12-08",
     "2026-12-09",
     "2026-12-11",
-    "2026-12-12"
+    "2026-12-12",
+    "2026-12-16"
    ],
    "pump.fun weekly": [
     "2026-11-22",
@@ -42436,15 +42664,16 @@
    ],
    "pump.fun monthly": [
     "2026-12-13",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 2,
    "pump.fun weekly": 5,
-   "pump.fun monthly": 27
+   "pump.fun monthly": 10
   },
-  "last_seen": 1797256910
+  "last_seen": 1797400584
  },
  "3e1DhshpRvd2EcXoeh5o4QrcbK2Zgcu6WX8NR1Nw1Mbr": {
   "name": "glizzygroyper22",
@@ -42533,7 +42762,8 @@
     "2026-12-08",
     "2026-12-09",
     "2026-12-12",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-16"
    ]
   },
   "best": {
@@ -42541,7 +42771,7 @@
    "pump.fun monthly": 51,
    "pump.fun daily": 4
   },
-  "last_seen": 1797256910
+  "last_seen": 1797400584
  },
  "Gsx5e8o9BJYnWtroZUUNKhGWu193KvTTG6PnRY3ncgsh": {
   "name": "kgb32_",
@@ -42598,7 +42828,8 @@
     "2026-12-07",
     "2026-12-10",
     "2026-12-11",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun weekly": [
     "2026-11-02",
@@ -42612,10 +42843,12 @@
     "2026-12-06",
     "2026-12-11",
     "2026-12-13",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun monthly": [
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
@@ -42623,7 +42856,7 @@
    "pump.fun weekly": 13,
    "pump.fun monthly": 60
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "Bk4yxc4D74XiGdZRXxiouEqsR9iVksV3hE37Tfq7Jd7f": {
   "name": "promxtheus",
@@ -42738,14 +42971,15 @@
     "2026-12-01",
     "2026-12-04",
     "2026-12-06",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun weekly": 17,
    "pump.fun daily": 9
   },
-  "last_seen": 1796795025
+  "last_seen": 1797400584
  },
  "FdNtCHZCmL8nQv5VWfN7P53bT2cFvdTK6aoibdScVLa7": {
   "name": "paincrypto67",
@@ -43283,14 +43517,15 @@
    "pump.fun weekly": [
     "2026-12-03",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 9,
    "pump.fun weekly": 20
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "APiodG4XMza6KThYUNp4v2UH4Bxgc9eLaomfNU5piG6p": {
   "name": "BagTheorY",
@@ -43316,14 +43551,15 @@
    "pump.fun weekly": [
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 41,
    "pump.fun weekly": 56
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "FPGzPRYowbLrYbPpY53wja1v6tUWKXuzztgiRiqbiQfM": {
   "name": "Ryux_ceo",
@@ -43499,7 +43735,8 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
@@ -43507,7 +43744,7 @@
    "pump.fun weekly": 80,
    "pump.fun monthly": 46
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "EAVBeKio9Du4BvJ81bu6R5zfkCZPAVDsGxu8ozuXuv6N": {
   "name": "GrogiPnl",
@@ -44342,13 +44579,14 @@
   "name": "do_fre",
   "days": {
    "pump.fun daily": [
-    "2026-10-30"
+    "2026-10-30",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 68
   },
-  "last_seen": 1793321915
+  "last_seen": 1797400584
  },
  "5xeC3kKJf6nVci5wXpgZGALKyjGJ5NkmgfnVDJWULB9f": {
   "name": "LittleWingsssss",
@@ -44967,14 +45205,15 @@
     "2026-12-11",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 16,
-   "pump.fun weekly": 55
+   "pump.fun weekly": 30
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "BxtxDR1WyD6Q6Pgqb59Xq2BofPGQHHM1Dckg68ndLdxy": {
   "name": "browardqenis",
@@ -45150,7 +45389,8 @@
     "2026-12-08",
     "2026-12-09",
     "2026-12-11",
-    "2026-12-12"
+    "2026-12-12",
+    "2026-12-16"
    ],
    "pump.fun weekly": [
     "2026-11-22",
@@ -45167,7 +45407,7 @@
    "pump.fun daily": 14,
    "pump.fun weekly": 40
   },
-  "last_seen": 1797086779
+  "last_seen": 1797400584
  },
  "4A4xF6cJrhySBHAtFXzLBjYmYwzazjZhPcEHJMyvTtQx": {
   "name": "noflexzone888",
@@ -45548,7 +45788,8 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun weekly": [
     "2026-12-10",
@@ -45556,14 +45797,15 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 3,
-   "pump.fun weekly": 5
+   "pump.fun weekly": 2
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "2uGZmqkNHvPyAoCKpS1PHgjWuiJQZQn9Nx9ws6BbhVMz": {
   "name": "hheisenberg",
@@ -45903,7 +46145,8 @@
    "pump.fun daily": [
     "2026-11-02",
     "2026-11-24",
-    "2026-11-25"
+    "2026-11-25",
+    "2026-12-16"
    ],
    "pump.fun weekly": [
     "2026-11-02"
@@ -45913,7 +46156,7 @@
    "pump.fun daily": 20,
    "pump.fun weekly": 80
   },
-  "last_seen": 1795595531
+  "last_seen": 1797400584
  },
  "EGKs1HQQLBUCSXsCEkpmUHbuGGCuUVyM9dn3tobUsD9U": {
   "name": "8ans",
@@ -45948,13 +46191,18 @@
     "2026-11-28",
     "2026-11-29",
     "2026-12-10",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-16"
+   ],
+   "pump.fun weekly": [
+    "2026-12-16"
    ]
   },
   "best": {
-   "pump.fun daily": 36
+   "pump.fun daily": 36,
+   "pump.fun weekly": 49
   },
-  "last_seen": 1797256910
+  "last_seen": 1797400584
  },
  "G4XeWkwCHmJuf9Cc2AfoQQeYEdxATPjZgKzoyfqGN71": {
   "name": "Dewk",
@@ -46426,7 +46674,8 @@
     "2026-11-30",
     "2026-12-02",
     "2026-12-06",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-16"
    ],
    "pump.fun daily": [
     "2026-12-11"
@@ -46436,7 +46685,7 @@
    "kolscan daily": 14,
    "pump.fun daily": 74
   },
-  "last_seen": 1797031685
+  "last_seen": 1797400584
  },
  "AtmeWwb6Y6KNDgu2dPJT5dsar84bFCbNxLiW2DyYfm8p": {
   "name": "Sizeab1e",
@@ -46768,7 +47017,8 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
@@ -46776,7 +47026,7 @@
    "pump.fun weekly": 3,
    "pump.fun monthly": 10
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "EM3nHRn4Fsj6dPo1SjoudN1mqUBmHXwyZqaQoH3SHfkZ": {
   "name": "panceramic",
@@ -46853,7 +47103,8 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
@@ -46861,7 +47112,7 @@
    "pump.fun weekly": 3,
    "pump.fun monthly": 5
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "2EJPiGHWCddwUnoWoRHD3dfycjQwDV9iQceshn2HDpht": {
   "name": "bronbroncore",
@@ -46880,7 +47131,8 @@
     "2026-12-11",
     "2026-12-12",
     "2026-12-13",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun monthly": [
     "2026-11-22",
@@ -46899,7 +47151,7 @@
    "pump.fun monthly": 41,
    "pump.fun weekly": 53
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "8eGFHtyqn8vCRk9tPCuExEAftGAcwz8rKwFDVeAagdfm": {
   "name": "DragonCryptoCN",
@@ -47301,7 +47553,8 @@
   "name": "HeadyRockyScale",
   "days": {
    "pump.fun daily": [
-    "2026-11-22"
+    "2026-11-22",
+    "2026-12-16"
    ],
    "pump.fun weekly": [
     "2026-11-22",
@@ -47309,10 +47562,10 @@
    ]
   },
   "best": {
-   "pump.fun daily": 87,
+   "pump.fun daily": 41,
    "pump.fun weekly": 90
   },
-  "last_seen": 1795398104
+  "last_seen": 1797400584
  },
  "ECvvgxzPVy51BCbgbPixgviFwxyR9PyLJhjHuVfWbmxy": {
   "name": "kingprodi",
@@ -47389,14 +47642,15 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun weekly": 1,
    "pump.fun monthly": 1
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "9wMySLRUmC44G5yL3sa8iPv5MmqaSskeqC4MhrmFbWsQ": {
   "name": "0xddds",
@@ -47433,7 +47687,8 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun daily": [
     "2026-11-22",
@@ -47445,7 +47700,7 @@
    "pump.fun monthly": 18,
    "pump.fun daily": 14
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "DADDY96nGXz3unXJhBzWRFgmB5kwGkEi6e7VEodneZoy": {
   "name": "DADDY__",
@@ -47529,14 +47784,15 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun weekly": 16,
-   "pump.fun monthly": 32
+   "pump.fun monthly": 27
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "4VvdcB1Bde2qCPdbxkFcy79qk3cT1nMXFoGuhfhCa7gr": {
   "name": "M4ks1",
@@ -47571,7 +47827,8 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun daily": [
     "2026-11-25",
@@ -47581,10 +47838,10 @@
   },
   "best": {
    "pump.fun weekly": 14,
-   "pump.fun monthly": 34,
+   "pump.fun monthly": 33,
    "pump.fun daily": 36
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "9PLz3xVWBvr6frWQetsjtCftTgNpk1xwL6BAEf8endQm": {
   "name": "runningshark717",
@@ -47619,14 +47876,15 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun weekly": 20,
-   "pump.fun monthly": 40
+   "pump.fun monthly": 39
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "7FU89AcfsmwjwtHvbwVqpJfuJmiLbcBKjB46hug7F3P9": {
   "name": "collet",
@@ -47661,14 +47919,15 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun weekly": 18,
-   "pump.fun monthly": 39
+   "pump.fun monthly": 35
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "5Y9pyDnwdaJ32kWjeChBNvVRubhe6k4Z8bnioUfM3bNd": {
   "name": "L33K",
@@ -47755,12 +48014,16 @@
     "2026-11-23",
     "2026-11-24",
     "2026-11-25"
+   ],
+   "pump.fun monthly": [
+    "2026-12-16"
    ]
   },
   "best": {
-   "pump.fun weekly": 26
+   "pump.fun weekly": 26,
+   "pump.fun monthly": 72
   },
-  "last_seen": 1795595531
+  "last_seen": 1797400584
  },
  "5vKC4XRn98Rx9c8dP7fAZCRBnmTQ1mZu6ysL2JZvtBsr": {
   "name": "8radlyy",
@@ -47858,12 +48121,16 @@
     "2026-11-23",
     "2026-11-24",
     "2026-11-25"
+   ],
+   "pump.fun monthly": [
+    "2026-12-16"
    ]
   },
   "best": {
-   "pump.fun weekly": 39
+   "pump.fun weekly": 39,
+   "pump.fun monthly": 91
   },
-  "last_seen": 1795595531
+  "last_seen": 1797400584
  },
  "G2m7yHwWEJasCNjSHbtFz3XrKsVKUDpkegnUv9M88j71": {
   "name": "Cruiser_",
@@ -48232,7 +48499,8 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun daily": [
     "2026-11-28",
@@ -48255,7 +48523,7 @@
    "pump.fun daily": 42,
    "pump.fun weekly": 32
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "4261EzsHGSwiFUS1g68bcykDBZZEWNBAj8WPhLJEeHuy": {
   "name": "YAN0x",
@@ -48615,7 +48883,8 @@
     "2026-11-30",
     "2026-12-02",
     "2026-12-08",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-16"
    ],
    "pump.fun weekly": [
     "2026-11-30",
@@ -48630,7 +48899,7 @@
    "pump.fun daily": 2,
    "pump.fun weekly": 5
   },
-  "last_seen": 1797256910
+  "last_seen": 1797400584
  },
  "9wD3TqRWrKRqZPvyApHthBC37HpjeunbqYFmwQKKUra3": {
   "name": "RockstarGTA6",
@@ -48971,15 +49240,16 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 9,
    "pump.fun weekly": 2,
-   "pump.fun monthly": 9
+   "pump.fun monthly": 6
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "Gzb1Sh7LwmmRd9YLNhGTjNHagL6zYyhGFrcHjLQDnKtA": {
   "name": "frags",
@@ -49090,15 +49360,18 @@
     "2026-12-03",
     "2026-12-07",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun weekly": [
     "2026-11-28",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun monthly": [
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
@@ -49106,7 +49379,7 @@
    "pump.fun weekly": 4,
    "pump.fun monthly": 22
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "9uARgA6zTNnZ6XuqeFnNQogcm2fC38EbYucjpxqNcuGc": {
   "name": "Flyxes7",
@@ -49150,15 +49423,16 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun weekly": 43,
    "pump.fun daily": 52,
-   "pump.fun monthly": 54
+   "pump.fun monthly": 49
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "HjuSthanedLrVgPBF2CkwPf9FCDinLj7r3i3jeaefSve": {
   "name": "theS0URCE",
@@ -49751,15 +50025,16 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 62,
    "pump.fun weekly": 34,
-   "pump.fun monthly": 77
+   "pump.fun monthly": 57
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "HDXqd4gWBEauouDcVZvns62BuVfo36iLFH3QoucYLv3r": {
   "name": "chrsyfrmblocks",
@@ -49868,7 +50143,8 @@
     "2026-12-04",
     "2026-12-05",
     "2026-12-06",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-16"
    ],
    "pump.fun daily": [
     "2026-11-24",
@@ -49881,7 +50157,7 @@
    "pump.fun monthly": 75,
    "pump.fun daily": 39
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "8JLN2NsVQGyskGJmvKUL1KBP3QffZjKUxSP2ooLKwu6E": {
   "name": "MintGarnetGamer",
@@ -50846,15 +51122,16 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 33,
    "pump.fun weekly": 49,
-   "pump.fun monthly": 63
+   "pump.fun monthly": 48
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "CYBJ6D6t18JQw2HBp8xkChtkUCoJi3PmivF8AZ9aRDU5": {
   "name": "larpsohard",
@@ -50902,13 +51179,14 @@
     "2026-11-25",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 7
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "FVhnqrKouucCrePa8jdpsgsC4ttzEL7fmieMGYXvEd8H": {
   "name": "Alooonie",
@@ -51022,7 +51300,8 @@
     "2026-12-09",
     "2026-12-10",
     "2026-12-11",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun daily": [
     "2026-12-05",
@@ -51035,7 +51314,8 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
@@ -51043,7 +51323,7 @@
    "pump.fun daily": 20,
    "pump.fun monthly": 51
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "6a7igBmQv8i2d6GhojijpVatGrsrMCUXKSNz4gQoDz3v": {
   "name": "ansemconzimp",
@@ -51062,7 +51342,8 @@
     "2026-12-06",
     "2026-12-07",
     "2026-12-12",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-16"
    ],
    "pump.fun weekly": [
     "2026-12-01",
@@ -51075,7 +51356,7 @@
    "pump.fun daily": 2,
    "pump.fun weekly": 9
   },
-  "last_seen": 1797141460
+  "last_seen": 1797400584
  },
  "4cedNkwx3bBjihqRcbA5YxZLNwDwcX5QQ7TyrfeG1ozu": {
   "name": "PerpGCR",
@@ -51289,7 +51570,8 @@
     "2026-11-27",
     "2026-12-06",
     "2026-12-07",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-16"
    ],
    "pump.fun weekly": [
     "2026-11-26",
@@ -51297,14 +51579,15 @@
     "2026-11-28",
     "2026-11-29",
     "2026-11-30",
-    "2026-12-01"
+    "2026-12-01",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 31,
    "pump.fun weekly": 28
   },
-  "last_seen": 1797141460
+  "last_seen": 1797400584
  },
  "BFoP8cb1hTUD4ebBKcUqhUr6v6Zo6eqi3pPuRf6Vp99r": {
   "name": "wealthmaxxer",
@@ -51459,17 +51742,18 @@
     "2026-11-27",
     "2026-11-29",
     "2026-11-30",
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-16"
    ],
    "pump.fun weekly": [
     "2026-12-01"
    ]
   },
   "best": {
-   "pump.fun daily": 14,
+   "pump.fun daily": 2,
    "pump.fun weekly": 39
   },
-  "last_seen": 1796557973
+  "last_seen": 1797400584
  },
  "66REMCzsiWJbVAcr1ZfvjYSMbXvfwZ6rzk8juKZ8D8rN": {
   "name": "ocubann",
@@ -51590,14 +51874,15 @@
    "pump.fun weekly": [
     "2026-12-09",
     "2026-12-12",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 13,
    "pump.fun weekly": 22
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "6SyxwZkyScv9qEKNPZWqwCAeGUMKcguEkC1i5RT4Xrbe": {
   "name": "charliesheen",
@@ -51609,7 +51894,8 @@
     "2026-11-30",
     "2026-12-01",
     "2026-12-06",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-16"
    ],
    "pump.fun weekly": [
     "2026-11-27",
@@ -51625,7 +51911,7 @@
    "pump.fun daily": 5,
    "pump.fun weekly": 3
   },
-  "last_seen": 1796610743
+  "last_seen": 1797400584
  },
  "94oEjV1X6yyuZWhNJoWopTfuD2mKRscu3TQmZ7DvoF2e": {
   "name": "wehatefomo",
@@ -51858,13 +52144,14 @@
   "days": {
    "pump.fun daily": [
     "2026-11-27",
-    "2026-11-28"
+    "2026-11-28",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 52
   },
-  "last_seen": 1795887095
+  "last_seen": 1797400584
  },
  "3DvJk6uR2qPw5q79PVVZYKzZPb1JJPUKiVy6dv3wJPGM": {
   "name": "ProcureFear",
@@ -52076,7 +52363,8 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
@@ -52084,7 +52372,7 @@
    "pump.fun weekly": 12,
    "pump.fun monthly": 47
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "5VKsvREH2iGQgJDzujJUK1yGo5X4fez9jcCWz8UsidN6": {
   "name": "squeezeGPT",
@@ -52139,7 +52427,8 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
@@ -52147,7 +52436,7 @@
    "pump.fun weekly": 7,
    "pump.fun monthly": 28
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "E46KdpKep8x3v6966v18ssfgWVtXm9vJTCq8i5HY16cC": {
   "name": "OriginalGoat",
@@ -52242,18 +52531,20 @@
     "2026-12-10",
     "2026-12-11",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun monthly": [
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 74,
    "pump.fun weekly": 66,
-   "pump.fun monthly": 84
+   "pump.fun monthly": 61
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "rmhFWcd6HJ8VuD5WdQmUfEAohhUXkaSACydpXGZmj2k": {
   "name": "sasori__sol",
@@ -52368,22 +52659,24 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun monthly": [
     "2026-12-11",
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 4,
-   "pump.fun weekly": 10,
-   "pump.fun monthly": 22
+   "pump.fun weekly": 5,
+   "pump.fun monthly": 17
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "HHJaweKns2RAgdyNfWM9X2bxn3zGVo7qQCeoseWnHSqS": {
   "name": "BlackCl0ver",
@@ -53264,7 +53557,8 @@
     "2026-12-06",
     "2026-12-10",
     "2026-12-11",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-16"
    ],
    "pump.fun weekly": [
     "2026-12-04",
@@ -53276,11 +53570,11 @@
    ]
   },
   "best": {
-   "kolscan daily": 14,
+   "kolscan daily": 11,
    "pump.fun weekly": 58,
    "pump.fun monthly": 85
   },
-  "last_seen": 1797141460
+  "last_seen": 1797400584
  },
  "DUSF4TGdRCVww16eDyYkHidoVS3nuQVTA3bu1w2CayD5": {
   "name": "_Pumpius_",
@@ -53666,14 +53960,15 @@
    ],
    "pump.fun weekly": [
     "2026-12-13",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 64,
-   "pump.fun weekly": 64
+   "pump.fun weekly": 56
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "AgsHaRFfXzRoPxpbAjMVcYiBemWshP8bT2iaKWpizUxT": {
   "name": "RareAtomFeast",
@@ -53686,14 +53981,19 @@
    ],
    "pump.fun weekly": [
     "2026-12-13",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
+   ],
+   "pump.fun monthly": [
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 53,
-   "pump.fun weekly": 56
+   "pump.fun weekly": 44,
+   "pump.fun monthly": 95
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "FZRAZdtadWyGKnuy5zPGm7egrzPLLGL3iHKQtWtVUgD1": {
   "name": "0xferret",
@@ -53754,13 +54054,14 @@
   "days": {
    "pump.fun daily": [
     "2026-11-30",
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-16"
    ]
   },
   "best": {
-   "pump.fun daily": 79
+   "pump.fun daily": 69
   },
-  "last_seen": 1796224045
+  "last_seen": 1797400584
  },
  "43p6JJPjYfMJvD182rcDjFXkokFJDBVdEyC3jSmhkb57": {
   "name": "HodlNettleLift",
@@ -53956,15 +54257,16 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 12,
    "pump.fun weekly": 10,
-   "pump.fun monthly": 72
+   "pump.fun monthly": 52
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "4ceopHPgw9wATNvAMnDdekQoLtRxs4ELvq4FAdMA8UQq": {
   "name": "userzfn",
@@ -54711,7 +55013,8 @@
     "2026-12-10",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun monthly": [
     "2026-12-04",
@@ -54724,15 +55027,16 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 4,
    "pump.fun weekly": 6,
-   "pump.fun monthly": 16
+   "pump.fun monthly": 15
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "7zijPkZvv9Lh3y63AjcuHEoKXFG4tzVVK182kE9s2gt9": {
   "name": "MikeDudeass",
@@ -54897,7 +55201,8 @@
     "2026-12-15"
    ],
    "pump.fun monthly": [
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
@@ -54905,7 +55210,7 @@
    "pump.fun weekly": 26,
    "pump.fun monthly": 76
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "jCBdzqdfXsHBM2VYNELyhj4VGSfXyhtwaAgrY6AmvgE": {
   "name": "CardaTrades",
@@ -55100,15 +55405,16 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun weekly": 16,
    "pump.fun daily": 15,
-   "pump.fun monthly": 56
+   "pump.fun monthly": 43
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "4pDvrvbiv9znnUdZ6MuBMq72693Fzr76P97kVpphmyBJ": {
   "name": "aptshrimp19268",
@@ -55139,17 +55445,19 @@
   "days": {
    "pump.fun daily": [
     "2026-12-04",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun weekly": [
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 17,
-   "pump.fun weekly": 51
+   "pump.fun weekly": 38
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "E3uAgxmTZTyqj72foz6YbJEEqg1vKs4Vfy6qYD1Ufkpm": {
   "name": "xspiderx",
@@ -55685,7 +55993,8 @@
     "2026-12-09",
     "2026-12-10",
     "2026-12-11",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-16"
    ],
    "pump.fun weekly": [
     "2026-12-08",
@@ -55695,22 +56004,24 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun monthly": [
     "2026-12-11",
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 6,
    "pump.fun weekly": 6,
-   "pump.fun monthly": 39
+   "pump.fun monthly": 29
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "DNWDsnLSgo2phhZrLSAL5W9Y3NrU1kJ4SuqXWs5yyAJK": {
   "name": "sonimaped",
@@ -55839,7 +56150,8 @@
     "2026-12-05",
     "2026-12-07",
     "2026-12-11",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-16"
    ],
    "pump.fun weekly": [
     "2026-12-07",
@@ -55847,22 +56159,24 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun monthly": [
     "2026-12-11",
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 18,
-   "pump.fun weekly": 21,
-   "pump.fun monthly": 53
+   "pump.fun weekly": 18,
+   "pump.fun monthly": 46
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "J1zFC2BQxYRoSDFC4pAVSHKKbdiU2amAoFS8EfGi7vNH": {
   "name": "0xDoctorHouse",
@@ -56343,15 +56657,16 @@
     "2026-12-13"
    ],
    "pump.fun monthly": [
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 43,
    "pump.fun weekly": 62,
-   "pump.fun monthly": 97
+   "pump.fun monthly": 68
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "7jQwHdK771P286Vsn44v7dFVfCH8CzZcL3PZGidbShch": {
   "name": "DaliGambol",
@@ -56578,12 +56893,14 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun monthly": [
     "2026-12-11",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
@@ -56591,7 +56908,7 @@
    "pump.fun weekly": 8,
    "pump.fun monthly": 38
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "9MDujULGXoY4gux9dqRDy5wi7pn6ekuunsq97VFqXMuR": {
   "name": "OziXBT",
@@ -56601,14 +56918,15 @@
     "2026-12-14"
    ],
    "pump.fun weekly": [
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 46,
    "pump.fun weekly": 66
   },
-  "last_seen": 1797256910
+  "last_seen": 1797400584
  },
  "3ysbi5yraecE3Sc6LHDBK8vvJYvYRMHBu7FXUNa4n5pg": {
   "name": "onlyt0mmy1",
@@ -56626,14 +56944,15 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 15,
    "pump.fun weekly": 23
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "2drVWE3Sse3fbP6hmEFAKCzsxkVv8V18Lyy4pJfT3HSe": {
   "name": "Tede",
@@ -56884,14 +57203,15 @@
     "2026-12-11",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 24,
    "pump.fun weekly": 43
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "DPeiVWnDQd5L3PoXh7qaayxro7ELgFzsg3VQBJJazEiU": {
   "name": "MudDiscoDrawer",
@@ -57146,27 +57466,29 @@
    "pump.fun weekly": [
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 44,
    "pump.fun weekly": 69
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "Cj4bVEJi1TruUKH5AqZsCt6dC52NaQMtRLw1UHNtzjkn": {
   "name": "_TehJoker_",
   "days": {
    "pump.fun daily": [
     "2026-12-09",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 59
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "mxc91JmAdJ1HDGniKc4KtEzao2hHs9RF1wKhMcS5XfF": {
   "name": "fortniter",
@@ -57263,17 +57585,20 @@
     "2026-12-11",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun weekly": [
     "2026-12-11",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun monthly": [
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
@@ -57281,7 +57606,7 @@
    "pump.fun weekly": 6,
    "pump.fun monthly": 27
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "E3orhmoQE6EXXj1gyphbpnqB8ysJ7Ywif8pGSnY8PPby": {
   "name": "MarketMani",
@@ -57405,23 +57730,26 @@
     "2026-12-10",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun weekly": [
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun monthly": [
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 8,
-   "pump.fun weekly": 15,
-   "pump.fun monthly": 93
+   "pump.fun weekly": 14,
+   "pump.fun monthly": 77
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "GP2m5rEpj9UrjiDMKQ6e8Xk8mCVY4H9YGjwVAPnH5WBm": {
   "name": "Envyx",
@@ -57617,14 +57945,19 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
+   ],
+   "pump.fun monthly": [
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 17,
-   "pump.fun weekly": 31
+   "pump.fun weekly": 26,
+   "pump.fun monthly": 97
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "5HmJgXFyGnb4ogJ58vNFwqapTZQ1Wn1HpVWPtP9GTDCR": {
   "name": "metaversejoji",
@@ -58004,13 +58337,14 @@
   "name": "Uncquantdev",
   "days": {
    "pump.fun monthly": [
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-16"
    ]
   },
   "best": {
-   "pump.fun monthly": 99
+   "pump.fun monthly": 76
   },
-  "last_seen": 1797031685
+  "last_seen": 1797400584
  },
  "9A6Vc5e2T2GKRUCH8iTJ5NXW6R4rJ6kHqBe7x6CfGidA": {
   "name": "Yeshayahu",
@@ -58070,26 +58404,31 @@
     "2026-12-11",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 16,
    "pump.fun weekly": 76
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "9k7nMKrRSgUaKki8tNm8nq3knz6xsm9NubArvYfBdixR": {
   "name": "surrealsquid970",
   "days": {
    "pump.fun daily": [
     "2026-12-11"
+   ],
+   "pump.fun weekly": [
+    "2026-12-16"
    ]
   },
   "best": {
-   "pump.fun daily": 31
+   "pump.fun daily": 31,
+   "pump.fun weekly": 94
   },
-  "last_seen": 1797031685
+  "last_seen": 1797400584
  },
  "AYytdqeV5ydLzGkGxSwEN6pNefJNCKXcaZFoEg35gQd5": {
   "name": "Legendkrieger",
@@ -58172,14 +58511,15 @@
     "2026-12-11"
    ],
    "pump.fun weekly": [
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 67,
-   "pump.fun weekly": 74
+   "pump.fun weekly": 42
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "EQ5Ktmd6BUvF3ttDrXkxVTrQX8krcnbigdkyE1HnyRmN": {
   "name": "Esee",
@@ -58248,14 +58588,15 @@
     "2026-12-11"
    ],
    "pump.fun weekly": [
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 84,
-   "pump.fun weekly": 81
+   "pump.fun weekly": 66
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "CQhVHgnvzE7UzJTQoyMimu8S7fkygFgmyeTaHxpCNy7P": {
   "name": "Srm3ta",
@@ -58338,19 +58679,21 @@
     "2026-12-11",
     "2026-12-12",
     "2026-12-13",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-16"
    ],
    "pump.fun daily": [
     "2026-12-12",
     "2026-12-13",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-16"
    ]
   },
   "best": {
-   "pump.fun weekly": 34,
-   "pump.fun daily": 48
+   "pump.fun weekly": 17,
+   "pump.fun daily": 42
   },
-  "last_seen": 1797256910
+  "last_seen": 1797400584
  },
  "BfTPYJ9eZeNtgFrErGh92AEg4stUSzjqQxjjseoK9BH1": {
   "name": "Dip_then_ship",
@@ -58505,14 +58848,15 @@
    ],
    "pump.fun weekly": [
     "2026-12-13",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 26,
-   "pump.fun weekly": 40
+   "pump.fun weekly": 27
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "HTrFmqRmtwtYx1GvHtikzmke1kxpnuyiz7JaVYrAtJsF": {
   "name": "ChadWagmiBugle",
@@ -58571,14 +58915,15 @@
     "2026-12-15"
    ],
    "pump.fun weekly": [
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 88,
-   "pump.fun weekly": 78
+   "pump.fun weekly": 62
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "EpAsy6ufCX4AZP2SMQKjrozZFGSb76XGNFA1P6fSm8Hb": {
   "name": "DaDreamer",
@@ -58647,36 +58992,48 @@
   "days": {
    "pump.fun daily": [
     "2026-12-13",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-16"
    ],
    "pump.fun weekly": [
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
+   ],
+   "pump.fun monthly": [
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 10,
-   "pump.fun weekly": 48
+   "pump.fun weekly": 16,
+   "pump.fun monthly": 63
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "4JqniXGd937ashYbnHZ9a1Qmu9NZtz4CvQsXcLSC98JM": {
   "name": "WinDiese1",
   "days": {
    "pump.fun daily": [
     "2026-12-13",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-16"
    ],
    "pump.fun weekly": [
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-16"
+   ],
+   "pump.fun monthly": [
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 18,
-   "pump.fun weekly": 74
+   "pump.fun weekly": 28,
+   "pump.fun monthly": 90
   },
-  "last_seen": 1797256910
+  "last_seen": 1797400584
  },
  "8ce5FaJtU7JjdSkbNUpaEsRXYDYDCxtTBNgNfLPfpYWp": {
   "name": "Degen_117",
@@ -58684,17 +59041,19 @@
    "pump.fun daily": [
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun weekly": [
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
-   "pump.fun daily": 22,
-   "pump.fun weekly": 41
+   "pump.fun daily": 8,
+   "pump.fun weekly": 11
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "oiYMhzyzKWGqhNsdCcwseF4xT7s8BHo5MtrsdT4Tbds": {
   "name": "guapster1337",
@@ -58716,14 +59075,15 @@
     "2026-12-14"
    ],
    "pump.fun weekly": [
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 40,
-   "pump.fun weekly": 67
+   "pump.fun weekly": 57
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "88DWZUyyR3iqUE5SwoPwcZhjKauvXsrkqgnkVDjcYE1t": {
   "name": "DefinitelyNotSI",
@@ -58767,13 +59127,18 @@
   "name": "card100x",
   "days": {
    "pump.fun daily": [
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-16"
+   ],
+   "pump.fun weekly": [
+    "2026-12-16"
    ]
   },
   "best": {
-   "pump.fun daily": 63
+   "pump.fun daily": 31,
+   "pump.fun weekly": 74
   },
-  "last_seen": 1797197584
+  "last_seen": 1797400584
  },
  "8romDdXEXD7A6ytTNiLz2FkRgnrCizjzeVvTTRCLmc7z": {
   "name": "Scissorhands",
@@ -58791,13 +59156,14 @@
   "name": "notjeffsendor",
   "days": {
    "pump.fun daily": [
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 66
   },
-  "last_seen": 1797197584
+  "last_seen": 1797400584
  },
  "9aKjmZ6bC111wkExzkBniE8YLbsv5hM6BQbkHJJVLDWs": {
   "name": "notedorca56391",
@@ -58902,13 +59268,14 @@
   "days": {
    "kolscan daily": [
     "2026-12-13",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
-   "kolscan daily": 40
+   "kolscan daily": 21
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "DY1nBAXk7ou6fNy2UraLeFeFvW81ZkHkanoUJASo9Xpg": {
   "name": "bubblegum",
@@ -58975,31 +59342,38 @@
    ],
    "pump.fun weekly": [
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 14,
-   "pump.fun weekly": 37
+   "pump.fun weekly": 32
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "71FZ1bfZVCYjFZBo3ERQkgybDosbN6gnsT41RvrmqJ8Q": {
   "name": "trueregards",
   "days": {
    "pump.fun daily": [
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun weekly": [
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
+   ],
+   "pump.fun monthly": [
+    "2026-12-16"
    ]
   },
   "best": {
-   "pump.fun daily": 41,
-   "pump.fun weekly": 34
+   "pump.fun daily": 4,
+   "pump.fun weekly": 7,
+   "pump.fun monthly": 41
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "5s54uK4m93LS4UmWaDztCTdVXoNA8VohPtf5YUMtt6DL": {
   "name": "LastwarGuys",
@@ -59034,29 +59408,32 @@
   "days": {
    "pump.fun daily": [
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun weekly": [
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 54,
    "pump.fun weekly": 76
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "2cPGCcQqTYBQdvmj7XRv2bvmCuahixdXHRGLrPqmBQev": {
   "name": "CellarDoor",
   "days": {
    "pump.fun daily": [
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 68
   },
-  "last_seen": 1797256910
+  "last_seen": 1797400584
  },
  "6MwRzFUJYSNFArGz7Xg12sX4vpxdR1zePcArQ2zZGvgZ": {
   "name": "beeftin",
@@ -59066,44 +59443,52 @@
     "2026-12-15"
    ],
    "pump.fun weekly": [
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 15,
-   "pump.fun weekly": 46
+   "pump.fun weekly": 40
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "AS4D2j3ZWLZB9Gbca7rhjSBm8e78VGeTciMzLVq4gy4B": {
   "name": "layshrimp13967",
   "days": {
    "pump.fun daily": [
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ],
    "pump.fun weekly": [
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 20,
-   "pump.fun weekly": 42
+   "pump.fun weekly": 39
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "EurDGk27NbPbLn7CM7cGFrGVRJyF5A2T7AgFf9djwcxQ": {
   "name": "xtrachrome",
   "days": {
    "pump.fun daily": [
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
+   ],
+   "pump.fun weekly": [
+    "2026-12-16"
    ]
   },
   "best": {
-   "pump.fun daily": 78
+   "pump.fun daily": 44,
+   "pump.fun weekly": 54
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "2cjNtScRPNhXNtDioCpM5Ap17rVg6V1CccoE9M88Gxzk": {
   "name": "bennyblanco",
@@ -59133,25 +59518,35 @@
   "name": "poopie00",
   "days": {
    "pump.fun daily": [
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-16"
+   ],
+   "pump.fun weekly": [
+    "2026-12-16"
    ]
   },
   "best": {
-   "pump.fun daily": 83
+   "pump.fun daily": 19,
+   "pump.fun weekly": 34
   },
-  "last_seen": 1797256910
+  "last_seen": 1797400584
  },
  "DoYJAac1wQr7USPTUyUbghwunEV6VEnE1CS19vt3CPXu": {
   "name": "byebye33",
   "days": {
    "pump.fun daily": [
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-16"
+   ],
+   "pump.fun weekly": [
+    "2026-12-16"
    ]
   },
   "best": {
-   "pump.fun daily": 87
+   "pump.fun daily": 36,
+   "pump.fun weekly": 64
   },
-  "last_seen": 1797256910
+  "last_seen": 1797400584
  },
  "Ec7aLv3Zn353uBmcMnEKMye4j34kVnupQ4RmzWesz6N7": {
   "name": "Orenjipumpfun",
@@ -59220,14 +59615,15 @@
     "2026-12-15"
    ],
    "pump.fun weekly": [
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 22,
-   "pump.fun weekly": 80
+   "pump.fun weekly": 67
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "EgU5cRDGobSGXBqf5g4Dujj9ai9oxo2iMSXv6qGfUkV2": {
   "name": "GemHodler_",
@@ -59245,25 +59641,30 @@
   "name": "PoisOfficial",
   "days": {
    "pump.fun daily": [
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 27
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "7rZyUQYsMkii33f6zUKQG2dCMy8YTeNv2damjBqpayLe": {
   "name": "kushhhhh",
   "days": {
    "pump.fun daily": [
     "2026-12-15"
+   ],
+   "pump.fun weekly": [
+    "2026-12-16"
    ]
   },
   "best": {
-   "pump.fun daily": 28
+   "pump.fun daily": 28,
+   "pump.fun weekly": 93
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "625wG4VcFGBqAb8YthfzfNxFoEWyoa8q8sgFBwaiquNS": {
   "name": "gigafishelusive",
@@ -59433,13 +59834,14 @@
   "name": "0xKakarot",
   "days": {
    "pump.fun daily": [
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "pump.fun daily": 65
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
  },
  "DWE8B5e5xjMXHivTy64woMXVgSs1wKJsfM2Fe8FSgUXT": {
   "name": "PLB",
@@ -59565,12 +59967,325 @@
   "name": "Preston",
   "days": {
    "kolscan daily": [
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   "best": {
    "kolscan daily": 17
   },
-  "last_seen": 1797335998
+  "last_seen": 1797400584
+ },
+ "JJL82B7LtMWAPtGgpxYfmAtFwVKyoFfeTsGRkwDG6Yf": {
+  "name": "DeadManRolln",
+  "days": {
+   "pump.fun daily": [
+    "2026-12-16"
+   ],
+   "pump.fun weekly": [
+    "2026-12-16"
+   ]
+  },
+  "best": {
+   "pump.fun daily": 16,
+   "pump.fun weekly": 41
+  },
+  "last_seen": 1797400584
+ },
+ "8LH1kV66fNC38x3U4QPDcBMyrkV4tAEqtJzbu4D6DmDZ": {
+  "name": "ryebread17",
+  "days": {
+   "pump.fun daily": [
+    "2026-12-16"
+   ],
+   "pump.fun weekly": [
+    "2026-12-16"
+   ]
+  },
+  "best": {
+   "pump.fun daily": 21,
+   "pump.fun weekly": 65
+  },
+  "last_seen": 1797400584
+ },
+ "FNTZ6XYYP7F6Yer6ARrqkrSo9j7CduR3H7dNxTBmebR3": {
+  "name": "blockatlas",
+  "days": {
+   "pump.fun daily": [
+    "2026-12-16"
+   ],
+   "pump.fun weekly": [
+    "2026-12-16"
+   ]
+  },
+  "best": {
+   "pump.fun daily": 35,
+   "pump.fun weekly": 91
+  },
+  "last_seen": 1797400584
+ },
+ "91T7GLdJV8WTKHpTwuUKQkEudTcrJnZQhuUJtufh9Ezg": {
+  "name": "cantfindtheclit",
+  "days": {
+   "pump.fun daily": [
+    "2026-12-16"
+   ]
+  },
+  "best": {
+   "pump.fun daily": 39
+  },
+  "last_seen": 1797400584
+ },
+ "HTaXq8pgJni7AFb1q4DKFhy6thAJe9X724sUk7zKuUKC": {
+  "name": "achinesequant",
+  "days": {
+   "pump.fun daily": [
+    "2026-12-16"
+   ]
+  },
+  "best": {
+   "pump.fun daily": 49
+  },
+  "last_seen": 1797400584
+ },
+ "5Nky6uHEpufa3TWYnBeq2wdAoj5AJzcuQno5bFGqvRGi": {
+  "name": "basedorcaaddict",
+  "days": {
+   "pump.fun daily": [
+    "2026-12-16"
+   ]
+  },
+  "best": {
+   "pump.fun daily": 50
+  },
+  "last_seen": 1797400584
+ },
+ "73ZuZCVJ7wJt8UQ6Mv3rbNU8oNJZFsgvFnJXdKSy88Sw": {
+  "name": "CharmSageBagel",
+  "days": {
+   "pump.fun daily": [
+    "2026-12-16"
+   ]
+  },
+  "best": {
+   "pump.fun daily": 51
+  },
+  "last_seen": 1797400584
+ },
+ "6PX4xuN4TLPCL2GqtUZf2Q6iTjwfGbc9vcK33sinN3wP": {
+  "name": "itsgambino",
+  "days": {
+   "pump.fun daily": [
+    "2026-12-16"
+   ]
+  },
+  "best": {
+   "pump.fun daily": 53
+  },
+  "last_seen": 1797400584
+ },
+ "7mr814AYoQ786LY6bJBUEJNbCESnWRpN9HRShnrCoFe3": {
+  "name": "MrPluto6900",
+  "days": {
+   "pump.fun daily": [
+    "2026-12-16"
+   ]
+  },
+  "best": {
+   "pump.fun daily": 54
+  },
+  "last_seen": 1797400584
+ },
+ "2ZFwwpLvpt6NkJ8y1BpncvrAfz6bStw67PE8fNrSZLuW": {
+  "name": "redemptionarccc",
+  "days": {
+   "pump.fun daily": [
+    "2026-12-16"
+   ]
+  },
+  "best": {
+   "pump.fun daily": 55
+  },
+  "last_seen": 1797400584
+ },
+ "7ND9R8xWhK71nySLWXzv5rYQ3htgFhRAXmQeQFLCq27s": {
+  "name": "wood",
+  "days": {
+   "pump.fun daily": [
+    "2026-12-16"
+   ]
+  },
+  "best": {
+   "pump.fun daily": 58
+  },
+  "last_seen": 1797400584
+ },
+ "CJY5i5BSxQg7P8uyHuCjwWBh2bAxda3mDpLch2mnDS9Q": {
+  "name": "cutemeow",
+  "days": {
+   "pump.fun daily": [
+    "2026-12-16"
+   ]
+  },
+  "best": {
+   "pump.fun daily": 59
+  },
+  "last_seen": 1797400584
+ },
+ "FXx5Kpv7a2xSc8hsrfqdBGRbBSmy4iZCxvuZVZG2wAL3": {
+  "name": "playboisniper",
+  "days": {
+   "pump.fun daily": [
+    "2026-12-16"
+   ]
+  },
+  "best": {
+   "pump.fun daily": 62
+  },
+  "last_seen": 1797400584
+ },
+ "EtgtFpsvcTduWEHGZAh5CPLA9UsBfBnAS8p6bxxWZ4jo": {
+  "name": "HornThunderIdea",
+  "days": {
+   "pump.fun daily": [
+    "2026-12-16"
+   ]
+  },
+  "best": {
+   "pump.fun daily": 67
+  },
+  "last_seen": 1797400584
+ },
+ "92uMPRRb6CFc3AB6fmXFavGMw41hVvyx5z88pTAqxf4a": {
+  "name": "Maximus_max0",
+  "days": {
+   "pump.fun daily": [
+    "2026-12-16"
+   ]
+  },
+  "best": {
+   "pump.fun daily": 76
+  },
+  "last_seen": 1797400584
+ },
+ "FqsSZstKZmDKchVLaJda45Y637NVAFCcznQyzJ8cZEnG": {
+  "name": "rektvapor",
+  "days": {
+   "pump.fun daily": [
+    "2026-12-16"
+   ]
+  },
+  "best": {
+   "pump.fun daily": 78
+  },
+  "last_seen": 1797400584
+ },
+ "GFW7cVjYXNFUSwQ6BthFrRFXuon1AypCf213kVY8qmN4": {
+  "name": "slomapi",
+  "days": {
+   "pump.fun daily": [
+    "2026-12-16"
+   ]
+  },
+  "best": {
+   "pump.fun daily": 85
+  },
+  "last_seen": 1797400584
+ },
+ "D8zJP49zLkXCBpQ8hB8BKcPjF9DRrGfRUVbuiEoKZvCF": {
+  "name": "icyotter08139",
+  "days": {
+   "pump.fun daily": [
+    "2026-12-16"
+   ]
+  },
+  "best": {
+   "pump.fun daily": 96
+  },
+  "last_seen": 1797400584
+ },
+ "5nwZ624vGt1CeiPJT8q9bG56MoLzXyMa7DNTcNb4e6YP": {
+  "name": "rawstarfish6854",
+  "days": {
+   "pump.fun daily": [
+    "2026-12-16"
+   ]
+  },
+  "best": {
+   "pump.fun daily": 98
+  },
+  "last_seen": 1797400584
+ },
+ "9FXC3TmqVKArPo9hY3YfTAtqBTRv8BGgfypMvpcUBXRo": {
+  "name": "StrongSoapyBeet",
+  "days": {
+   "pump.fun daily": [
+    "2026-12-16"
+   ]
+  },
+  "best": {
+   "pump.fun daily": 99
+  },
+  "last_seen": 1797400584
+ },
+ "9onwB5w4Rzug88e3msoeiuVP9KwZnBCL3hcNC69nbLWU": {
+  "name": "YNWACRYPTO",
+  "days": {
+   "pump.fun weekly": [
+    "2026-12-16"
+   ]
+  },
+  "best": {
+   "pump.fun weekly": 85
+  },
+  "last_seen": 1797400584
+ },
+ "3pSaSmMTfds773Xdzka4q4K4ygxLFoQFZQwtB88nKpWa": {
+  "name": "ilysmshawty",
+  "days": {
+   "pump.fun monthly": [
+    "2026-12-16"
+   ]
+  },
+  "best": {
+   "pump.fun monthly": 74
+  },
+  "last_seen": 1797400584
+ },
+ "qzzz1t5KLzeXqwQooh7pH1ADJoq2xRKQxT7gaLfDpBN": {
+  "name": "tropz",
+  "days": {
+   "pump.fun monthly": [
+    "2026-12-16"
+   ]
+  },
+  "best": {
+   "pump.fun monthly": 83
+  },
+  "last_seen": 1797400584
+ },
+ "DEdwtjvCs6dSadA8b6EQwCP95mXebTqMDK6wh13xhdpR": {
+  "name": "itradenewpairs",
+  "days": {
+   "pump.fun monthly": [
+    "2026-12-16"
+   ]
+  },
+  "best": {
+   "pump.fun monthly": 92
+  },
+  "last_seen": 1797400584
+ },
+ "FfA9rFK7ARmBn1r8XQvPFCDJMit7Sz7eed2P5faiUGZe": {
+  "name": "showynarwhal683",
+  "days": {
+   "pump.fun monthly": [
+    "2026-12-16"
+   ]
+  },
+  "best": {
+   "pump.fun monthly": 94
+  },
+  "last_seen": 1797400584
  }
 }
