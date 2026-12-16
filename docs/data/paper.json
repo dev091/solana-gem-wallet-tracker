@@ -1,5 +1,5 @@
 {
- "updated_at": 1797415564,
+ "updated_at": 1797451140,
  "stake_usd": 20.0,
  "fee_pct_per_side": 2.0,
  "max_hold_hours": 48,
@@ -869,6 +869,19 @@
   ]
  },
  "open": [
+  {
+   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
+   "label": "consistent decu (score 202)",
+   "tier": "BOARD",
+   "mint": "jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump",
+   "symbol": "BEANIE",
+   "opened_at": 1797451139,
+   "entry": 0.0001227,
+   "peak": 0.0001227,
+   "last": 0.0001227,
+   "price_24h": null,
+   "wallet_buy_usd": 1598.86
+  },
   {
    "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
    "label": "consistent decu (score 202)",

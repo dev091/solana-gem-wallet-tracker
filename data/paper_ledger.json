@@ -12,6 +12,19 @@
    "last": 5.315e-05,
    "price_24h": null,
    "wallet_buy_usd": 144.2
+  },
+  {
+   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
+   "label": "consistent decu (score 202)",
+   "tier": "BOARD",
+   "mint": "jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump",
+   "symbol": "BEANIE",
+   "opened_at": 1797451139,
+   "entry": 0.0001227,
+   "peak": 0.0001227,
+   "last": 0.0001227,
+   "price_24h": null,
+   "wallet_buy_usd": 1598.86
   }
  ],
  "closed": [

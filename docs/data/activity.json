@@ -1,5 +1,5 @@
 {
- "updated_at": 1797415564,
+ "updated_at": 1797451139,
  "mode": "holdings",
  "tracked": [
   {
@@ -16,7 +16,7 @@
   },
   {
    "wallet": "EqiFgyNw6kgrmYstWyrP8VjKhka7XEmKTZzHSmwpr1Zb",
-   "label": "consistent banval (score 173)",
+   "label": "consistent ban (score 174)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -28,13 +28,13 @@
   },
   {
    "wallet": "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM",
-   "label": "consistent Schoen (score 133)",
+   "label": "consistent Schoen (score 134)",
    "tier": "BOARD",
    "gems": 0
   },
   {
    "wallet": "BQVz7fQ1WsQmSTMY3umdPEPPTm1sdcBcX9sP7o6kPRmB",
-   "label": "consistent Limfork.eth (score 132)",
+   "label": "consistent Limfork.eth (score 133)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -99,8 +99,8 @@
    "gems": 0
   },
   {
-   "wallet": "5Nky6uHEpufa3TWYnBeq2wdAoj5AJzcuQno5bFGqvRGi",
-   "label": "small-money winner basedorcaaddict",
+   "wallet": "1mPyvAY5p9SHkg26GJpzumgvSfHvh9jK9qqwXoELfB8",
+   "label": "small-money winner tinci",
    "tier": "BOARD",
    "gems": 0
   },
@@ -111,31 +111,46 @@
    "gems": 0
   },
   {
-   "wallet": "92uMPRRb6CFc3AB6fmXFavGMw41hVvyx5z88pTAqxf4a",
-   "label": "small-money winner Maximus_max0",
+   "wallet": "5Nky6uHEpufa3TWYnBeq2wdAoj5AJzcuQno5bFGqvRGi",
+   "label": "small-money winner basedorcaaddict",
    "tier": "BOARD",
    "gems": 0
   },
   {
-   "wallet": "EtgtFpsvcTduWEHGZAh5CPLA9UsBfBnAS8p6bxxWZ4jo",
-   "label": "small-money winner HornThunderIdea",
+   "wallet": "9ozDKdTXzWYSG5b1WueqrzY2DWDWRVhWVJQKKcYhc1du",
+   "label": "small-money winner Noctis0613",
    "tier": "BOARD",
    "gems": 0
   },
   {
-   "wallet": "6PX4xuN4TLPCL2GqtUZf2Q6iTjwfGbc9vcK33sinN3wP",
-   "label": "small-money winner itsgambino",
+   "wallet": "HXpkeNAY4LxYCvfBrUe2dFVcHbXdgWJ2nbYjuq9QRCMd",
+   "label": "small-money winner T_Bone_Tyler",
    "tier": "BOARD",
    "gems": 0
   },
   {
-   "wallet": "8LH1kV66fNC38x3U4QPDcBMyrkV4tAEqtJzbu4D6DmDZ",
-   "label": "small-money winner ryebread17",
+   "wallet": "DkSQdQVD1V4E4k4ocU8U27BCePNAYEPrqbQDAnDh5BQ7",
+   "label": "small-money winner UniMia",
    "tier": "BOARD",
    "gems": 0
   }
  ],
  "events": [
+  {
+   "ts": 1797450661,
+   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
+   "label": "consistent decu (score 202)",
+   "tier": "BOARD",
+   "gems": 0,
+   "side": "buy",
+   "mint": "jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump",
+   "tokens": 13030677.244818,
+   "usd": 1598.86,
+   "symbol": "BEANIE",
+   "price": 0.0001227,
+   "market_cap": 122543.0,
+   "liquidity": 30302.3
+  },
   {
    "ts": 1797415082,
    "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
@@ -4620,21 +4635,6 @@
    "price": 1.003e-05,
    "market_cap": 10036.49,
    "liquidity": null
-  },
-  {
-   "ts": 1795112210,
-   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
-   "label": "consistent decu (score 119)",
-   "tier": "BOARD",
-   "gems": 0,
-   "side": "buy",
-   "mint": "FiMzvVj3Je7tmmN5mGzyVjUVKLcsU3JmaouhR5qnCMeg",
-   "tokens": 14295206.96361,
-   "usd": 677.31,
-   "symbol": "UNKNOWN",
-   "price": 4.738e-05,
-   "market_cap": 47383.0,
-   "liquidity": 27982.51
   }
  ],
  "consensus": []
