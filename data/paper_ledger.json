@@ -2,29 +2,16 @@
  "open": [
   {
    "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
-   "label": "consistent notdecu (score 194)",
+   "label": "consistent decu (score 202)",
    "tier": "BOARD",
-   "mint": "BNhmjoeKUFLStgo9jNLCbbe8kfcQrbe8trDF4FhL2ig1",
+   "mint": "Afb6Jn1rWm32b9bJZyB15UEWtFR6CwkuMFzHmyBH9iq6",
    "symbol": "UNKNOWN",
-   "opened_at": 1797230771,
-   "entry": 5.612e-05,
-   "peak": 5.612e-05,
-   "last": 5.612e-05,
-   "price_24h": 5.612e-05,
-   "wallet_buy_usd": 163.35
-  },
-  {
-   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
-   "label": "consistent notdecu (score 194)",
-   "tier": "BOARD",
-   "mint": "Haxq9SiBxD6HWHtuhYYvtijRHF2Ua9ZwCPyLtSQ2Gq77",
-   "symbol": "Hax",
-   "opened_at": 1797230771,
-   "entry": 0.1664,
-   "peak": 0.1664,
-   "last": 3.048e-05,
-   "price_24h": 3.048e-05,
-   "wallet_buy_usd": 369.74
+   "opened_at": 1797415564,
+   "entry": 5.315e-05,
+   "peak": 5.315e-05,
+   "last": 5.315e-05,
+   "price_24h": null,
+   "wallet_buy_usd": 144.2
   }
  ],
  "closed": [
@@ -16700,6 +16687,48 @@
     "mirror": 0.9604,
     "tp2x_half": 0.9604,
     "hold_24h": 0.9604
+   }
+  },
+  {
+   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
+   "label": "consistent notdecu (score 194)",
+   "tier": "BOARD",
+   "mint": "BNhmjoeKUFLStgo9jNLCbbe8kfcQrbe8trDF4FhL2ig1",
+   "symbol": "UNKNOWN",
+   "opened_at": 1797230771,
+   "entry": 5.612e-05,
+   "peak": 5.612e-05,
+   "last": 5.612e-05,
+   "price_24h": 5.612e-05,
+   "wallet_buy_usd": 163.35,
+   "closed_at": 1797415564,
+   "exit": 5.612e-05,
+   "reason": "48h limit",
+   "returns": {
+    "mirror": 0.9604,
+    "tp2x_half": 0.9604,
+    "hold_24h": 0.9604
+   }
+  },
+  {
+   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
+   "label": "consistent notdecu (score 194)",
+   "tier": "BOARD",
+   "mint": "Haxq9SiBxD6HWHtuhYYvtijRHF2Ua9ZwCPyLtSQ2Gq77",
+   "symbol": "Hax",
+   "opened_at": 1797230771,
+   "entry": 0.1664,
+   "peak": 0.1664,
+   "last": 3.002e-05,
+   "price_24h": 3.048e-05,
+   "wallet_buy_usd": 369.74,
+   "closed_at": 1797415564,
+   "exit": 3.002e-05,
+   "reason": "48h limit",
+   "returns": {
+    "mirror": 0.0002,
+    "tp2x_half": 0.0002,
+    "hold_24h": 0.0002
    }
   }
  ]
