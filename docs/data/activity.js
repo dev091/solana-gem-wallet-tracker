@@ -1,5 +1,5 @@
 window.GEM_ACTIVITY = {
- "updated_at": 1797493357,
+ "updated_at": 1797518668,
  "mode": "holdings",
  "tracked": [
   {
@@ -52,7 +52,7 @@ window.GEM_ACTIVITY = {
   },
   {
    "wallet": "95TWoKkvv2z85EXBzd2z6NwbxH2f54AvwuCA9x3NoKep",
-   "label": "consistent killuacooks (score 114)",
+   "label": "consistent Killua (score 115)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -99,8 +99,8 @@ window.GEM_ACTIVITY = {
    "gems": 0
   },
   {
-   "wallet": "9ua7wRTk1oMEiM7ZBtGfwaE2YZuny7qZRyKGznyvNwoB",
-   "label": "small-money winner DegenBarbie",
+   "wallet": "7otAjzvgiyqdBc6ViBioozAqwcozbC6obN617j95EFCk",
+   "label": "small-money winner CakeSeenLumber",
    "tier": "BOARD",
    "gems": 0
   }
