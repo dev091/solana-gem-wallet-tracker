@@ -1,5 +1,5 @@
 window.GEM_ACTIVITY = {
- "updated_at": 1797470739,
+ "updated_at": 1797493357,
  "mode": "holdings",
  "tracked": [
   {
@@ -64,7 +64,7 @@ window.GEM_ACTIVITY = {
   },
   {
    "wallet": "J23qr98GjGJJqKq9CBEnyRhHbmkaVxtTJNNxKu597wsA",
-   "label": "consistent gr3gg (score 103)",
+   "label": "consistent gr3g (score 104)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -99,32 +99,8 @@ window.GEM_ACTIVITY = {
    "gems": 0
   },
   {
-   "wallet": "h4fgp49aXoUPzNLQanw6iDJhHy8LMtYLhJBVigTUqy1",
-   "label": "small-money winner Xenith2001",
-   "tier": "BOARD",
-   "gems": 0
-  },
-  {
-   "wallet": "AxermZ1UX2xm6YMMQVDNYqtaz2rqcKwHWccM224wM2TC",
-   "label": "small-money winner XBORZ",
-   "tier": "BOARD",
-   "gems": 0
-  },
-  {
    "wallet": "9ua7wRTk1oMEiM7ZBtGfwaE2YZuny7qZRyKGznyvNwoB",
    "label": "small-money winner DegenBarbie",
-   "tier": "BOARD",
-   "gems": 0
-  },
-  {
-   "wallet": "5o3kAZLwEzNF1kfVv8JSEqv6sSB88pZbHxF1oYTxgXzG",
-   "label": "small-money winner neodot",
-   "tier": "BOARD",
-   "gems": 0
-  },
-  {
-   "wallet": "FKVMaXGRc8XhzaUUsRe3DkW9TJUPVqjRg17fRM8fqwUk",
-   "label": "small-money winner TheHodlMargin",
    "tier": "BOARD",
    "gems": 0
   }
