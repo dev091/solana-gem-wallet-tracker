@@ -1,5 +1,5 @@
 window.GEM_ACTIVITY = {
- "updated_at": 1797518668,
+ "updated_at": 1797548653,
  "mode": "holdings",
  "tracked": [
   {
@@ -16,7 +16,7 @@ window.GEM_ACTIVITY = {
   },
   {
    "wallet": "EqiFgyNw6kgrmYstWyrP8VjKhka7XEmKTZzHSmwpr1Zb",
-   "label": "consistent banval (score 175)",
+   "label": "consistent ban (score 176)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -45,14 +45,14 @@ window.GEM_ACTIVITY = {
    "gems": 0
   },
   {
-   "wallet": "2X4H5Y9C4Fy6Pf3wpq8Q4gMvLcWvfrrwDv2bdR8AAwQv",
-   "label": "consistent Orange (score 116)",
+   "wallet": "95TWoKkvv2z85EXBzd2z6NwbxH2f54AvwuCA9x3NoKep",
+   "label": "consistent Killua (score 116)",
    "tier": "BOARD",
    "gems": 0
   },
   {
-   "wallet": "95TWoKkvv2z85EXBzd2z6NwbxH2f54AvwuCA9x3NoKep",
-   "label": "consistent Killua (score 115)",
+   "wallet": "2X4H5Y9C4Fy6Pf3wpq8Q4gMvLcWvfrrwDv2bdR8AAwQv",
+   "label": "consistent Orange (score 116)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -64,7 +64,7 @@ window.GEM_ACTIVITY = {
   },
   {
    "wallet": "J23qr98GjGJJqKq9CBEnyRhHbmkaVxtTJNNxKu597wsA",
-   "label": "consistent gr3g (score 104)",
+   "label": "consistent gr3g (score 106)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -99,8 +99,8 @@ window.GEM_ACTIVITY = {
    "gems": 0
   },
   {
-   "wallet": "7otAjzvgiyqdBc6ViBioozAqwcozbC6obN617j95EFCk",
-   "label": "small-money winner CakeSeenLumber",
+   "wallet": "Gjbke3H6yVUhR2vdYQYccGezuC8hDG6QKQwRwRGVvmke",
+   "label": "small-money winner nilsumthing",
    "tier": "BOARD",
    "gems": 0
   }
