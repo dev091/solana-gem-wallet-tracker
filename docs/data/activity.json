@@ -1,10 +1,10 @@
 {
- "updated_at": 1797606830,
+ "updated_at": 1797623529,
  "mode": "holdings",
  "tracked": [
   {
    "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
-   "label": "consistent decu (score 208)",
+   "label": "consistent decu (score 209)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -16,7 +16,7 @@
   },
   {
    "wallet": "EqiFgyNw6kgrmYstWyrP8VjKhka7XEmKTZzHSmwpr1Zb",
-   "label": "consistent ban (score 178)",
+   "label": "consistent banval (score 178)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -46,7 +46,7 @@
   },
   {
    "wallet": "95TWoKkvv2z85EXBzd2z6NwbxH2f54AvwuCA9x3NoKep",
-   "label": "consistent Killua (score 119)",
+   "label": "consistent killuacooks (score 119)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -58,13 +58,13 @@
   },
   {
    "wallet": "F9zT1F46HAoPanR4NC1Yw7TyP8Z9tCavTe48mrzK7aN4",
-   "label": "consistent cubby1x (score 111)",
+   "label": "consistent cubby1x (score 112)",
    "tier": "BOARD",
    "gems": 0
   },
   {
    "wallet": "J23qr98GjGJJqKq9CBEnyRhHbmkaVxtTJNNxKu597wsA",
-   "label": "consistent gr3g (score 109)",
+   "label": "consistent gr3gg (score 109)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -111,19 +111,58 @@
    "gems": 0
   },
   {
-   "wallet": "3tnR39tbwyJ3sDKVboBNF6NKD5xRHmp4Gb8WoHcHbtkh",
-   "label": "small-money winner LoadingStill",
-   "tier": "BOARD",
-   "gems": 0
-  },
-  {
-   "wallet": "8q74CFcDYMWMf6fgAvrXudHax4VDuX51YThogpZiq41W",
-   "label": "small-money winner Structural",
+   "wallet": "BbhiJ5XYbRiGePHf6SzWSkxYTWVaY2XyBNmV5NMohK3u",
+   "label": "small-money winner Steven10086",
    "tier": "BOARD",
    "gems": 0
   }
  ],
  "events": [
+  {
+   "ts": 1797623120,
+   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
+   "label": "consistent decu (score 209)",
+   "tier": "BOARD",
+   "gems": 0,
+   "side": "buy",
+   "mint": "4tEzV3S6ShTUHruYvexh8HyBkGUrXwbMFomUDHuZyz8q",
+   "tokens": 31972250.118687,
+   "usd": 62.57,
+   "symbol": "CHERNOBYL",
+   "price": 1.957e-06,
+   "market_cap": 1957.12,
+   "liquidity": null
+  },
+  {
+   "ts": 1797623120,
+   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
+   "label": "consistent decu (score 209)",
+   "tier": "BOARD",
+   "gems": 0,
+   "side": "buy",
+   "mint": "2xXxeQC6DE5g1wmZ4egGcWn9DunU5rNVzbnA2efevWVs",
+   "tokens": 3927429.731868,
+   "usd": 222.96,
+   "symbol": "UNKNOWN",
+   "price": 5.677e-05,
+   "market_cap": 56779.0,
+   "liquidity": 27081.86
+  },
+  {
+   "ts": 1797623120,
+   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
+   "label": "consistent decu (score 209)",
+   "tier": "BOARD",
+   "gems": 0,
+   "side": "buy",
+   "mint": "EGR4Sqcj2himkHEb1TMarPyxBdna7yoAH7A1HAwKqr1v",
+   "tokens": 3979253.979986,
+   "usd": 233.74,
+   "symbol": "UNKNOWN",
+   "price": 5.874e-05,
+   "market_cap": 58747.0,
+   "liquidity": 27545.39
+  },
   {
    "ts": 1797470275,
    "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
@@ -4578,51 +4617,6 @@
    "price": 4.554e-05,
    "market_cap": 45543.0,
    "liquidity": 26182.47
-  },
-  {
-   "ts": 1795193884,
-   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
-   "label": "consistent decu (score 120)",
-   "tier": "BOARD",
-   "gems": 0,
-   "side": "buy",
-   "mint": "xMbHkDe624eAaT4y7sgaeE2moQohKuTyRe1gaRzydGC",
-   "tokens": 13093857.508674,
-   "usd": 633.09,
-   "symbol": "UNKNOWN",
-   "price": 4.835e-05,
-   "market_cap": 48353.0,
-   "liquidity": 27799.24
-  },
-  {
-   "ts": 1795193884,
-   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
-   "label": "consistent decu (score 120)",
-   "tier": "BOARD",
-   "gems": 0,
-   "side": "buy",
-   "mint": "BhR6WwhKWTniq59jji9BQZYhnso8zNhHzXQ3qtmSaNWg",
-   "tokens": 15624494.638287,
-   "usd": 703.26,
-   "symbol": "UNKNOWN",
-   "price": 4.501e-05,
-   "market_cap": 45015.0,
-   "liquidity": 26075.94
-  },
-  {
-   "ts": 1795193884,
-   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
-   "label": "consistent decu (score 120)",
-   "tier": "BOARD",
-   "gems": 0,
-   "side": "buy",
-   "mint": "5G3tV6sKRY5Y86wuR5MLySi7tKhoxUoozJRAKaMXNDa5",
-   "tokens": 12859738.951947,
-   "usd": 591.93,
-   "symbol": "UNKNOWN",
-   "price": 4.603e-05,
-   "market_cap": 46038.0,
-   "liquidity": 26474.38
   }
  ],
  "consensus": []
