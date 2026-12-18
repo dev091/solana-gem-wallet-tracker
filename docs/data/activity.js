@@ -1,5 +1,5 @@
 window.GEM_ACTIVITY = {
- "updated_at": 1797623529,
+ "updated_at": 1797636575,
  "mode": "holdings",
  "tracked": [
   {
@@ -22,7 +22,7 @@ window.GEM_ACTIVITY = {
   },
   {
    "wallet": "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM",
-   "label": "consistent Schoen (score 140)",
+   "label": "consistent Schoen (score 141)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -64,7 +64,7 @@ window.GEM_ACTIVITY = {
   },
   {
    "wallet": "J23qr98GjGJJqKq9CBEnyRhHbmkaVxtTJNNxKu597wsA",
-   "label": "consistent gr3gg (score 109)",
+   "label": "consistent gr3gg (score 110)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -99,8 +99,8 @@ window.GEM_ACTIVITY = {
    "gems": 0
   },
   {
-   "wallet": "Gjbke3H6yVUhR2vdYQYccGezuC8hDG6QKQwRwRGVvmke",
-   "label": "small-money winner nilsumthing",
+   "wallet": "DZXsqtnPiQjkuVgYpM3gzcHfiee85eLXigMSe7qCKnR8",
+   "label": "small-money winner PAPASEVEN",
    "tier": "BOARD",
    "gems": 0
   },
@@ -111,13 +111,34 @@ window.GEM_ACTIVITY = {
    "gems": 0
   },
   {
-   "wallet": "BbhiJ5XYbRiGePHf6SzWSkxYTWVaY2XyBNmV5NMohK3u",
-   "label": "small-money winner Steven10086",
+   "wallet": "Gjbke3H6yVUhR2vdYQYccGezuC8hDG6QKQwRwRGVvmke",
+   "label": "small-money winner nilsumthing",
+   "tier": "BOARD",
+   "gems": 0
+  },
+  {
+   "wallet": "3btG5PJT6Abv4YtKBj9BHGhqrecvNo4jJLA8WQ3Nvy5N",
+   "label": "small-money winner rust_",
    "tier": "BOARD",
    "gems": 0
   }
  ],
  "events": [
+  {
+   "ts": 1797636143,
+   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
+   "label": "consistent decu (score 209)",
+   "tier": "BOARD",
+   "gems": 0,
+   "side": "sell",
+   "mint": "4tEzV3S6ShTUHruYvexh8HyBkGUrXwbMFomUDHuZyz8q",
+   "tokens": 31972250.118687,
+   "usd": 52.27,
+   "symbol": "CHERNOBYL",
+   "price": 1.635e-06,
+   "market_cap": 1635.25,
+   "liquidity": null
+  },
   {
    "ts": 1797623120,
    "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
@@ -4602,21 +4623,6 @@ window.GEM_ACTIVITY = {
    "price": 4.021e-06,
    "market_cap": 4021.43,
    "liquidity": null
-  },
-  {
-   "ts": 1795193884,
-   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
-   "label": "consistent decu (score 120)",
-   "tier": "BOARD",
-   "gems": 0,
-   "side": "buy",
-   "mint": "BYBX38PA8m9mzrwUBnge98ZNvzriVBXwoa8ZhyofPxzN",
-   "tokens": 14819518.701792,
-   "usd": 674.88,
-   "symbol": "UNKNOWN",
-   "price": 4.554e-05,
-   "market_cap": 45543.0,
-   "liquidity": 26182.47
   }
  ],
  "consensus": []

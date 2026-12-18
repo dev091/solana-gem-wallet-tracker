@@ -9,7 +9,7 @@
    "opened_at": 1797470739,
    "entry": 44633.56,
    "peak": 47109.75,
-   "last": 45773.5,
+   "last": 45593.54,
    "price_24h": 47109.75,
    "wallet_buy_usd": 45.86
   },
@@ -22,7 +22,7 @@
    "opened_at": 1797623529,
    "entry": 5.874e-05,
    "peak": 5.874e-05,
-   "last": 5.874e-05,
+   "last": 5.858e-05,
    "price_24h": null,
    "wallet_buy_usd": 233.74
   },
@@ -35,22 +35,9 @@
    "opened_at": 1797623529,
    "entry": 5.677e-05,
    "peak": 5.677e-05,
-   "last": 5.677e-05,
+   "last": 5.639e-05,
    "price_24h": null,
    "wallet_buy_usd": 222.96
-  },
-  {
-   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
-   "label": "consistent decu (score 209)",
-   "tier": "BOARD",
-   "mint": "4tEzV3S6ShTUHruYvexh8HyBkGUrXwbMFomUDHuZyz8q",
-   "symbol": "CHERNOBYL",
-   "opened_at": 1797623529,
-   "entry": 1.957e-06,
-   "peak": 1.957e-06,
-   "last": 1.957e-06,
-   "price_24h": null,
-   "wallet_buy_usd": 62.57
   }
  ],
  "closed": [
@@ -16810,6 +16797,27 @@
     "mirror": 0.998,
     "tp2x_half": 0.998,
     "hold_24h": 0.9987
+   }
+  },
+  {
+   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
+   "label": "consistent decu (score 209)",
+   "tier": "BOARD",
+   "mint": "4tEzV3S6ShTUHruYvexh8HyBkGUrXwbMFomUDHuZyz8q",
+   "symbol": "CHERNOBYL",
+   "opened_at": 1797623529,
+   "entry": 1.957e-06,
+   "peak": 1.957e-06,
+   "last": 1.957e-06,
+   "price_24h": 1.635e-06,
+   "wallet_buy_usd": 62.57,
+   "closed_at": 1797636575,
+   "exit": 1.635e-06,
+   "reason": "wallet sold",
+   "returns": {
+    "mirror": 0.8024,
+    "tp2x_half": 0.8024,
+    "hold_24h": 0.8024
    }
   }
  ]
