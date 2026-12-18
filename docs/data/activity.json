@@ -1,5 +1,5 @@
 {
- "updated_at": 1797559626,
+ "updated_at": 1797606830,
  "mode": "holdings",
  "tracked": [
   {
@@ -10,7 +10,7 @@
   },
   {
    "wallet": "ardinRsN1mNYVeoJWTBsWeYeXvuR9UUDGMsCDKpb6AT",
-   "label": "consistent trunoest (score 195)",
+   "label": "consistent trunoest (score 196)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -22,7 +22,7 @@
   },
   {
    "wallet": "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM",
-   "label": "consistent schoen (score 139)",
+   "label": "consistent Schoen (score 140)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -75,14 +75,14 @@
    "gems": 0
   },
   {
-   "wallet": "EeXvxkcGqMDZeTaVeawzxm9mbzZwqDUMmfG3bF7uzumH",
-   "label": "consistent milito (score 99)",
+   "wallet": "pXGQ6J2ziRCvmYSLTT55FASf2jSHeCD6gju5xka31yV",
+   "label": "consistent daddychilllll (score 100)",
    "tier": "BOARD",
    "gems": 0
   },
   {
-   "wallet": "pXGQ6J2ziRCvmYSLTT55FASf2jSHeCD6gju5xka31yV",
-   "label": "consistent daddychilllll (score 99)",
+   "wallet": "EeXvxkcGqMDZeTaVeawzxm9mbzZwqDUMmfG3bF7uzumH",
+   "label": "consistent milito (score 99)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -107,6 +107,18 @@
   {
    "wallet": "9qRkRoHLXzD3F7vhHENUoqHFiw3JYv114MDNg6TXaCQ3",
    "label": "small-money winner NiftiesHunter",
+   "tier": "BOARD",
+   "gems": 0
+  },
+  {
+   "wallet": "3tnR39tbwyJ3sDKVboBNF6NKD5xRHmp4Gb8WoHcHbtkh",
+   "label": "small-money winner LoadingStill",
+   "tier": "BOARD",
+   "gems": 0
+  },
+  {
+   "wallet": "8q74CFcDYMWMf6fgAvrXudHax4VDuX51YThogpZiq41W",
+   "label": "small-money winner Structural",
    "tier": "BOARD",
    "gems": 0
   }
