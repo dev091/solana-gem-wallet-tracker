@@ -1,5 +1,5 @@
 window.GEM_PAPER = {
- "updated_at": 1797548653,
+ "updated_at": 1797559626,
  "stake_usd": 20.0,
  "fee_pct_per_side": 2.0,
  "max_hold_hours": 48,
@@ -877,9 +877,9 @@ window.GEM_PAPER = {
    "symbol": "WBTC",
    "opened_at": 1797470739,
    "entry": 44633.56,
-   "peak": 46079.51,
-   "last": 45777.54,
-   "price_24h": null,
+   "peak": 47109.75,
+   "last": 47109.75,
+   "price_24h": 47109.75,
    "wallet_buy_usd": 45.86
   },
   {
