@@ -1,5 +1,5 @@
 {
- "updated_at": 1797690888,
+ "updated_at": 1797706124,
  "mode": "holdings",
  "tracked": [
   {
@@ -22,7 +22,7 @@
   },
   {
    "wallet": "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM",
-   "label": "consistent schoen (score 143)",
+   "label": "consistent schoen (score 144)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -46,7 +46,7 @@
   },
   {
    "wallet": "95TWoKkvv2z85EXBzd2z6NwbxH2f54AvwuCA9x3NoKep",
-   "label": "consistent Killua (score 122)",
+   "label": "consistent killuacooks (score 122)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -75,20 +75,20 @@
    "gems": 0
   },
   {
+   "wallet": "6DQAGJT7VZPVBsuG4kn3AvpyHCEi7B2RFFvMZdbqQqqP",
+   "label": "consistent cupsey (score 100)",
+   "tier": "BOARD",
+   "gems": 0
+  },
+  {
+   "wallet": "EeXvxkcGqMDZeTaVeawzxm9mbzZwqDUMmfG3bF7uzumH",
+   "label": "consistent milito (score 100)",
+   "tier": "BOARD",
+   "gems": 0
+  },
+  {
    "wallet": "pXGQ6J2ziRCvmYSLTT55FASf2jSHeCD6gju5xka31yV",
    "label": "consistent daddychilllll (score 100)",
-   "tier": "BOARD",
-   "gems": 0
-  },
-  {
-   "wallet": "387FRwow6MKDhSwuMULhKjqeXuxoBY4BbbaSntdk9LaH",
-   "label": "consistent Shawty (score 100)",
-   "tier": "BOARD",
-   "gems": 0
-  },
-  {
-   "wallet": "6DQAGJT7VZPVBsuG4kn3AvpyHCEi7B2RFFvMZdbqQqqP",
-   "label": "consistent cupsey (score 99)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -112,6 +112,21 @@
   }
  ],
  "events": [
+  {
+   "ts": 1797705737,
+   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
+   "label": "consistent decu (score 211)",
+   "tier": "BOARD",
+   "gems": 0,
+   "side": "buy",
+   "mint": "AdNJg5qEswSKgvKMw5VQ2sZvpRSVSXHVs11To9ASm1yP",
+   "tokens": 3505465.749517,
+   "usd": 179.16,
+   "symbol": "UNKNOWN",
+   "price": 5.111e-05,
+   "market_cap": 51115.0,
+   "liquidity": 26175.44
+  },
   {
    "ts": 1797636143,
    "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
@@ -4596,21 +4611,6 @@
    "price": 0.002393,
    "market_cap": 846534589.0,
    "liquidity": 337278.31
-  },
-  {
-   "ts": 1795193884,
-   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
-   "label": "consistent decu (score 120)",
-   "tier": "BOARD",
-   "gems": 0,
-   "side": "buy",
-   "mint": "GpU5tFGEtuVUfmGTiQaE6JyNuGbTWyHiQNGqvATipump",
-   "tokens": 26669467.137135,
-   "usd": 107.24,
-   "symbol": "MILLY",
-   "price": 4.021e-06,
-   "market_cap": 4021.43,
-   "liquidity": null
   }
  ],
  "consensus": []
