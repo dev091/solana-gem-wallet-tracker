@@ -1,5 +1,5 @@
 window.GEM_ACTIVITY = {
- "updated_at": 1797669121,
+ "updated_at": 1797690888,
  "mode": "holdings",
  "tracked": [
   {
@@ -22,7 +22,7 @@ window.GEM_ACTIVITY = {
   },
   {
    "wallet": "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM",
-   "label": "consistent Schoen (score 143)",
+   "label": "consistent schoen (score 143)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -52,7 +52,7 @@ window.GEM_ACTIVITY = {
   },
   {
    "wallet": "2X4H5Y9C4Fy6Pf3wpq8Q4gMvLcWvfrrwDv2bdR8AAwQv",
-   "label": "consistent Orange (score 116)",
+   "label": "consistent Orange (score 117)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -101,12 +101,6 @@ window.GEM_ACTIVITY = {
   {
    "wallet": "Gjbke3H6yVUhR2vdYQYccGezuC8hDG6QKQwRwRGVvmke",
    "label": "small-money winner nilsumthing",
-   "tier": "BOARD",
-   "gems": 0
-  },
-  {
-   "wallet": "DB6X1L52B7dXGHpH8KyQTdkhpjqn8fknAeBmyL2dSiZZ",
-   "label": "small-money winner ErrorUpdateUser",
    "tier": "BOARD",
    "gems": 0
   },
