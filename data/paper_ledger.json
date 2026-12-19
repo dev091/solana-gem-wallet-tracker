@@ -2,19 +2,6 @@
  "open": [
   {
    "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
-   "label": "consistent decu (score 205)",
-   "tier": "BOARD",
-   "mint": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
-   "symbol": "WBTC",
-   "opened_at": 1797470739,
-   "entry": 44633.56,
-   "peak": 47109.75,
-   "last": 45593.54,
-   "price_24h": 47109.75,
-   "wallet_buy_usd": 45.86
-  },
-  {
-   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
    "label": "consistent decu (score 209)",
    "tier": "BOARD",
    "mint": "EGR4Sqcj2himkHEb1TMarPyxBdna7yoAH7A1HAwKqr1v",
@@ -16818,6 +16805,27 @@
     "mirror": 0.8024,
     "tp2x_half": 0.8024,
     "hold_24h": 0.8024
+   }
+  },
+  {
+   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
+   "label": "consistent decu (score 205)",
+   "tier": "BOARD",
+   "mint": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+   "symbol": "WBTC",
+   "opened_at": 1797470739,
+   "entry": 44633.56,
+   "peak": 47109.75,
+   "last": 46974.21,
+   "price_24h": 47109.75,
+   "wallet_buy_usd": 45.86,
+   "closed_at": 1797647718,
+   "exit": 46974.21,
+   "reason": "48h limit",
+   "returns": {
+    "mirror": 1.0108,
+    "tp2x_half": 1.0108,
+    "hold_24h": 1.0137
    }
   }
  ]
