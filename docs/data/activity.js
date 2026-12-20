@@ -1,5 +1,5 @@
 window.GEM_ACTIVITY = {
- "updated_at": 1797782368,
+ "updated_at": 1797796602,
  "mode": "holdings",
  "tracked": [
   {
@@ -52,7 +52,7 @@ window.GEM_ACTIVITY = {
   },
   {
    "wallet": "2X4H5Y9C4Fy6Pf3wpq8Q4gMvLcWvfrrwDv2bdR8AAwQv",
-   "label": "consistent Orange (score 117)",
+   "label": "consistent orange (score 120)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -99,14 +99,26 @@ window.GEM_ACTIVITY = {
    "gems": 0
   },
   {
-   "wallet": "5gicj8rKbNXnoS7dJ1FxR22tcUf7ig4uviJnSJmr8G8o",
-   "label": "small-money winner tiko",
+   "wallet": "G78vVvoP8VvZ7gPy1nT5sbcjFwbQFkcNGgy7bJwFhD1R",
+   "label": "small-money winner Runnur",
+   "tier": "BOARD",
+   "gems": 0
+  },
+  {
+   "wallet": "DSQeAaPEdWsqAYBG6wmQE3oxoCGTUVb8Xu2ouRmzixa6",
+   "label": "small-money winner four3two1",
    "tier": "BOARD",
    "gems": 0
   },
   {
    "wallet": "9VThvAJazqHVYyJpQ5WjNFuunVN8aDZaSFbiK7kSXHWZ",
    "label": "small-money winner BlueCash88",
+   "tier": "BOARD",
+   "gems": 0
+  },
+  {
+   "wallet": "8Rmbtyp628qL4stB4H5SdXX5NjS7ysvX8cjf4BaWN92d",
+   "label": "small-money winner ErkanGok",
    "tier": "BOARD",
    "gems": 0
   }
