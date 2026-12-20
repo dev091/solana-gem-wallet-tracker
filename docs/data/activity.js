@@ -1,5 +1,5 @@
 window.GEM_ACTIVITY = {
- "updated_at": 1797706124,
+ "updated_at": 1797725606,
  "mode": "holdings",
  "tracked": [
   {
@@ -22,7 +22,7 @@ window.GEM_ACTIVITY = {
   },
   {
    "wallet": "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM",
-   "label": "consistent schoen (score 144)",
+   "label": "consistent Schoen (score 144)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -34,7 +34,7 @@ window.GEM_ACTIVITY = {
   },
   {
    "wallet": "BQVz7fQ1WsQmSTMY3umdPEPPTm1sdcBcX9sP7o6kPRmB",
-   "label": "consistent Limfork.eth (score 135)",
+   "label": "consistent Limfork.eth (score 136)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -95,6 +95,12 @@ window.GEM_ACTIVITY = {
   {
    "wallet": "5qNmAbegvHXSYXE5bCCoKAANSzvqfVbCqw4w2Qsfj7fh",
    "label": "small-money winner MoEthWhale",
+   "tier": "BOARD",
+   "gems": 0
+  },
+  {
+   "wallet": "HZjidfdVzidgFCcnfqueqvBBJc68ZQJZ8qsFH9rw7AHm",
+   "label": "small-money winner 1000Blunts",
    "tier": "BOARD",
    "gems": 0
   },

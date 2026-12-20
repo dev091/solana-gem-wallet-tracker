@@ -1,5 +1,5 @@
 window.GEM_PAPER = {
- "updated_at": 1797717011,
+ "updated_at": 1797725606,
  "stake_usd": 20.0,
  "fee_pct_per_side": 2.0,
  "max_hold_hours": 48,
