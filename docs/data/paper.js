@@ -1,5 +1,5 @@
 window.GEM_PAPER = {
- "updated_at": 1797843685,
+ "updated_at": 1797878757,
  "stake_usd": 20.0,
  "fee_pct_per_side": 2.0,
  "max_hold_hours": 48,
@@ -869,6 +869,32 @@ window.GEM_PAPER = {
   ]
  },
  "open": [
+  {
+   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
+   "label": "consistent decu (score 215)",
+   "tier": "BOARD",
+   "mint": "GaK98aP68UFfNPm1323CBjLXHKmTxsKX7KRUf7gSpump",
+   "symbol": "LUCE",
+   "opened_at": 1797878756,
+   "entry": 1.242e-05,
+   "peak": 1.242e-05,
+   "last": 1.242e-05,
+   "price_24h": null,
+   "wallet_buy_usd": 292.26
+  },
+  {
+   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
+   "label": "consistent decu (score 215)",
+   "tier": "BOARD",
+   "mint": "14HmzsV2x8CZxFa9UBYhzAWhKV36xjQCB5VyRVuJpump",
+   "symbol": "USFF",
+   "opened_at": 1797878756,
+   "entry": 5.94,
+   "peak": 5.94,
+   "last": 5.94,
+   "price_24h": null,
+   "wallet_buy_usd": 30.71
+  },
   {
    "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
    "label": "consistent decu (score 211)",
