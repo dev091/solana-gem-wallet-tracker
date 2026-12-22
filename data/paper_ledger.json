@@ -9,7 +9,7 @@
    "opened_at": 1797878756,
    "entry": 1.242e-05,
    "peak": 1.242e-05,
-   "last": 1.731e-06,
+   "last": 1.758e-06,
    "price_24h": null,
    "wallet_buy_usd": 292.26
   },
@@ -21,8 +21,8 @@
    "symbol": "USFF",
    "opened_at": 1797878756,
    "entry": 5.94,
-   "peak": 6.19,
-   "last": 6.19,
+   "peak": 6.33,
+   "last": 6.33,
    "price_24h": null,
    "wallet_buy_usd": 30.71
   }
