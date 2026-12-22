@@ -1,5 +1,5 @@
 {
- "updated_at": 1797953174,
+ "updated_at": 1797973580,
  "mode": "holdings",
  "tracked": [
   {
@@ -28,7 +28,7 @@
   },
   {
    "wallet": "BQVz7fQ1WsQmSTMY3umdPEPPTm1sdcBcX9sP7o6kPRmB",
-   "label": "consistent Limfork.eth (score 143)",
+   "label": "consistent limfork (score 143)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -70,13 +70,19 @@
   },
   {
    "wallet": "6HJetMbdHBuk3mLUainxAPpBpWzDgYbHGTS2TqDAUSX2",
-   "label": "consistent LJC (score 109)",
+   "label": "consistent LJC (score 110)",
    "tier": "BOARD",
    "gems": 0
   },
   {
    "wallet": "6DQAGJT7VZPVBsuG4kn3AvpyHCEi7B2RFFvMZdbqQqqP",
-   "label": "consistent cupsey (score 107)",
+   "label": "consistent cupsey (score 108)",
+   "tier": "BOARD",
+   "gems": 0
+  },
+  {
+   "wallet": "2QrfK8gf3vBcFfuaCJbFxGk3w1JxwjamGE9aGwdQHFas",
+   "label": "consistent Thokani (score 105)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -87,14 +93,26 @@
    "gems": 0
   },
   {
-   "wallet": "2QrfK8gf3vBcFfuaCJbFxGk3w1JxwjamGE9aGwdQHFas",
-   "label": "consistent Thokani (score 104)",
+   "wallet": "HTriYQ6mCKSUV2vJmBufSTLAtxrCMw7rcg3Adev7QxLG",
+   "label": "small-money winner MewMode",
    "tier": "BOARD",
    "gems": 0
   },
   {
-   "wallet": "DRZNL2vUAmv8hU8FXZ65E7vWQtf6v6SH9kmNi5wLtDHz",
-   "label": "small-money winner dontaee",
+   "wallet": "95vxbgsrhV76xmQEM9cCMLerq1hvD7qT3zwDFCFbP1KU",
+   "label": "small-money winner imtheblob",
+   "tier": "BOARD",
+   "gems": 0
+  },
+  {
+   "wallet": "9d2SuMywtNG46JdaP681EFUimJgoJw9VMi86eaXGL147",
+   "label": "small-money winner MisterHands",
+   "tier": "BOARD",
+   "gems": 0
+  },
+  {
+   "wallet": "2vmi6fokbd2Cg6VPb3xdCH7jbTJQu9StwbWXSFcdUiSW",
+   "label": "small-money winner JohnnyFlodder",
    "tier": "BOARD",
    "gems": 0
   },
@@ -111,14 +129,8 @@
    "gems": 0
   },
   {
-   "wallet": "5HmJgXFyGnb4ogJ58vNFwqapTZQ1Wn1HpVWPtP9GTDCR",
-   "label": "small-money winner metaversejoji",
-   "tier": "BOARD",
-   "gems": 0
-  },
-  {
-   "wallet": "CN9infqC6Z1NA8SqdL9LNWFRCGnTpQmCNVfzKo7RheVH",
-   "label": "small-money winner JuiceInW3B",
+   "wallet": "9VThvAJazqHVYyJpQ5WjNFuunVN8aDZaSFbiK7kSXHWZ",
+   "label": "small-money winner BlueCash88",
    "tier": "BOARD",
    "gems": 0
   }
