@@ -1,5 +1,5 @@
 {
- "updated_at": 1797925231,
+ "updated_at": 1797953174,
  "mode": "holdings",
  "tracked": [
   {
@@ -124,6 +124,36 @@
   }
  ],
  "events": [
+  {
+   "ts": 1797952738,
+   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
+   "label": "consistent decu (score 218)",
+   "tier": "BOARD",
+   "gems": 0,
+   "side": "sell",
+   "mint": "14HmzsV2x8CZxFa9UBYhzAWhKV36xjQCB5VyRVuJpump",
+   "tokens": 5.17,
+   "usd": 35.36,
+   "symbol": "USFF",
+   "price": 6.84,
+   "market_cap": 6841247665.0,
+   "liquidity": 5252490.49
+  },
+  {
+   "ts": 1797952738,
+   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
+   "label": "consistent decu (score 218)",
+   "tier": "BOARD",
+   "gems": 0,
+   "side": "sell",
+   "mint": "GaK98aP68UFfNPm1323CBjLXHKmTxsKX7KRUf7gSpump",
+   "tokens": 23531263.497953,
+   "usd": 42.03,
+   "symbol": "LUCE",
+   "price": 1.786e-06,
+   "market_cap": 1786.48,
+   "liquidity": null
+  },
   {
    "ts": 1797878366,
    "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
@@ -4593,36 +4623,6 @@
    "price": 4.876e-05,
    "market_cap": 48761.0,
    "liquidity": 27312.01
-  },
-  {
-   "ts": 1795325633,
-   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
-   "label": "consistent decu (score 124)",
-   "tier": "BOARD",
-   "gems": 0,
-   "side": "buy",
-   "mint": "Sih3ikdENveHsd5vC4rh4WYhwubocVjRQMyvnKWZhq3",
-   "tokens": 15301498.449202,
-   "usd": 716.88,
-   "symbol": "UNKNOWN",
-   "price": 4.685e-05,
-   "market_cap": 46860.0,
-   "liquidity": 27031.11
-  },
-  {
-   "ts": 1795233489,
-   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
-   "label": "consistent decu (score 121)",
-   "tier": "BOARD",
-   "gems": 0,
-   "side": "sell",
-   "mint": "GpU5tFGEtuVUfmGTiQaE6JyNuGbTWyHiQNGqvATipump",
-   "tokens": 26669467.137135,
-   "usd": 81.69,
-   "symbol": "MILLY",
-   "price": 3.063e-06,
-   "market_cap": 3063.84,
-   "liquidity": null
   }
  ],
  "consensus": []
