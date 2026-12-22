@@ -1,10 +1,10 @@
 window.GEM_ACTIVITY = {
- "updated_at": 1797878756,
+ "updated_at": 1797901773,
  "mode": "holdings",
  "tracked": [
   {
    "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
-   "label": "consistent decu (score 215)",
+   "label": "consistent decu (score 216)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -22,13 +22,13 @@ window.GEM_ACTIVITY = {
   },
   {
    "wallet": "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM",
-   "label": "consistent Schoen (score 147)",
+   "label": "consistent Schoen (score 148)",
    "tier": "BOARD",
    "gems": 0
   },
   {
    "wallet": "BQVz7fQ1WsQmSTMY3umdPEPPTm1sdcBcX9sP7o6kPRmB",
-   "label": "consistent Limfork.eth (score 141)",
+   "label": "consistent limfork (score 141)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -82,7 +82,7 @@ window.GEM_ACTIVITY = {
   },
   {
    "wallet": "3JD7zrZVXfGozgaSrnn3GzAcGsHCM5ATazX8EqwJqZWY",
-   "label": "consistent Prop (score 103)",
+   "label": "consistent Prop (score 104)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -93,8 +93,32 @@ window.GEM_ACTIVITY = {
    "gems": 0
   },
   {
+   "wallet": "6nhskL8RVpXzWXC7mcC1UXpe3ze2p6P6og1jXVGUW88s",
+   "label": "small-money winner 6nhskL8RVpXzWXC",
+   "tier": "BOARD",
+   "gems": 0
+  },
+  {
+   "wallet": "AGf7iFBMzrvRksBZHHJJ2y3eB9yKh8kzE73s7vvkQKR8",
+   "label": "small-money winner PlaidGlitterFox",
+   "tier": "BOARD",
+   "gems": 0
+  },
+  {
    "wallet": "HnrVeq89i4d6vF1orTpwJudFdy1tLnmzwUvFqrs6Xxpt",
    "label": "small-money winner GroveGlassComb",
+   "tier": "BOARD",
+   "gems": 0
+  },
+  {
+   "wallet": "GyqxVNvrGXZzi23ardvfiajEaQdstD9rMNoLqy3kbMWE",
+   "label": "small-money winner officialpatty",
+   "tier": "BOARD",
+   "gems": 0
+  },
+  {
+   "wallet": "AYjX7q4qoAxF5UqpFW75RCVWAeZjvac4gqkEPuyhAYi4",
+   "label": "small-money winner LeanBouncyShark",
    "tier": "BOARD",
    "gems": 0
   },
@@ -105,8 +129,8 @@ window.GEM_ACTIVITY = {
    "gems": 0
   },
   {
-   "wallet": "7Vm7cue4iRyZsW5S7cF7KvBjXbY5UhL7gP3eVbSB4aoG",
-   "label": "small-money winner 0xMVK",
+   "wallet": "3HqfaJQaCjiz8nEF6wXhvxfgW7Xx7bicyYZ3fCyPqw12",
+   "label": "small-money winner MemeAutumnTenor",
    "tier": "BOARD",
    "gems": 0
   }
