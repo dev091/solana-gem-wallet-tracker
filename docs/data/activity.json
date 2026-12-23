@@ -1,5 +1,5 @@
 {
- "updated_at": 1798010665,
+ "updated_at": 1798038623,
  "mode": "holdings",
  "tracked": [
   {
@@ -58,7 +58,7 @@
   },
   {
    "wallet": "J23qr98GjGJJqKq9CBEnyRhHbmkaVxtTJNNxKu597wsA",
-   "label": "consistent gr3gg (score 121)",
+   "label": "consistent gr3gg (score 122)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -99,8 +99,26 @@
    "gems": 0
   },
   {
+   "wallet": "54A6FHDqcVEffWxqj6Fk5TgvLJtrDQQTwypUbQyGsAco",
+   "label": "small-money winner fancypantts",
+   "tier": "BOARD",
+   "gems": 0
+  },
+  {
    "wallet": "HnrVeq89i4d6vF1orTpwJudFdy1tLnmzwUvFqrs6Xxpt",
    "label": "small-money winner GroveGlassComb",
+   "tier": "BOARD",
+   "gems": 0
+  },
+  {
+   "wallet": "8SbUUkfGmF4ff9hykYqRfjZEjWh1XXEtr7N274xcQEhS",
+   "label": "small-money winner _Solaire_",
+   "tier": "BOARD",
+   "gems": 0
+  },
+  {
+   "wallet": "7cmjac2qNRQDjursDgkNbpsNAmW13warVghYpp2CCGk7",
+   "label": "small-money winner ziliivanili",
    "tier": "BOARD",
    "gems": 0
   }
