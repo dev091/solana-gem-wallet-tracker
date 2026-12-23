@@ -1,5 +1,5 @@
 window.GEM_PAPER = {
- "updated_at": 1798038623,
+ "updated_at": 1798058940,
  "stake_usd": 20.0,
  "fee_pct_per_side": 2.0,
  "max_hold_hours": 48,
@@ -868,7 +868,21 @@ window.GEM_PAPER = {
    }
   ]
  },
- "open": [],
+ "open": [
+  {
+   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
+   "label": "consistent decu (score 220)",
+   "tier": "BOARD",
+   "mint": "3vSAGAfEiS76X4qoAAiMpiw6xzug5TK3Bacc7zULpump",
+   "symbol": "VIOLET",
+   "opened_at": 1798058940,
+   "entry": 3.279e-05,
+   "peak": 3.279e-05,
+   "last": 3.279e-05,
+   "price_24h": null,
+   "wallet_buy_usd": 781.16
+  }
+ ],
  "closed": [
   {
    "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",

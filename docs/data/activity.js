@@ -1,5 +1,5 @@
 window.GEM_ACTIVITY = {
- "updated_at": 1798038623,
+ "updated_at": 1798058940,
  "mode": "holdings",
  "tracked": [
   {
@@ -99,31 +99,46 @@ window.GEM_ACTIVITY = {
    "gems": 0
   },
   {
-   "wallet": "54A6FHDqcVEffWxqj6Fk5TgvLJtrDQQTwypUbQyGsAco",
-   "label": "small-money winner fancypantts",
-   "tier": "BOARD",
-   "gems": 0
-  },
-  {
    "wallet": "HnrVeq89i4d6vF1orTpwJudFdy1tLnmzwUvFqrs6Xxpt",
    "label": "small-money winner GroveGlassComb",
    "tier": "BOARD",
    "gems": 0
   },
   {
-   "wallet": "8SbUUkfGmF4ff9hykYqRfjZEjWh1XXEtr7N274xcQEhS",
-   "label": "small-money winner _Solaire_",
+   "wallet": "CFmEqrmNMuqTmtPjg8G9wkF8JQcFco4aqwr4XRsToVTq",
+   "label": "small-money winner cfmeqrmnmuqtmtp",
    "tier": "BOARD",
    "gems": 0
   },
   {
-   "wallet": "7cmjac2qNRQDjursDgkNbpsNAmW13warVghYpp2CCGk7",
-   "label": "small-money winner ziliivanili",
+   "wallet": "9VThvAJazqHVYyJpQ5WjNFuunVN8aDZaSFbiK7kSXHWZ",
+   "label": "small-money winner BlueCash88",
+   "tier": "BOARD",
+   "gems": 0
+  },
+  {
+   "wallet": "2v8nuNmh39ktPZ2iuCMe3n93xH8HNYup7rMR6Ex19VHn",
+   "label": "small-money winner ShortOnPump",
    "tier": "BOARD",
    "gems": 0
   }
  ],
  "events": [
+  {
+   "ts": 1798058504,
+   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
+   "label": "consistent decu (score 220)",
+   "tier": "BOARD",
+   "gems": 0,
+   "side": "buy",
+   "mint": "3vSAGAfEiS76X4qoAAiMpiw6xzug5TK3Bacc7zULpump",
+   "tokens": 23823243.171824,
+   "usd": 781.16,
+   "symbol": "VIOLET",
+   "price": 3.279e-05,
+   "market_cap": 32766.0,
+   "liquidity": 12267.46
+  },
   {
    "ts": 1797952738,
    "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
@@ -4608,21 +4623,6 @@ window.GEM_ACTIVITY = {
    "price": 0.0002809,
    "market_cap": 280936991.0,
    "liquidity": 1123809.44
-  },
-  {
-   "ts": 1795325633,
-   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
-   "label": "consistent decu (score 124)",
-   "tier": "BOARD",
-   "gems": 0,
-   "side": "buy",
-   "mint": "BJPaugSgQSiQnMCJHA6pYEZk5VTH21P5dgfzwQLJmRRa",
-   "tokens": 15575631.07043,
-   "usd": 759.47,
-   "symbol": "UNKNOWN",
-   "price": 4.876e-05,
-   "market_cap": 48761.0,
-   "liquidity": 27312.01
   }
  ],
  "consensus": []
