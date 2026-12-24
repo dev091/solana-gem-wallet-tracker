@@ -1,5 +1,5 @@
 window.GEM_ACTIVITY = {
- "updated_at": 1798124230,
+ "updated_at": 1798144472,
  "mode": "holdings",
  "tracked": [
   {
@@ -28,19 +28,19 @@ window.GEM_ACTIVITY = {
   },
   {
    "wallet": "BQVz7fQ1WsQmSTMY3umdPEPPTm1sdcBcX9sP7o6kPRmB",
-   "label": "consistent Limfork.eth (score 147)",
+   "label": "consistent limfork (score 147)",
+   "tier": "BOARD",
+   "gems": 0
+  },
+  {
+   "wallet": "3VUNtVtjjx5ckUojT7UocJ5fbuAJRsNUXNfTBnPte9vC",
+   "label": "consistent buddhaaaaa (score 138)",
    "tier": "BOARD",
    "gems": 0
   },
   {
    "wallet": "GeUnv1jmtviRbR7Gu1JnXSGkUMUgFVBHuEVQVpTaUX1W",
    "label": "consistent Gladey (score 137)",
-   "tier": "BOARD",
-   "gems": 0
-  },
-  {
-   "wallet": "3VUNtVtjjx5ckUojT7UocJ5fbuAJRsNUXNfTBnPte9vC",
-   "label": "consistent buddhaaaaa (score 137)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -89,12 +89,6 @@ window.GEM_ACTIVITY = {
   {
    "wallet": "3JD7zrZVXfGozgaSrnn3GzAcGsHCM5ATazX8EqwJqZWY",
    "label": "consistent Prop (score 107)",
-   "tier": "BOARD",
-   "gems": 0
-  },
-  {
-   "wallet": "555NCk2uGgz1PU1cTiVUufTa2RnPftJR5pAht6U6cART",
-   "label": "small-money winner slurptoshi_",
    "tier": "BOARD",
    "gems": 0
   },
