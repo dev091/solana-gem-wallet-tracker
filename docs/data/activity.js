@@ -1,34 +1,34 @@
 window.GEM_ACTIVITY = {
- "updated_at": 1798058940,
+ "updated_at": 1798096258,
  "mode": "holdings",
  "tracked": [
   {
    "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
-   "label": "consistent decu (score 220)",
+   "label": "consistent decu (score 222)",
    "tier": "BOARD",
    "gems": 0
   },
   {
    "wallet": "ardinRsN1mNYVeoJWTBsWeYeXvuR9UUDGMsCDKpb6AT",
-   "label": "consistent trunoest (score 206)",
+   "label": "consistent trunoest (score 208)",
    "tier": "BOARD",
    "gems": 0
   },
   {
    "wallet": "EqiFgyNw6kgrmYstWyrP8VjKhka7XEmKTZzHSmwpr1Zb",
-   "label": "consistent ban (score 182)",
+   "label": "consistent ban (score 183)",
    "tier": "BOARD",
    "gems": 0
   },
   {
    "wallet": "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM",
-   "label": "consistent Schoen (score 148)",
+   "label": "consistent Schoen (score 150)",
    "tier": "BOARD",
    "gems": 0
   },
   {
    "wallet": "BQVz7fQ1WsQmSTMY3umdPEPPTm1sdcBcX9sP7o6kPRmB",
-   "label": "consistent Limfork.eth (score 145)",
+   "label": "consistent Limfork.eth (score 147)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -40,19 +40,19 @@ window.GEM_ACTIVITY = {
   },
   {
    "wallet": "3VUNtVtjjx5ckUojT7UocJ5fbuAJRsNUXNfTBnPte9vC",
-   "label": "consistent buddhaaaaa (score 136)",
+   "label": "consistent buddhaaaaa (score 137)",
    "tier": "BOARD",
    "gems": 0
   },
   {
    "wallet": "2X4H5Y9C4Fy6Pf3wpq8Q4gMvLcWvfrrwDv2bdR8AAwQv",
-   "label": "consistent orange (score 131)",
+   "label": "consistent orange (score 134)",
    "tier": "BOARD",
    "gems": 0
   },
   {
    "wallet": "95TWoKkvv2z85EXBzd2z6NwbxH2f54AvwuCA9x3NoKep",
-   "label": "consistent Killua (score 130)",
+   "label": "consistent Killua (score 133)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -64,31 +64,31 @@ window.GEM_ACTIVITY = {
   },
   {
    "wallet": "F9zT1F46HAoPanR4NC1Yw7TyP8Z9tCavTe48mrzK7aN4",
-   "label": "consistent cubby1x (score 118)",
-   "tier": "BOARD",
-   "gems": 0
-  },
-  {
-   "wallet": "6HJetMbdHBuk3mLUainxAPpBpWzDgYbHGTS2TqDAUSX2",
-   "label": "consistent onlyljc (score 112)",
+   "label": "consistent cubby1x (score 119)",
    "tier": "BOARD",
    "gems": 0
   },
   {
    "wallet": "6DQAGJT7VZPVBsuG4kn3AvpyHCEi7B2RFFvMZdbqQqqP",
-   "label": "consistent cupsey (score 111)",
+   "label": "consistent cupsey (score 114)",
+   "tier": "BOARD",
+   "gems": 0
+  },
+  {
+   "wallet": "6HJetMbdHBuk3mLUainxAPpBpWzDgYbHGTS2TqDAUSX2",
+   "label": "consistent onlyljc (score 114)",
    "tier": "BOARD",
    "gems": 0
   },
   {
    "wallet": "2QrfK8gf3vBcFfuaCJbFxGk3w1JxwjamGE9aGwdQHFas",
-   "label": "consistent Thokani (score 108)",
+   "label": "consistent Thokani (score 111)",
    "tier": "BOARD",
    "gems": 0
   },
   {
    "wallet": "3JD7zrZVXfGozgaSrnn3GzAcGsHCM5ATazX8EqwJqZWY",
-   "label": "consistent Prop (score 106)",
+   "label": "consistent Prop (score 107)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -105,20 +105,8 @@ window.GEM_ACTIVITY = {
    "gems": 0
   },
   {
-   "wallet": "CFmEqrmNMuqTmtPjg8G9wkF8JQcFco4aqwr4XRsToVTq",
-   "label": "small-money winner cfmeqrmnmuqtmtp",
-   "tier": "BOARD",
-   "gems": 0
-  },
-  {
    "wallet": "9VThvAJazqHVYyJpQ5WjNFuunVN8aDZaSFbiK7kSXHWZ",
    "label": "small-money winner BlueCash88",
-   "tier": "BOARD",
-   "gems": 0
-  },
-  {
-   "wallet": "2v8nuNmh39ktPZ2iuCMe3n93xH8HNYup7rMR6Ex19VHn",
-   "label": "small-money winner ShortOnPump",
    "tier": "BOARD",
    "gems": 0
   }
