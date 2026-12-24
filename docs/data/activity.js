@@ -1,5 +1,5 @@
 window.GEM_ACTIVITY = {
- "updated_at": 1798096258,
+ "updated_at": 1798124230,
  "mode": "holdings",
  "tracked": [
   {
@@ -52,7 +52,7 @@ window.GEM_ACTIVITY = {
   },
   {
    "wallet": "95TWoKkvv2z85EXBzd2z6NwbxH2f54AvwuCA9x3NoKep",
-   "label": "consistent Killua (score 133)",
+   "label": "consistent killuacooks (score 133)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -69,14 +69,14 @@ window.GEM_ACTIVITY = {
    "gems": 0
   },
   {
-   "wallet": "6DQAGJT7VZPVBsuG4kn3AvpyHCEi7B2RFFvMZdbqQqqP",
-   "label": "consistent cupsey (score 114)",
+   "wallet": "6HJetMbdHBuk3mLUainxAPpBpWzDgYbHGTS2TqDAUSX2",
+   "label": "consistent LJC (score 116)",
    "tier": "BOARD",
    "gems": 0
   },
   {
-   "wallet": "6HJetMbdHBuk3mLUainxAPpBpWzDgYbHGTS2TqDAUSX2",
-   "label": "consistent onlyljc (score 114)",
+   "wallet": "6DQAGJT7VZPVBsuG4kn3AvpyHCEi7B2RFFvMZdbqQqqP",
+   "label": "consistent cupsey (score 114)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -93,14 +93,8 @@ window.GEM_ACTIVITY = {
    "gems": 0
   },
   {
-   "wallet": "HTriYQ6mCKSUV2vJmBufSTLAtxrCMw7rcg3Adev7QxLG",
-   "label": "small-money winner MewMode",
-   "tier": "BOARD",
-   "gems": 0
-  },
-  {
-   "wallet": "HnrVeq89i4d6vF1orTpwJudFdy1tLnmzwUvFqrs6Xxpt",
-   "label": "small-money winner GroveGlassComb",
+   "wallet": "555NCk2uGgz1PU1cTiVUufTa2RnPftJR5pAht6U6cART",
+   "label": "small-money winner slurptoshi_",
    "tier": "BOARD",
    "gems": 0
   },
