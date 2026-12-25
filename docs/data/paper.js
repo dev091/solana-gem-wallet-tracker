@@ -1,5 +1,5 @@
 window.GEM_PAPER = {
- "updated_at": 1798182362,
+ "updated_at": 1798210369,
  "stake_usd": 20.0,
  "fee_pct_per_side": 2.0,
  "max_hold_hours": 48,
@@ -877,8 +877,8 @@ window.GEM_PAPER = {
    "symbol": "EMTS",
    "opened_at": 1798182362,
    "entry": 5.239e-05,
-   "peak": 5.239e-05,
-   "last": 5.239e-05,
+   "peak": 5.502e-05,
+   "last": 5.502e-05,
    "price_24h": null,
    "wallet_buy_usd": 846.36
   },
@@ -890,8 +890,8 @@ window.GEM_PAPER = {
    "symbol": "FFLM",
    "opened_at": 1798182362,
    "entry": 5.327e-05,
-   "peak": 5.327e-05,
-   "last": 5.327e-05,
+   "peak": 5.508e-05,
+   "last": 5.508e-05,
    "price_24h": null,
    "wallet_buy_usd": 1004.4
   },
@@ -903,8 +903,8 @@ window.GEM_PAPER = {
    "symbol": "EAGL",
    "opened_at": 1798182362,
    "entry": 5.154e-05,
-   "peak": 5.154e-05,
-   "last": 5.154e-05,
+   "peak": 5.284e-05,
+   "last": 5.284e-05,
    "price_24h": null,
    "wallet_buy_usd": 852.9
   },
@@ -916,8 +916,8 @@ window.GEM_PAPER = {
    "symbol": "NBLU",
    "opened_at": 1798182362,
    "entry": 5.34e-05,
-   "peak": 5.34e-05,
-   "last": 5.34e-05,
+   "peak": 5.49e-05,
+   "last": 5.49e-05,
    "price_24h": null,
    "wallet_buy_usd": 916.42
   },
@@ -929,8 +929,8 @@ window.GEM_PAPER = {
    "symbol": "VRNG",
    "opened_at": 1798182362,
    "entry": 5.173e-05,
-   "peak": 5.173e-05,
-   "last": 5.173e-05,
+   "peak": 5.274e-05,
+   "last": 5.274e-05,
    "price_24h": null,
    "wallet_buy_usd": 727.15
   },
@@ -942,8 +942,8 @@ window.GEM_PAPER = {
    "symbol": "CRBL",
    "opened_at": 1798182362,
    "entry": 5.238e-05,
-   "peak": 5.238e-05,
-   "last": 5.238e-05,
+   "peak": 5.398e-05,
+   "last": 5.398e-05,
    "price_24h": null,
    "wallet_buy_usd": 220.17
   },
@@ -955,8 +955,8 @@ window.GEM_PAPER = {
    "symbol": "MREI",
    "opened_at": 1798182362,
    "entry": 5.318e-05,
-   "peak": 5.318e-05,
-   "last": 5.318e-05,
+   "peak": 5.415e-05,
+   "last": 5.415e-05,
    "price_24h": null,
    "wallet_buy_usd": 865.39
   },
@@ -968,8 +968,8 @@ window.GEM_PAPER = {
    "symbol": "VLTN",
    "opened_at": 1798182362,
    "entry": 4.961e-05,
-   "peak": 4.961e-05,
-   "last": 4.961e-05,
+   "peak": 5.168e-05,
+   "last": 5.168e-05,
    "price_24h": null,
    "wallet_buy_usd": 636.21
   },
@@ -981,8 +981,8 @@ window.GEM_PAPER = {
    "symbol": "SVNL",
    "opened_at": 1798182362,
    "entry": 5.233e-05,
-   "peak": 5.233e-05,
-   "last": 5.233e-05,
+   "peak": 5.444e-05,
+   "last": 5.444e-05,
    "price_24h": null,
    "wallet_buy_usd": 882.6
   },
@@ -995,7 +995,7 @@ window.GEM_PAPER = {
    "opened_at": 1798058940,
    "entry": 3.279e-05,
    "peak": 3.279e-05,
-   "last": 1.536e-06,
+   "last": 1.56e-06,
    "price_24h": 1.536e-06,
    "wallet_buy_usd": 781.16
   }

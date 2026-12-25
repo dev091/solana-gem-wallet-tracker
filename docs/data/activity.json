@@ -1,10 +1,10 @@
 {
- "updated_at": 1798182362,
+ "updated_at": 1798210369,
  "mode": "holdings",
  "tracked": [
   {
    "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
-   "label": "consistent decu (score 224)",
+   "label": "consistent decu (score 225)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -16,7 +16,7 @@
   },
   {
    "wallet": "EqiFgyNw6kgrmYstWyrP8VjKhka7XEmKTZzHSmwpr1Zb",
-   "label": "consistent ban (score 183)",
+   "label": "consistent ban (score 184)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -46,7 +46,7 @@
   },
   {
    "wallet": "2X4H5Y9C4Fy6Pf3wpq8Q4gMvLcWvfrrwDv2bdR8AAwQv",
-   "label": "consistent orange (score 136)",
+   "label": "consistent orange (score 137)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -58,7 +58,7 @@
   },
   {
    "wallet": "J23qr98GjGJJqKq9CBEnyRhHbmkaVxtTJNNxKu597wsA",
-   "label": "consistent gr3gg (score 122)",
+   "label": "consistent gr3gg (score 124)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -89,6 +89,18 @@
   {
    "wallet": "3JD7zrZVXfGozgaSrnn3GzAcGsHCM5ATazX8EqwJqZWY",
    "label": "consistent Prop (score 108)",
+   "tier": "BOARD",
+   "gems": 0
+  },
+  {
+   "wallet": "CZSMHeqVj5knYULvuXjwnppZAASycXaZjzXL13QQ7b2k",
+   "label": "small-money winner GangstaPF",
+   "tier": "BOARD",
+   "gems": 0
+  },
+  {
+   "wallet": "3naoBakDeCsuGgt1GUkXxADyBq6X1j4ezL2Dk6bD1HfU",
+   "label": "small-money winner catslover34",
    "tier": "BOARD",
    "gems": 0
   },
