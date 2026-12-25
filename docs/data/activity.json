@@ -1,5 +1,5 @@
 {
- "updated_at": 1798210369,
+ "updated_at": 1798230797,
  "mode": "holdings",
  "tracked": [
   {
@@ -16,7 +16,7 @@
   },
   {
    "wallet": "EqiFgyNw6kgrmYstWyrP8VjKhka7XEmKTZzHSmwpr1Zb",
-   "label": "consistent ban (score 184)",
+   "label": "consistent ban (score 185)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -64,7 +64,7 @@
   },
   {
    "wallet": "6HJetMbdHBuk3mLUainxAPpBpWzDgYbHGTS2TqDAUSX2",
-   "label": "consistent LJC (score 120)",
+   "label": "consistent onlyljc (score 120)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -93,14 +93,38 @@
    "gems": 0
   },
   {
+   "wallet": "D6G6BsqyXEhRV9R2uXs5iPHJtA9owrPq4yfEysuuGHh",
+   "label": "small-money winner TheMeowiverse",
+   "tier": "BOARD",
+   "gems": 0
+  },
+  {
+   "wallet": "6LvhH3MnCdjcDcSLVNnWCe2LMFmKcyFnzL9TKX3qCfQx",
+   "label": "small-money winner EveningRustBoss",
+   "tier": "BOARD",
+   "gems": 0
+  },
+  {
+   "wallet": "EegB9Lb2tCH7B2yJp12gNYjHegRnnbPUx2N6z8KWW6xr",
+   "label": "small-money winner slim_k",
+   "tier": "BOARD",
+   "gems": 0
+  },
+  {
+   "wallet": "DAtJJbckkqADvpt7bhCqNHMpitYBVHfFP3ZsisNvbBTC",
+   "label": "small-money winner nigchip",
+   "tier": "BOARD",
+   "gems": 0
+  },
+  {
    "wallet": "CZSMHeqVj5knYULvuXjwnppZAASycXaZjzXL13QQ7b2k",
    "label": "small-money winner GangstaPF",
    "tier": "BOARD",
    "gems": 0
   },
   {
-   "wallet": "3naoBakDeCsuGgt1GUkXxADyBq6X1j4ezL2Dk6bD1HfU",
-   "label": "small-money winner catslover34",
+   "wallet": "YX7e4xHBWHePwDqKj2AZycs2CDH3RHVzB26D7Rkjf6E",
+   "label": "small-money winner GreenFishBadger",
    "tier": "BOARD",
    "gems": 0
   },
