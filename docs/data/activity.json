@@ -1,5 +1,5 @@
 {
- "updated_at": 1798309989,
+ "updated_at": 1798323810,
  "mode": "holdings",
  "tracked": [
   {
@@ -40,7 +40,7 @@
   },
   {
    "wallet": "2X4H5Y9C4Fy6Pf3wpq8Q4gMvLcWvfrrwDv2bdR8AAwQv",
-   "label": "consistent orange (score 140)",
+   "label": "consistent Orange (score 141)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -93,8 +93,8 @@
    "gems": 0
   },
   {
-   "wallet": "2v8nuNmh39ktPZ2iuCMe3n93xH8HNYup7rMR6Ex19VHn",
-   "label": "small-money winner ShortOnPump",
+   "wallet": "CTrSdTatxMnfwn7oKPiqwWziwHPBkneYeXSgZYYxhpbb",
+   "label": "small-money winner OnyxPlantSeeder",
    "tier": "BOARD",
    "gems": 0
   },
@@ -111,8 +111,8 @@
    "gems": 0
   },
   {
-   "wallet": "9St6ETbe3CFitw6UNSd8kg7kZ6STXy71wEGiERqQj89U",
-   "label": "small-money winner trenchguerilla",
+   "wallet": "7a2x1LZxwY3PqKWSZSeo5jGqqrkGRUesTyEuvKobxf1K",
+   "label": "small-money winner biiiiymeister",
    "tier": "BOARD",
    "gems": 0
   },
@@ -125,6 +125,12 @@
   {
    "wallet": "9VThvAJazqHVYyJpQ5WjNFuunVN8aDZaSFbiK7kSXHWZ",
    "label": "small-money winner BlueCash88",
+   "tier": "BOARD",
+   "gems": 0
+  },
+  {
+   "wallet": "BDe8UQVBMNXvEqdqxdxXBwCLw3JeuuYHGF27fd8DHsoa",
+   "label": "small-money winner LEO919",
    "tier": "BOARD",
    "gems": 0
   }
