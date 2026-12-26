@@ -1,22 +1,22 @@
 window.GEM_ACTIVITY = {
- "updated_at": 1798245128,
+ "updated_at": 1798266927,
  "mode": "holdings",
  "tracked": [
   {
    "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
-   "label": "consistent decu (score 225)",
+   "label": "consistent decu (score 227)",
    "tier": "BOARD",
    "gems": 0
   },
   {
    "wallet": "ardinRsN1mNYVeoJWTBsWeYeXvuR9UUDGMsCDKpb6AT",
-   "label": "consistent trunoest (score 210)",
+   "label": "consistent trunoest (score 212)",
    "tier": "BOARD",
    "gems": 0
   },
   {
    "wallet": "EqiFgyNw6kgrmYstWyrP8VjKhka7XEmKTZzHSmwpr1Zb",
-   "label": "consistent ban (score 185)",
+   "label": "consistent ban (score 187)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -28,25 +28,25 @@ window.GEM_ACTIVITY = {
   },
   {
    "wallet": "BQVz7fQ1WsQmSTMY3umdPEPPTm1sdcBcX9sP7o6kPRmB",
-   "label": "consistent limfork (score 148)",
+   "label": "consistent limfork (score 149)",
    "tier": "BOARD",
    "gems": 0
   },
   {
    "wallet": "3VUNtVtjjx5ckUojT7UocJ5fbuAJRsNUXNfTBnPte9vC",
-   "label": "consistent buddhaaaaa (score 139)",
+   "label": "consistent buddhaaaaa (score 141)",
+   "tier": "BOARD",
+   "gems": 0
+  },
+  {
+   "wallet": "2X4H5Y9C4Fy6Pf3wpq8Q4gMvLcWvfrrwDv2bdR8AAwQv",
+   "label": "consistent orange (score 140)",
    "tier": "BOARD",
    "gems": 0
   },
   {
    "wallet": "GeUnv1jmtviRbR7Gu1JnXSGkUMUgFVBHuEVQVpTaUX1W",
    "label": "consistent Gladey (score 137)",
-   "tier": "BOARD",
-   "gems": 0
-  },
-  {
-   "wallet": "2X4H5Y9C4Fy6Pf3wpq8Q4gMvLcWvfrrwDv2bdR8AAwQv",
-   "label": "consistent orange (score 137)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -58,43 +58,43 @@ window.GEM_ACTIVITY = {
   },
   {
    "wallet": "J23qr98GjGJJqKq9CBEnyRhHbmkaVxtTJNNxKu597wsA",
-   "label": "consistent gr3gg (score 124)",
+   "label": "consistent gr3g (score 125)",
    "tier": "BOARD",
    "gems": 0
   },
   {
    "wallet": "6HJetMbdHBuk3mLUainxAPpBpWzDgYbHGTS2TqDAUSX2",
-   "label": "consistent onlyljc (score 120)",
+   "label": "consistent LJC (score 123)",
    "tier": "BOARD",
    "gems": 0
   },
   {
    "wallet": "F9zT1F46HAoPanR4NC1Yw7TyP8Z9tCavTe48mrzK7aN4",
-   "label": "consistent cubby1x (score 120)",
+   "label": "consistent cubby1x (score 121)",
    "tier": "BOARD",
    "gems": 0
   },
   {
    "wallet": "6DQAGJT7VZPVBsuG4kn3AvpyHCEi7B2RFFvMZdbqQqqP",
-   "label": "consistent cupsey (score 116)",
+   "label": "consistent cupsey (score 118)",
    "tier": "BOARD",
    "gems": 0
   },
   {
    "wallet": "2QrfK8gf3vBcFfuaCJbFxGk3w1JxwjamGE9aGwdQHFas",
-   "label": "consistent Thokani (score 114)",
+   "label": "consistent Thokani (score 117)",
    "tier": "BOARD",
    "gems": 0
   },
   {
    "wallet": "3JD7zrZVXfGozgaSrnn3GzAcGsHCM5ATazX8EqwJqZWY",
-   "label": "consistent Prop (score 108)",
+   "label": "consistent Prop (score 109)",
    "tier": "BOARD",
    "gems": 0
   },
   {
-   "wallet": "D6G6BsqyXEhRV9R2uXs5iPHJtA9owrPq4yfEysuuGHh",
-   "label": "small-money winner TheMeowiverse",
+   "wallet": "CASStbiKKzQrFvs835DagrLid7saGriDUHv39Mr8SRUG",
+   "label": "small-money winner OwlFN_",
    "tier": "BOARD",
    "gems": 0
   },
@@ -105,14 +105,8 @@ window.GEM_ACTIVITY = {
    "gems": 0
   },
   {
-   "wallet": "EegB9Lb2tCH7B2yJp12gNYjHegRnnbPUx2N6z8KWW6xr",
-   "label": "small-money winner slim_k",
-   "tier": "BOARD",
-   "gems": 0
-  },
-  {
-   "wallet": "DAtJJbckkqADvpt7bhCqNHMpitYBVHfFP3ZsisNvbBTC",
-   "label": "small-money winner nigchip",
+   "wallet": "GprB1ZGXPKG7wLhoYYRZQRorQTPVUVfkVLwh6YDyyZxn",
+   "label": "small-money winner 0xsav",
    "tier": "BOARD",
    "gems": 0
   },
@@ -123,14 +117,14 @@ window.GEM_ACTIVITY = {
    "gems": 0
   },
   {
-   "wallet": "YX7e4xHBWHePwDqKj2AZycs2CDH3RHVzB26D7Rkjf6E",
-   "label": "small-money winner GreenFishBadger",
+   "wallet": "9VThvAJazqHVYyJpQ5WjNFuunVN8aDZaSFbiK7kSXHWZ",
+   "label": "small-money winner BlueCash88",
    "tier": "BOARD",
    "gems": 0
   },
   {
-   "wallet": "9VThvAJazqHVYyJpQ5WjNFuunVN8aDZaSFbiK7kSXHWZ",
-   "label": "small-money winner BlueCash88",
+   "wallet": "YX7e4xHBWHePwDqKj2AZycs2CDH3RHVzB26D7Rkjf6E",
+   "label": "small-money winner GreenFishBadger",
    "tier": "BOARD",
    "gems": 0
   }
