@@ -1,5 +1,5 @@
 window.GEM_ACTIVITY = {
- "updated_at": 1798292718,
+ "updated_at": 1798309989,
  "mode": "holdings",
  "tracked": [
   {
@@ -111,8 +111,8 @@ window.GEM_ACTIVITY = {
    "gems": 0
   },
   {
-   "wallet": "DAtJJbckkqADvpt7bhCqNHMpitYBVHfFP3ZsisNvbBTC",
-   "label": "small-money winner nigchip",
+   "wallet": "9St6ETbe3CFitw6UNSd8kg7kZ6STXy71wEGiERqQj89U",
+   "label": "small-money winner trenchguerilla",
    "tier": "BOARD",
    "gems": 0
   },
