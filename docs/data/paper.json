@@ -1,5 +1,5 @@
 {
- "updated_at": 1798266927,
+ "updated_at": 1798292718,
  "stake_usd": 20.0,
  "fee_pct_per_side": 2.0,
  "max_hold_hours": 48,
@@ -878,7 +878,7 @@
    "opened_at": 1798245128,
    "entry": 2.002e-06,
    "peak": 2.002e-06,
-   "last": 1.972e-06,
+   "last": 1.954e-06,
    "price_24h": null,
    "wallet_buy_usd": 35.76
   },
@@ -892,7 +892,7 @@
    "entry": 5.239e-05,
    "peak": 5.502e-05,
    "last": 5.502e-05,
-   "price_24h": null,
+   "price_24h": 5.502e-05,
    "wallet_buy_usd": 846.36
   },
   {
@@ -904,8 +904,8 @@
    "opened_at": 1798182362,
    "entry": 5.327e-05,
    "peak": 5.508e-05,
-   "last": 5.508e-05,
-   "price_24h": null,
+   "last": 5.5035328454742934e-05,
+   "price_24h": 5.5035328454742934e-05,
    "wallet_buy_usd": 1004.4
   },
   {
@@ -918,7 +918,7 @@
    "entry": 5.154e-05,
    "peak": 5.284e-05,
    "last": 5.284e-05,
-   "price_24h": null,
+   "price_24h": 5.284e-05,
    "wallet_buy_usd": 852.9
   },
   {
@@ -930,8 +930,8 @@
    "opened_at": 1798182362,
    "entry": 5.34e-05,
    "peak": 5.49e-05,
-   "last": 5.49e-05,
-   "price_24h": null,
+   "last": 5.4881783895790136e-05,
+   "price_24h": 5.4881783895790136e-05,
    "wallet_buy_usd": 916.42
   },
   {
@@ -944,7 +944,7 @@
    "entry": 5.173e-05,
    "peak": 5.274e-05,
    "last": 5.274e-05,
-   "price_24h": null,
+   "price_24h": 5.274e-05,
    "wallet_buy_usd": 727.15
   },
   {
@@ -957,7 +957,7 @@
    "entry": 5.238e-05,
    "peak": 5.398e-05,
    "last": 5.398e-05,
-   "price_24h": null,
+   "price_24h": 5.398e-05,
    "wallet_buy_usd": 220.17
   },
   {
@@ -970,7 +970,7 @@
    "entry": 5.318e-05,
    "peak": 5.415e-05,
    "last": 5.415e-05,
-   "price_24h": null,
+   "price_24h": 5.415e-05,
    "wallet_buy_usd": 865.39
   },
   {
@@ -982,8 +982,8 @@
    "opened_at": 1798182362,
    "entry": 4.961e-05,
    "peak": 5.168e-05,
-   "last": 5.168e-05,
-   "price_24h": null,
+   "last": 5.165582757551867e-05,
+   "price_24h": 5.165582757551867e-05,
    "wallet_buy_usd": 636.21
   },
   {
@@ -994,9 +994,9 @@
    "symbol": "SVNL",
    "opened_at": 1798182362,
    "entry": 5.233e-05,
-   "peak": 5.444e-05,
-   "last": 5.444e-05,
-   "price_24h": null,
+   "peak": 5.4444795059077076e-05,
+   "last": 5.4444795059077076e-05,
+   "price_24h": 5.4444795059077076e-05,
    "wallet_buy_usd": 882.6
   }
  ],

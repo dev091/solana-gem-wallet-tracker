@@ -1,10 +1,10 @@
 window.GEM_ACTIVITY = {
- "updated_at": 1798266927,
+ "updated_at": 1798292718,
  "mode": "holdings",
  "tracked": [
   {
    "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
-   "label": "consistent decu (score 227)",
+   "label": "consistent decu (score 228)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -22,19 +22,19 @@ window.GEM_ACTIVITY = {
   },
   {
    "wallet": "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM",
-   "label": "consistent Schoen (score 151)",
+   "label": "consistent Schoen (score 153)",
    "tier": "BOARD",
    "gems": 0
   },
   {
    "wallet": "BQVz7fQ1WsQmSTMY3umdPEPPTm1sdcBcX9sP7o6kPRmB",
-   "label": "consistent limfork (score 149)",
+   "label": "consistent Limfork.eth (score 150)",
    "tier": "BOARD",
    "gems": 0
   },
   {
    "wallet": "3VUNtVtjjx5ckUojT7UocJ5fbuAJRsNUXNfTBnPte9vC",
-   "label": "consistent buddhaaaaa (score 141)",
+   "label": "consistent buddhaaaaa (score 142)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -64,7 +64,7 @@ window.GEM_ACTIVITY = {
   },
   {
    "wallet": "6HJetMbdHBuk3mLUainxAPpBpWzDgYbHGTS2TqDAUSX2",
-   "label": "consistent LJC (score 123)",
+   "label": "consistent LJC (score 124)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -93,20 +93,26 @@ window.GEM_ACTIVITY = {
    "gems": 0
   },
   {
-   "wallet": "CASStbiKKzQrFvs835DagrLid7saGriDUHv39Mr8SRUG",
-   "label": "small-money winner OwlFN_",
+   "wallet": "2v8nuNmh39ktPZ2iuCMe3n93xH8HNYup7rMR6Ex19VHn",
+   "label": "small-money winner ShortOnPump",
    "tier": "BOARD",
    "gems": 0
   },
   {
-   "wallet": "6LvhH3MnCdjcDcSLVNnWCe2LMFmKcyFnzL9TKX3qCfQx",
-   "label": "small-money winner EveningRustBoss",
+   "wallet": "D6G6BsqyXEhRV9R2uXs5iPHJtA9owrPq4yfEysuuGHh",
+   "label": "small-money winner TheMeowiverse",
    "tier": "BOARD",
    "gems": 0
   },
   {
    "wallet": "GprB1ZGXPKG7wLhoYYRZQRorQTPVUVfkVLwh6YDyyZxn",
    "label": "small-money winner 0xsav",
+   "tier": "BOARD",
+   "gems": 0
+  },
+  {
+   "wallet": "DAtJJbckkqADvpt7bhCqNHMpitYBVHfFP3ZsisNvbBTC",
+   "label": "small-money winner nigchip",
    "tier": "BOARD",
    "gems": 0
   },
@@ -119,12 +125,6 @@ window.GEM_ACTIVITY = {
   {
    "wallet": "9VThvAJazqHVYyJpQ5WjNFuunVN8aDZaSFbiK7kSXHWZ",
    "label": "small-money winner BlueCash88",
-   "tier": "BOARD",
-   "gems": 0
-  },
-  {
-   "wallet": "YX7e4xHBWHePwDqKj2AZycs2CDH3RHVzB26D7Rkjf6E",
-   "label": "small-money winner GreenFishBadger",
    "tier": "BOARD",
    "gems": 0
   }
