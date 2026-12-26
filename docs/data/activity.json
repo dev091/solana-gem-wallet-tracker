@@ -1,5 +1,5 @@
 {
- "updated_at": 1798230797,
+ "updated_at": 1798245128,
  "mode": "holdings",
  "tracked": [
   {
@@ -136,6 +136,21 @@
   }
  ],
  "events": [
+  {
+   "ts": 1798244646,
+   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
+   "label": "consistent decu (score 225)",
+   "tier": "BOARD",
+   "gems": 0,
+   "side": "buy",
+   "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+   "tokens": 17861137.67476,
+   "usd": 35.76,
+   "symbol": "Bonk",
+   "price": 2.002e-06,
+   "market_cap": 177962213.0,
+   "liquidity": 222878.71
+  },
   {
    "ts": 1798182021,
    "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
@@ -4620,21 +4635,6 @@
    "price": 0.002643,
    "market_cap": 932222537.0,
    "liquidity": 18433018.65
-  },
-  {
-   "ts": 1795635016,
-   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
-   "label": "consistent notdecu (score 135)",
-   "tier": "BOARD",
-   "gems": 0,
-   "side": "buy",
-   "mint": "BB4PGmhB2Vg2UVNtQMazehRdgKGjf9rCaMo7EwVK3A8C",
-   "tokens": 16447692.041719,
-   "usd": 799.69,
-   "symbol": "UNKNOWN",
-   "price": 4.862e-05,
-   "market_cap": 48630.0,
-   "liquidity": 27011.25
   }
  ],
  "consensus": []
