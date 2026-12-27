@@ -1,5 +1,5 @@
 {
- "generated_at": 1798275572,
+ "generated_at": 1798362696,
  "sources": {
   "seeds": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "pump-board": {
    "ok": true,
-   "wallets": 24
+   "wallets": 21
   },
   "kolscan": {
    "ok": true,
@@ -45,46 +45,16 @@
  },
  "candidates": [
   {
-   "wallet": "6HJetMbdHBuk3mLUainxAPpBpWzDgYbHGTS2TqDAUSX2",
+   "wallet": "2QrfK8gf3vBcFfuaCJbFxGk3w1JxwjamGE9aGwdQHFas",
    "labels": [
-    "Pump.fun daily #10 onlyljc ($11.0k)",
-    "Pump.fun weekly #8 onlyljc ($63.5k)",
-    "Pump.fun monthly #9 onlyljc ($113.2k)",
-    "Kolscan daily #2 LJC ($28.6k)"
-   ],
-   "sources": [
-    "pump.fun daily",
-    "pump.fun weekly",
-    "pump.fun monthly",
-    "kolscan"
-   ],
-   "gem_hits": 0,
-   "early_hits": 0
-  },
-  {
-   "wallet": "AH39BneW9UeWxQysUcwogQrYFdPvJuRVZ5w4ccq9SKfL",
-   "labels": [
-    "Pump.fun daily #1 _logjam ($38.4k)",
-    "Pump.fun weekly #2 _logjam ($278.4k)",
-    "Pump.fun monthly #3 _logjam ($234.1k)"
+    "Pump.fun daily #2 Thokani ($93.6k)",
+    "Pump.fun weekly #2 Thokani ($329.4k)",
+    "Pump.fun monthly #1 Thokani ($468.0k)"
    ],
    "sources": [
     "pump.fun daily",
     "pump.fun weekly",
     "pump.fun monthly"
-   ],
-   "gem_hits": 0,
-   "early_hits": 0
-  },
-  {
-   "wallet": "7ci54Ni32rbXdLWwywe1MmLpGgwq58BFoHZ1oYZFWfbK",
-   "labels": [
-    "Pump.fun daily #2 0xSt0rm ($28.2k)",
-    "Pump.fun weekly #4 0xSt0rm ($84.3k)"
-   ],
-   "sources": [
-    "pump.fun daily",
-    "pump.fun weekly"
    ],
    "gem_hits": 0,
    "early_hits": 0
@@ -92,8 +62,62 @@
   {
    "wallet": "8ZMLeKMVAY5qyKW4tCCpDiD8D2GsYcEkXV497zLWDN5s",
    "labels": [
-    "Pump.fun weekly #3 nima ($94.7k)",
-    "Pump.fun monthly #4 nima ($208.0k)"
+    "Pump.fun daily #7 nima ($50.8k)",
+    "Pump.fun weekly #4 nima ($133.5k)",
+    "Pump.fun monthly #3 nima ($261.2k)"
+   ],
+   "sources": [
+    "pump.fun daily",
+    "pump.fun weekly",
+    "pump.fun monthly"
+   ],
+   "gem_hits": 0,
+   "early_hits": 0
+  },
+  {
+   "wallet": "BDe8UQVBMNXvEqdqxdxXBwCLw3JeuuYHGF27fd8DHsoa",
+   "labels": [
+    "Pump.fun daily #1 LEO919 ($95.3k)",
+    "Pump.fun weekly #5 LEO919 ($107.8k)"
+   ],
+   "sources": [
+    "pump.fun daily",
+    "pump.fun weekly"
+   ],
+   "gem_hits": 0,
+   "early_hits": 0
+  },
+  {
+   "wallet": "FniZYxox48b6FPfJC9XZVAdVT3fQ6dUiXzQ5ZBjUCyz6",
+   "labels": [
+    "Pump.fun daily #4 CORLEONE888 ($64.1k)",
+    "Pump.fun monthly #8 CORLEONE888 ($129.6k)"
+   ],
+   "sources": [
+    "pump.fun daily",
+    "pump.fun monthly"
+   ],
+   "gem_hits": 0,
+   "early_hits": 0
+  },
+  {
+   "wallet": "Gs5FHwYLrDBmCmiv5VhBLCvyiBmBYfcPedZDqR88GYeX",
+   "labels": [
+    "Pump.fun daily #8 Kimchi ($50.7k)",
+    "Pump.fun weekly #1 Kimchi ($429.5k)"
+   ],
+   "sources": [
+    "pump.fun daily",
+    "pump.fun weekly"
+   ],
+   "gem_hits": 0,
+   "early_hits": 0
+  },
+  {
+   "wallet": "AH39BneW9UeWxQysUcwogQrYFdPvJuRVZ5w4ccq9SKfL",
+   "labels": [
+    "Pump.fun weekly #3 _logjam ($278.7k)",
+    "Pump.fun monthly #5 _logjam ($209.7k)"
    ],
    "sources": [
     "pump.fun weekly",
@@ -103,22 +127,22 @@
    "early_hits": 0
   },
   {
-   "wallet": "4Be9CvxqHW6BYiRAxW9Q3xu1ycTMWaL5z8NX4HR3ha7t",
+   "wallet": "7XhGVpwYayvWeSiQncH6YKxJ9ApcBNSa4zpY5vWNSTj5",
    "labels": [
-    "Pump.fun weekly #10 mitch ($59.4k)",
-    "Kolscan daily #3 Mitch ($20.6k)"
+    "Pump.fun weekly #10 Riku93 ($77.3k)",
+    "Pump.fun monthly #7 Riku93 ($140.0k)"
    ],
    "sources": [
     "pump.fun weekly",
-    "kolscan"
+    "pump.fun monthly"
    ],
    "gem_hits": 0,
    "early_hits": 0
   },
   {
-   "wallet": "FM1YCKED2KaqB8Uat8aB1nsffR1vezr7s6FAEieXJgke",
+   "wallet": "97fBAwZLRzcSFoxU3aTu11tnZXCGF8g6X9WDJHdpyrQm",
    "labels": [
-    "Pump.fun daily #3 7honest6 ($21.0k)"
+    "Pump.fun daily #3 ElNino1337 ($85.3k)"
    ],
    "sources": [
     "pump.fun daily"
@@ -127,9 +151,9 @@
    "early_hits": 0
   },
   {
-   "wallet": "8fSnLTnRViK83dDesivTsPx2wiRhwti9xoafeMGjEyLJ",
+   "wallet": "HXfcfJJCUPFKx66cQNe9Gm2aXPNBrhfBMxeYGJE617fF",
    "labels": [
-    "Pump.fun daily #4 88 ($20.9k)"
+    "Pump.fun daily #5 iruletrenches ($64.0k)"
    ],
    "sources": [
     "pump.fun daily"
@@ -138,9 +162,9 @@
    "early_hits": 0
   },
   {
-   "wallet": "CASStbiKKzQrFvs835DagrLid7saGriDUHv39Mr8SRUG",
+   "wallet": "Ao6SZtNEgADYtAwLu9hwpyxuSxVFDRMSnrZTr6dLZbBp",
    "labels": [
-    "Pump.fun daily #5 OwlFN_ ($20.9k)"
+    "Pump.fun daily #6 lazycat988 ($58.1k)"
    ],
    "sources": [
     "pump.fun daily"
@@ -149,9 +173,9 @@
    "early_hits": 0
   },
   {
-   "wallet": "YX7e4xHBWHePwDqKj2AZycs2CDH3RHVzB26D7Rkjf6E",
+   "wallet": "9fGELm2uYG7ZNvN9qcV7xsWQjkF2eor8EBe9VaTqdLxL",
    "labels": [
-    "Pump.fun daily #6 GreenFishBadger ($11.8k)"
+    "Pump.fun daily #9 Yourchad ($39.5k)"
    ],
    "sources": [
     "pump.fun daily"
@@ -160,67 +184,12 @@
    "early_hits": 0
   },
   {
-   "wallet": "2wGvJFgAXYghGT1ZySYZHxEppJX8jY9RpH4qGD6dvj4f",
+   "wallet": "21rgbFW6sujQovCw3qt6R2EdE97Yzzvk8sSc37Bb72Cm",
    "labels": [
-    "Pump.fun daily #7 adiosdavid ($11.5k)"
+    "Pump.fun daily #10 hexiecs ($34.9k)"
    ],
    "sources": [
     "pump.fun daily"
-   ],
-   "gem_hits": 0,
-   "early_hits": 0
-  },
-  {
-   "wallet": "3Pa8j3b6iW5T5Fpk1bBpBq9BZ9JAoapAf3HH6uTW7rEk",
-   "labels": [
-    "Pump.fun daily #8 ExtremePaleLog ($11.4k)"
-   ],
-   "sources": [
-    "pump.fun daily"
-   ],
-   "gem_hits": 0,
-   "early_hits": 0
-  },
-  {
-   "wallet": "58DUy1cgSePPPZhZFxpA8NEsH7XTgx63YSo47gdpnWCT",
-   "labels": [
-    "Pump.fun daily #9 BowOlivineDegen ($11.0k)"
-   ],
-   "sources": [
-    "pump.fun daily"
-   ],
-   "gem_hits": 0,
-   "early_hits": 0
-  },
-  {
-   "wallet": "Gs5FHwYLrDBmCmiv5VhBLCvyiBmBYfcPedZDqR88GYeX",
-   "labels": [
-    "Pump.fun weekly #1 Kimchi ($295.3k)"
-   ],
-   "sources": [
-    "pump.fun weekly"
-   ],
-   "gem_hits": 0,
-   "early_hits": 0
-  },
-  {
-   "wallet": "EJa8hKLxkSBvxT5ipKPyTfAvQCoSVUP87YoicTeuZ5xp",
-   "labels": [
-    "Pump.fun weekly #5 soby0x ($82.6k)"
-   ],
-   "sources": [
-    "pump.fun weekly"
-   ],
-   "gem_hits": 0,
-   "early_hits": 0
-  },
-  {
-   "wallet": "AcoNeFQsTPYs7ZrH8RMWaxxGJTTQJJ4H5aTXmptaz5UK",
-   "labels": [
-    "Pump.fun weekly #6 ily ($81.8k)"
-   ],
-   "sources": [
-    "pump.fun weekly"
    ],
    "gem_hits": 0,
    "early_hits": 0
@@ -228,7 +197,7 @@
   {
    "wallet": "A71r4j8B1LeW84DgGrg1fx9V1djf5Qvn73Ve2YrpbfxT",
    "labels": [
-    "Pump.fun weekly #7 reubs ($68.4k)"
+    "Pump.fun weekly #6 reubs ($97.0k)"
    ],
    "sources": [
     "pump.fun weekly"
@@ -239,7 +208,29 @@
   {
    "wallet": "2X4H5Y9C4Fy6Pf3wpq8Q4gMvLcWvfrrwDv2bdR8AAwQv",
    "labels": [
-    "Pump.fun weekly #9 orange ($61.4k)"
+    "Pump.fun weekly #7 orange ($95.0k)"
+   ],
+   "sources": [
+    "pump.fun weekly"
+   ],
+   "gem_hits": 0,
+   "early_hits": 0
+  },
+  {
+   "wallet": "9MzGVamWTAr1yUxSMTGEbiusM7XLWeEFE7Yp372QJk2r",
+   "labels": [
+    "Pump.fun weekly #8 9mzgva ($83.5k)"
+   ],
+   "sources": [
+    "pump.fun weekly"
+   ],
+   "gem_hits": 0,
+   "early_hits": 0
+  },
+  {
+   "wallet": "2zz8q3PsYeh8y2FNNb4ESW2HkcthhVvAHzLrhs4AAS7D",
+   "labels": [
+    "Pump.fun weekly #9 drgraino ($82.7k)"
    ],
    "sources": [
     "pump.fun weekly"
@@ -250,7 +241,7 @@
   {
    "wallet": "Bmi9zf27MNN5pjCtyv2Y15TDQoYgcbcmPTxvEoQ6UwWs",
    "labels": [
-    "Pump.fun monthly #1 Crypto_Keys ($322.2k)"
+    "Pump.fun monthly #2 Crypto_Keys ($303.9k)"
    ],
    "sources": [
     "pump.fun monthly"
@@ -261,18 +252,7 @@
   {
    "wallet": "4UrFSCrGxgoCtCUBAEZq7ZmPK3Pczkxx7PwYnkBMi1KR",
    "labels": [
-    "Pump.fun monthly #2 J777Crypto ($289.7k)"
-   ],
-   "sources": [
-    "pump.fun monthly"
-   ],
-   "gem_hits": 0,
-   "early_hits": 0
-  },
-  {
-   "wallet": "9BMzTpSo4URse1oN666pmexhdjpU1vA5p7LtroCFQdLU",
-   "labels": [
-    "Pump.fun monthly #5 Aurelius ($141.9k)"
+    "Pump.fun monthly #4 J777Crypto ($259.7k)"
    ],
    "sources": [
     "pump.fun monthly"
@@ -283,7 +263,18 @@
   {
    "wallet": "6hcX7fVMzeRpW3d7XhFsxYw2CuePfgSMmouZxSiNLj1U",
    "labels": [
-    "Pump.fun monthly #6 mrshaboing ($137.9k)"
+    "Pump.fun monthly #6 mrshaboing ($154.4k)"
+   ],
+   "sources": [
+    "pump.fun monthly"
+   ],
+   "gem_hits": 0,
+   "early_hits": 0
+  },
+  {
+   "wallet": "5qNmAbegvHXSYXE5bCCoKAANSzvqfVbCqw4w2Qsfj7fh",
+   "labels": [
+    "Pump.fun monthly #9 MoEthWhale ($125.9k)"
    ],
    "sources": [
     "pump.fun monthly"
@@ -294,29 +285,7 @@
   {
    "wallet": "GNK5wwYHzBUUpJPzPbZJ8owZVgEy6pmtfkd2QwM27PG6",
    "labels": [
-    "Pump.fun monthly #7 MetaJeff_86 ($126.8k)"
-   ],
-   "sources": [
-    "pump.fun monthly"
-   ],
-   "gem_hits": 0,
-   "early_hits": 0
-  },
-  {
-   "wallet": "7XhGVpwYayvWeSiQncH6YKxJ9ApcBNSa4zpY5vWNSTj5",
-   "labels": [
-    "Pump.fun monthly #8 Riku93 ($121.0k)"
-   ],
-   "sources": [
-    "pump.fun monthly"
-   ],
-   "gem_hits": 0,
-   "early_hits": 0
-  },
-  {
-   "wallet": "8tU3fy9cUEsnpnFZ86nvPmD7hkppsVnQbjHyLV2YC7DW",
-   "labels": [
-    "Pump.fun monthly #10 pyro ($112.4k)"
+    "Pump.fun monthly #10 MetaJeff_86 ($124.8k)"
    ],
    "sources": [
     "pump.fun monthly"
@@ -327,7 +296,7 @@
   {
    "wallet": "5YRgrP3mjGzrzirYYN5HAQH19cTYREYwGxW6XRJQUzij",
    "labels": [
-    "Kolscan daily #1 slingoor ($75.8k)"
+    "Kolscan daily #1 slingoor ($42.7k)"
    ],
    "sources": [
     "kolscan"
@@ -336,9 +305,9 @@
    "early_hits": 0
   },
   {
-   "wallet": "88e2kBDJoN7eQCBj2sxT15etUZ3jPNzD4ijCs1TNySWJ",
+   "wallet": "EqiFgyNw6kgrmYstWyrP8VjKhka7XEmKTZzHSmwpr1Zb",
    "labels": [
-    "Kolscan daily #4 yeekidd ($13.6k)"
+    "Kolscan daily #2 ban ($9,450)"
    ],
    "sources": [
     "kolscan"
@@ -347,9 +316,9 @@
    "early_hits": 0
   },
   {
-   "wallet": "JDd3hy3gQn2V982mi1zqhNqUw1GfV2UL6g76STojCJPN",
+   "wallet": "4Be9CvxqHW6BYiRAxW9Q3xu1ycTMWaL5z8NX4HR3ha7t",
    "labels": [
-    "Kolscan daily #5 West ($11.6k)"
+    "Kolscan daily #3 Mitch ($9,006)"
    ],
    "sources": [
     "kolscan"
@@ -358,20 +327,9 @@
    "early_hits": 0
   },
   {
-   "wallet": "69z4qTgQ5DBRTJvnQzx2h8jZhNsv5UgADotEwwKUm2JS",
+   "wallet": "3L8RAxLkvwkz4CgHivaVRtq19741FAdGLk5DgjRfc1fW",
    "labels": [
-    "Kolscan daily #6 King ($8,013)"
-   ],
-   "sources": [
-    "kolscan"
-   ],
-   "gem_hits": 0,
-   "early_hits": 0
-  },
-  {
-   "wallet": "AQdBYZNy3BZ1vouGUjA1w9Ay7aq7kH5UQSuh4LQWKotY",
-   "labels": [
-    "Kolscan daily #7 Armoski ($7,973)"
+    "Kolscan daily #4 Inquixit ($8,718)"
    ],
    "sources": [
     "kolscan"
@@ -382,7 +340,7 @@
   {
    "wallet": "78N177fzNJpp8pG49xDv1efYcTMSzo9tPTKEA9mAVkh2",
    "labels": [
-    "Kolscan daily #8 Sheep ($5,207)"
+    "Kolscan daily #5 Sheep ($7,819)"
    ],
    "sources": [
     "kolscan"
@@ -391,9 +349,9 @@
    "early_hits": 0
   },
   {
-   "wallet": "Be24Gbf5KisDk1LcWWZsBn8dvB816By7YzYF5zWZnRR6",
+   "wallet": "862TYSvRYoiHAK3F3WwTRYAfuGiQaGdxedN9AGvRGWo2",
    "labels": [
-    "Kolscan daily #9 Chairman ² ($4,832)"
+    "Kolscan daily #6 Wugi ($4,514)"
    ],
    "sources": [
     "kolscan"
@@ -404,7 +362,40 @@
   {
    "wallet": "DtjYbZntc2mEm1UrZHNcKguak6h6QM4S5xobnwFgg92Y",
    "labels": [
-    "Kolscan daily #10 Files ($4,696)"
+    "Kolscan daily #7 Files ($3,663)"
+   ],
+   "sources": [
+    "kolscan"
+   ],
+   "gem_hits": 0,
+   "early_hits": 0
+  },
+  {
+   "wallet": "AQdBYZNy3BZ1vouGUjA1w9Ay7aq7kH5UQSuh4LQWKotY",
+   "labels": [
+    "Kolscan daily #8 Armoski ($2,857)"
+   ],
+   "sources": [
+    "kolscan"
+   ],
+   "gem_hits": 0,
+   "early_hits": 0
+  },
+  {
+   "wallet": "CEUA7zVoDRqRYoeHTP58UHU6TR8yvtVbeLrX1dppqoXJ",
+   "labels": [
+    "Kolscan daily #9 Tom ($2,676)"
+   ],
+   "sources": [
+    "kolscan"
+   ],
+   "gem_hits": 0,
+   "early_hits": 0
+  },
+  {
+   "wallet": "5ruP877fu8sBshx9inDeHsVLjnJtgVBTbjnbupeDHYHH",
+   "labels": [
+    "Kolscan daily #10 Sanity ($2,632)"
    ],
    "sources": [
     "kolscan"
