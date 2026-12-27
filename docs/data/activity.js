@@ -1,5 +1,5 @@
 window.GEM_ACTIVITY = {
- "updated_at": 1798385945,
+ "updated_at": 1798402219,
  "mode": "holdings",
  "tracked": [
   {
@@ -34,7 +34,7 @@ window.GEM_ACTIVITY = {
   },
   {
    "wallet": "2X4H5Y9C4Fy6Pf3wpq8Q4gMvLcWvfrrwDv2bdR8AAwQv",
-   "label": "consistent Orange (score 145)",
+   "label": "consistent orange (score 145)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -58,7 +58,7 @@ window.GEM_ACTIVITY = {
   },
   {
    "wallet": "6HJetMbdHBuk3mLUainxAPpBpWzDgYbHGTS2TqDAUSX2",
-   "label": "consistent LJC (score 128)",
+   "label": "consistent onlyljc (score 128)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -93,20 +93,8 @@ window.GEM_ACTIVITY = {
    "gems": 0
   },
   {
-   "wallet": "CZSMHeqVj5knYULvuXjwnppZAASycXaZjzXL13QQ7b2k",
-   "label": "small-money winner GangstaPF",
-   "tier": "BOARD",
-   "gems": 0
-  },
-  {
-   "wallet": "7a2x1LZxwY3PqKWSZSeo5jGqqrkGRUesTyEuvKobxf1K",
-   "label": "small-money winner biiiiymeister",
-   "tier": "BOARD",
-   "gems": 0
-  },
-  {
-   "wallet": "9VThvAJazqHVYyJpQ5WjNFuunVN8aDZaSFbiK7kSXHWZ",
-   "label": "small-money winner BlueCash88",
+   "wallet": "D7pWMywK85ZfduUQn5UidKCGHNcuEUWYxhEDMFNQkaro",
+   "label": "small-money winner gusfromcrypto",
    "tier": "BOARD",
    "gems": 0
   },
@@ -117,14 +105,14 @@ window.GEM_ACTIVITY = {
    "gems": 0
   },
   {
-   "wallet": "BDe8UQVBMNXvEqdqxdxXBwCLw3JeuuYHGF27fd8DHsoa",
-   "label": "small-money winner LEO919",
+   "wallet": "CZSMHeqVj5knYULvuXjwnppZAASycXaZjzXL13QQ7b2k",
+   "label": "small-money winner GangstaPF",
    "tier": "BOARD",
    "gems": 0
   },
   {
-   "wallet": "9fGELm2uYG7ZNvN9qcV7xsWQjkF2eor8EBe9VaTqdLxL",
-   "label": "small-money winner Yourchad",
+   "wallet": "9VThvAJazqHVYyJpQ5WjNFuunVN8aDZaSFbiK7kSXHWZ",
+   "label": "small-money winner ClareyVI",
    "tier": "BOARD",
    "gems": 0
   }
