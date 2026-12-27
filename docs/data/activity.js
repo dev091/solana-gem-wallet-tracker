@@ -1,5 +1,5 @@
 window.GEM_ACTIVITY = {
- "updated_at": 1798359924,
+ "updated_at": 1798385945,
  "mode": "holdings",
  "tracked": [
   {
@@ -93,20 +93,8 @@ window.GEM_ACTIVITY = {
    "gems": 0
   },
   {
-   "wallet": "5RPewAE2jn4W4KcWmGvTXUi3ghFJpx1mgpsc1Wg8fCHD",
-   "label": "small-money winner joypnl",
-   "tier": "BOARD",
-   "gems": 0
-  },
-  {
-   "wallet": "7DUBnCZrFsAvvJ1WUw52AnifK65kNiJSTsVw2rpuVuqH",
-   "label": "small-money winner pain8888",
-   "tier": "BOARD",
-   "gems": 0
-  },
-  {
-   "wallet": "D6G6BsqyXEhRV9R2uXs5iPHJtA9owrPq4yfEysuuGHh",
-   "label": "small-money winner TheMeowiverse",
+   "wallet": "CZSMHeqVj5knYULvuXjwnppZAASycXaZjzXL13QQ7b2k",
+   "label": "small-money winner GangstaPF",
    "tier": "BOARD",
    "gems": 0
   },
@@ -117,8 +105,14 @@ window.GEM_ACTIVITY = {
    "gems": 0
   },
   {
-   "wallet": "9ZNJdVJW6bgFZkjJU2KwQaWshxALFxT1imW3USY1TTbo",
-   "label": "small-money winner Jay_Onepunch",
+   "wallet": "9VThvAJazqHVYyJpQ5WjNFuunVN8aDZaSFbiK7kSXHWZ",
+   "label": "small-money winner BlueCash88",
+   "tier": "BOARD",
+   "gems": 0
+  },
+  {
+   "wallet": "D6G6BsqyXEhRV9R2uXs5iPHJtA9owrPq4yfEysuuGHh",
+   "label": "small-money winner TheMeowiverse",
    "tier": "BOARD",
    "gems": 0
   },
