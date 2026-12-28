@@ -1,5 +1,5 @@
 window.GEM_WALLETS = {
- "generated_at": 1798368432,
+ "generated_at": 1798458484,
  "provider": "rpc",
  "criteria": {
   "entry_min_usd": 100.0,
@@ -21,7 +21,7 @@ window.GEM_WALLETS = {
   },
   "pump-board": {
    "ok": true,
-   "wallets": 21
+   "wallets": 26
   },
   "kolscan": {
    "ok": true,
@@ -58,120 +58,21 @@ window.GEM_WALLETS = {
   }
  },
  "counts": {
-  "scanned": 127,
+  "scanned": 132,
   "strict": 0,
   "gem_hunter": 0,
-  "rejected": 2,
-  "error": 125
+  "rejected": 0,
+  "error": 132
  },
  "wallets": [
-  {
-   "wallet": "G94HLn9SuvSjyW3KEWfPJZQFCy33J59FGDASgFDVjRjV",
-   "tier": "REJECTED",
-   "labels": [
-    "Fomo top-50 #34 @letsdance ($141.0k PnL, 273 trades) · in-app wallet"
-   ],
-   "sources": [
-    "fomo-top50"
-   ],
-   "gem_hits_in_search": 0,
-   "early_hits_in_search": 0,
-   "stats": {
-    "trades": 0,
-    "judged": 0,
-    "open": 0,
-    "gems": 0,
-    "wins_min_multiple": 0,
-    "losses": 0,
-    "min_multiple": null,
-    "median_multiple": null,
-    "best_multiple": null,
-    "invested_usd": 0,
-    "realized_usd": 0,
-    "gem_profit_usd": 0,
-    "hit_rate": null,
-    "unverified": 0,
-    "tx_count": 0
-   },
-   "reasons": [
-    "0 winning trade(s) (5x+ on verified coins); needs 5"
-   ],
-   "flags": [],
-   "notes": [],
-   "data_source": "helius",
-   "gems": [],
-   "trades": []
-  },
-  {
-   "wallet": "3FyBTtWvhzG5p1HuTDYUEFGu7eNCZAHvvRPweXWcZsiw",
-   "tier": "REJECTED",
-   "labels": [
-    "Fomo top-50 #49 @astaso1 ($103.1k PnL, 376 trades) · in-app wallet"
-   ],
-   "sources": [
-    "fomo-top50"
-   ],
-   "gem_hits_in_search": 0,
-   "early_hits_in_search": 0,
-   "stats": {
-    "trades": 0,
-    "judged": 0,
-    "open": 0,
-    "gems": 0,
-    "wins_min_multiple": 0,
-    "losses": 0,
-    "min_multiple": null,
-    "median_multiple": null,
-    "best_multiple": null,
-    "invested_usd": 0,
-    "realized_usd": 0,
-    "gem_profit_usd": 0,
-    "hit_rate": null,
-    "unverified": 0,
-    "tx_count": 0
-   },
-   "reasons": [
-    "0 winning trade(s) (5x+ on verified coins); needs 5"
-   ],
-   "flags": [],
-   "notes": [],
-   "data_source": "helius",
-   "gems": [],
-   "trades": []
-  },
   {
    "wallet": "2QrfK8gf3vBcFfuaCJbFxGk3w1JxwjamGE9aGwdQHFas",
    "tier": "ERROR",
    "labels": [
-    "Pump.fun daily #2 Thokani ($93.6k)",
-    "Pump.fun weekly #2 Thokani ($329.4k)",
-    "Pump.fun monthly #1 Thokani ($468.0k)"
+    "Pump.fun weekly #2 Thokani ($175.1k)",
+    "Pump.fun monthly #2 Thokani ($313.0k)"
    ],
    "sources": [
-    "pump.fun daily",
-    "pump.fun weekly",
-    "pump.fun monthly"
-   ],
-   "gem_hits_in_search": 0,
-   "stats": {},
-   "reasons": [
-    "HttpError: HTTP 429 for https://mainnet.helius-rpc.com/?api-key=***: max usage reached"
-   ],
-   "flags": [],
-   "notes": [],
-   "gems": [],
-   "trades": []
-  },
-  {
-   "wallet": "8ZMLeKMVAY5qyKW4tCCpDiD8D2GsYcEkXV497zLWDN5s",
-   "tier": "ERROR",
-   "labels": [
-    "Pump.fun daily #7 nima ($50.8k)",
-    "Pump.fun weekly #4 nima ($133.5k)",
-    "Pump.fun monthly #3 nima ($261.2k)"
-   ],
-   "sources": [
-    "pump.fun daily",
     "pump.fun weekly",
     "pump.fun monthly"
    ],
@@ -189,32 +90,11 @@ window.GEM_WALLETS = {
    "wallet": "BDe8UQVBMNXvEqdqxdxXBwCLw3JeuuYHGF27fd8DHsoa",
    "tier": "ERROR",
    "labels": [
-    "Pump.fun daily #1 LEO919 ($95.3k)",
-    "Pump.fun weekly #5 LEO919 ($107.8k)"
+    "Pump.fun weekly #3 LEO919 ($120.5k)",
+    "Pump.fun monthly #7 LEO919 ($122.2k)"
    ],
    "sources": [
-    "pump.fun daily",
-    "pump.fun weekly"
-   ],
-   "gem_hits_in_search": 0,
-   "stats": {},
-   "reasons": [
-    "HttpError: HTTP 429 for https://mainnet.helius-rpc.com/?api-key=***: max usage reached"
-   ],
-   "flags": [],
-   "notes": [],
-   "gems": [],
-   "trades": []
-  },
-  {
-   "wallet": "FniZYxox48b6FPfJC9XZVAdVT3fQ6dUiXzQ5ZBjUCyz6",
-   "tier": "ERROR",
-   "labels": [
-    "Pump.fun daily #4 CORLEONE888 ($64.1k)",
-    "Pump.fun monthly #8 CORLEONE888 ($129.6k)"
-   ],
-   "sources": [
-    "pump.fun daily",
+    "pump.fun weekly",
     "pump.fun monthly"
    ],
    "gem_hits_in_search": 0,
@@ -228,15 +108,15 @@ window.GEM_WALLETS = {
    "trades": []
   },
   {
-   "wallet": "Gs5FHwYLrDBmCmiv5VhBLCvyiBmBYfcPedZDqR88GYeX",
+   "wallet": "8ZMLeKMVAY5qyKW4tCCpDiD8D2GsYcEkXV497zLWDN5s",
    "tier": "ERROR",
    "labels": [
-    "Pump.fun daily #8 Kimchi ($50.7k)",
-    "Pump.fun weekly #1 Kimchi ($429.5k)"
+    "Pump.fun weekly #4 nima ($120.4k)",
+    "Pump.fun monthly #4 nima ($267.6k)"
    ],
    "sources": [
-    "pump.fun daily",
-    "pump.fun weekly"
+    "pump.fun weekly",
+    "pump.fun monthly"
    ],
    "gem_hits_in_search": 0,
    "stats": {},
@@ -252,8 +132,8 @@ window.GEM_WALLETS = {
    "wallet": "AH39BneW9UeWxQysUcwogQrYFdPvJuRVZ5w4ccq9SKfL",
    "tier": "ERROR",
    "labels": [
-    "Pump.fun weekly #3 _logjam ($278.7k)",
-    "Pump.fun monthly #5 _logjam ($209.7k)"
+    "Pump.fun weekly #5 _logjam ($113.0k)",
+    "Pump.fun monthly #6 _logjam ($124.1k)"
    ],
    "sources": [
     "pump.fun weekly",
@@ -270,31 +150,10 @@ window.GEM_WALLETS = {
    "trades": []
   },
   {
-   "wallet": "7XhGVpwYayvWeSiQncH6YKxJ9ApcBNSa4zpY5vWNSTj5",
+   "wallet": "4y2T1ghykCTq4EddoXjptZamk4qAsqcZw6eKxS8jdvE1",
    "tier": "ERROR",
    "labels": [
-    "Pump.fun weekly #10 Riku93 ($77.3k)",
-    "Pump.fun monthly #7 Riku93 ($140.0k)"
-   ],
-   "sources": [
-    "pump.fun weekly",
-    "pump.fun monthly"
-   ],
-   "gem_hits_in_search": 0,
-   "stats": {},
-   "reasons": [
-    "HttpError: HTTP 429 for https://mainnet.helius-rpc.com/?api-key=***: max usage reached"
-   ],
-   "flags": [],
-   "notes": [],
-   "gems": [],
-   "trades": []
-  },
-  {
-   "wallet": "97fBAwZLRzcSFoxU3aTu11tnZXCGF8g6X9WDJHdpyrQm",
-   "tier": "ERROR",
-   "labels": [
-    "Pump.fun daily #3 ElNino1337 ($85.3k)"
+    "Pump.fun daily #1 hugo ($54.2k)"
    ],
    "sources": [
     "pump.fun daily"
@@ -310,10 +169,10 @@ window.GEM_WALLETS = {
    "trades": []
   },
   {
-   "wallet": "HXfcfJJCUPFKx66cQNe9Gm2aXPNBrhfBMxeYGJE617fF",
+   "wallet": "8wQvYq6nU1mTguJkMERrzqyrgtzApRQiUjUDkpuN5Mzm",
    "tier": "ERROR",
    "labels": [
-    "Pump.fun daily #5 iruletrenches ($64.0k)"
+    "Pump.fun daily #2 mrrrrrr ($30.3k)"
    ],
    "sources": [
     "pump.fun daily"
@@ -329,10 +188,10 @@ window.GEM_WALLETS = {
    "trades": []
   },
   {
-   "wallet": "Ao6SZtNEgADYtAwLu9hwpyxuSxVFDRMSnrZTr6dLZbBp",
+   "wallet": "ACTbvbNm5qTLuofNRPxFPMtHAAtdH1CtzhCZatYHy831",
    "tier": "ERROR",
    "labels": [
-    "Pump.fun daily #6 lazycat988 ($58.1k)"
+    "Pump.fun daily #3 slidrrz ($26.0k)"
    ],
    "sources": [
     "pump.fun daily"
@@ -348,10 +207,10 @@ window.GEM_WALLETS = {
    "trades": []
   },
   {
-   "wallet": "9fGELm2uYG7ZNvN9qcV7xsWQjkF2eor8EBe9VaTqdLxL",
+   "wallet": "wwcoyMvQucHLmbbwQhuNWs4dgAB7sfKtQnTLL1SzKf5",
    "tier": "ERROR",
    "labels": [
-    "Pump.fun daily #9 Yourchad ($39.5k)"
+    "Pump.fun daily #4 healthysmile ($24.8k)"
    ],
    "sources": [
     "pump.fun daily"
@@ -367,10 +226,10 @@ window.GEM_WALLETS = {
    "trades": []
   },
   {
-   "wallet": "21rgbFW6sujQovCw3qt6R2EdE97Yzzvk8sSc37Bb72Cm",
+   "wallet": "36MapNxcGW21SK24aMG6yTiFzJDuSvYV6L3uKEHVDPf1",
    "tier": "ERROR",
    "labels": [
-    "Pump.fun daily #10 hexiecs ($34.9k)"
+    "Pump.fun daily #5 36mapn ($24.0k)"
    ],
    "sources": [
     "pump.fun daily"
@@ -386,13 +245,13 @@ window.GEM_WALLETS = {
    "trades": []
   },
   {
-   "wallet": "A71r4j8B1LeW84DgGrg1fx9V1djf5Qvn73Ve2YrpbfxT",
+   "wallet": "DfMKNnaBbb8TiBv8N6aMUsuJ7eY8e29QDVtzxoxg7sZQ",
    "tier": "ERROR",
    "labels": [
-    "Pump.fun weekly #6 reubs ($97.0k)"
+    "Pump.fun daily #6 zenfishechoingg ($21.6k)"
    ],
    "sources": [
-    "pump.fun weekly"
+    "pump.fun daily"
    ],
    "gem_hits_in_search": 0,
    "stats": {},
@@ -405,10 +264,86 @@ window.GEM_WALLETS = {
    "trades": []
   },
   {
-   "wallet": "2X4H5Y9C4Fy6Pf3wpq8Q4gMvLcWvfrrwDv2bdR8AAwQv",
+   "wallet": "GBEd6FNiP4XLgg3Z62CPFhMiyJQSrpEpM9az1xXHpGSr",
    "tier": "ERROR",
    "labels": [
-    "Pump.fun weekly #7 orange ($95.0k)"
+    "Pump.fun daily #7 MDB01 ($21.5k)"
+   ],
+   "sources": [
+    "pump.fun daily"
+   ],
+   "gem_hits_in_search": 0,
+   "stats": {},
+   "reasons": [
+    "HttpError: HTTP 429 for https://mainnet.helius-rpc.com/?api-key=***: max usage reached"
+   ],
+   "flags": [],
+   "notes": [],
+   "gems": [],
+   "trades": []
+  },
+  {
+   "wallet": "Gsx5e8o9BJYnWtroZUUNKhGWu193KvTTG6PnRY3ncgsh",
+   "tier": "ERROR",
+   "labels": [
+    "Pump.fun daily #8 kgb32_ ($19.2k)"
+   ],
+   "sources": [
+    "pump.fun daily"
+   ],
+   "gem_hits_in_search": 0,
+   "stats": {},
+   "reasons": [
+    "HttpError: HTTP 429 for https://mainnet.helius-rpc.com/?api-key=***: max usage reached"
+   ],
+   "flags": [],
+   "notes": [],
+   "gems": [],
+   "trades": []
+  },
+  {
+   "wallet": "2wGvJFgAXYghGT1ZySYZHxEppJX8jY9RpH4qGD6dvj4f",
+   "tier": "ERROR",
+   "labels": [
+    "Pump.fun daily #9 adiosdavid ($18.8k)"
+   ],
+   "sources": [
+    "pump.fun daily"
+   ],
+   "gem_hits_in_search": 0,
+   "stats": {},
+   "reasons": [
+    "HttpError: HTTP 429 for https://mainnet.helius-rpc.com/?api-key=***: max usage reached"
+   ],
+   "flags": [],
+   "notes": [],
+   "gems": [],
+   "trades": []
+  },
+  {
+   "wallet": "4HHr6UDvBswZHBcTyrvf1SrTq7bUZFcFbJUVQ3jpnWeU",
+   "tier": "ERROR",
+   "labels": [
+    "Pump.fun daily #10 TrenchPepper ($17.0k)"
+   ],
+   "sources": [
+    "pump.fun daily"
+   ],
+   "gem_hits_in_search": 0,
+   "stats": {},
+   "reasons": [
+    "HttpError: HTTP 429 for https://mainnet.helius-rpc.com/?api-key=***: max usage reached"
+   ],
+   "flags": [],
+   "notes": [],
+   "gems": [],
+   "trades": []
+  },
+  {
+   "wallet": "Gs5FHwYLrDBmCmiv5VhBLCvyiBmBYfcPedZDqR88GYeX",
+   "tier": "ERROR",
+   "labels": [
+    "Pump.fun weekly #1 Kimchi ($502.1k)"
    ],
    "sources": [
     "pump.fun weekly"
@@ -427,7 +362,7 @@ window.GEM_WALLETS = {
    "wallet": "9MzGVamWTAr1yUxSMTGEbiusM7XLWeEFE7Yp372QJk2r",
    "tier": "ERROR",
    "labels": [
-    "Pump.fun weekly #8 9mzgva ($83.5k)"
+    "Pump.fun weekly #6 9mzgva ($77.7k)"
    ],
    "sources": [
     "pump.fun weekly"
@@ -443,10 +378,67 @@ window.GEM_WALLETS = {
    "trades": []
   },
   {
-   "wallet": "2zz8q3PsYeh8y2FNNb4ESW2HkcthhVvAHzLrhs4AAS7D",
+   "wallet": "HXfcfJJCUPFKx66cQNe9Gm2aXPNBrhfBMxeYGJE617fF",
    "tier": "ERROR",
    "labels": [
-    "Pump.fun weekly #9 drgraino ($82.7k)"
+    "Pump.fun weekly #7 iruletrenches ($73.7k)"
+   ],
+   "sources": [
+    "pump.fun weekly"
+   ],
+   "gem_hits_in_search": 0,
+   "stats": {},
+   "reasons": [
+    "HttpError: HTTP 429 for https://mainnet.helius-rpc.com/?api-key=***: max usage reached"
+   ],
+   "flags": [],
+   "notes": [],
+   "gems": [],
+   "trades": []
+  },
+  {
+   "wallet": "FtvZqEgmmP82Lyj1sZshXXDHrpgmvoDk99zL5ZSo8jgF",
+   "tier": "ERROR",
+   "labels": [
+    "Pump.fun weekly #8 GEMS666X ($69.3k)"
+   ],
+   "sources": [
+    "pump.fun weekly"
+   ],
+   "gem_hits_in_search": 0,
+   "stats": {},
+   "reasons": [
+    "HttpError: HTTP 429 for https://mainnet.helius-rpc.com/?api-key=***: max usage reached"
+   ],
+   "flags": [],
+   "notes": [],
+   "gems": [],
+   "trades": []
+  },
+  {
+   "wallet": "Ao6SZtNEgADYtAwLu9hwpyxuSxVFDRMSnrZTr6dLZbBp",
+   "tier": "ERROR",
+   "labels": [
+    "Pump.fun weekly #9 lazycat988 ($68.5k)"
+   ],
+   "sources": [
+    "pump.fun weekly"
+   ],
+   "gem_hits_in_search": 0,
+   "stats": {},
+   "reasons": [
+    "HttpError: HTTP 429 for https://mainnet.helius-rpc.com/?api-key=***: max usage reached"
+   ],
+   "flags": [],
+   "notes": [],
+   "gems": [],
+   "trades": []
+  },
+  {
+   "wallet": "EJa8hKLxkSBvxT5ipKPyTfAvQCoSVUP87YoicTeuZ5xp",
+   "tier": "ERROR",
+   "labels": [
+    "Pump.fun weekly #10 soby0x ($67.4k)"
    ],
    "sources": [
     "pump.fun weekly"
@@ -465,7 +457,7 @@ window.GEM_WALLETS = {
    "wallet": "Bmi9zf27MNN5pjCtyv2Y15TDQoYgcbcmPTxvEoQ6UwWs",
    "tier": "ERROR",
    "labels": [
-    "Pump.fun monthly #2 Crypto_Keys ($303.9k)"
+    "Pump.fun monthly #1 Crypto_Keys ($315.2k)"
    ],
    "sources": [
     "pump.fun monthly"
@@ -484,7 +476,7 @@ window.GEM_WALLETS = {
    "wallet": "4UrFSCrGxgoCtCUBAEZq7ZmPK3Pczkxx7PwYnkBMi1KR",
    "tier": "ERROR",
    "labels": [
-    "Pump.fun monthly #4 J777Crypto ($259.7k)"
+    "Pump.fun monthly #3 J777Crypto ($285.6k)"
    ],
    "sources": [
     "pump.fun monthly"
@@ -500,10 +492,10 @@ window.GEM_WALLETS = {
    "trades": []
   },
   {
-   "wallet": "6hcX7fVMzeRpW3d7XhFsxYw2CuePfgSMmouZxSiNLj1U",
+   "wallet": "FniZYxox48b6FPfJC9XZVAdVT3fQ6dUiXzQ5ZBjUCyz6",
    "tier": "ERROR",
    "labels": [
-    "Pump.fun monthly #6 mrshaboing ($154.4k)"
+    "Pump.fun monthly #5 CORLEONE888 ($137.7k)"
    ],
    "sources": [
     "pump.fun monthly"
@@ -519,10 +511,10 @@ window.GEM_WALLETS = {
    "trades": []
   },
   {
-   "wallet": "5qNmAbegvHXSYXE5bCCoKAANSzvqfVbCqw4w2Qsfj7fh",
+   "wallet": "8tU3fy9cUEsnpnFZ86nvPmD7hkppsVnQbjHyLV2YC7DW",
    "tier": "ERROR",
    "labels": [
-    "Pump.fun monthly #9 MoEthWhale ($125.9k)"
+    "Pump.fun monthly #8 pyro ($109.3k)"
    ],
    "sources": [
     "pump.fun monthly"
@@ -541,7 +533,26 @@ window.GEM_WALLETS = {
    "wallet": "GNK5wwYHzBUUpJPzPbZJ8owZVgEy6pmtfkd2QwM27PG6",
    "tier": "ERROR",
    "labels": [
-    "Pump.fun monthly #10 MetaJeff_86 ($124.8k)"
+    "Pump.fun monthly #9 MetaJeff_86 ($106.5k)"
+   ],
+   "sources": [
+    "pump.fun monthly"
+   ],
+   "gem_hits_in_search": 0,
+   "stats": {},
+   "reasons": [
+    "HttpError: HTTP 429 for https://mainnet.helius-rpc.com/?api-key=***: max usage reached"
+   ],
+   "flags": [],
+   "notes": [],
+   "gems": [],
+   "trades": []
+  },
+  {
+   "wallet": "7XhGVpwYayvWeSiQncH6YKxJ9ApcBNSa4zpY5vWNSTj5",
+   "tier": "ERROR",
+   "labels": [
+    "Pump.fun monthly #10 Riku93 ($99.5k)"
    ],
    "sources": [
     "pump.fun monthly"
@@ -560,7 +571,7 @@ window.GEM_WALLETS = {
    "wallet": "5YRgrP3mjGzrzirYYN5HAQH19cTYREYwGxW6XRJQUzij",
    "tier": "ERROR",
    "labels": [
-    "Kolscan daily #1 slingoor ($42.7k)"
+    "Kolscan daily #1 slingoor ($51.9k)"
    ],
    "sources": [
     "kolscan"
@@ -576,10 +587,10 @@ window.GEM_WALLETS = {
    "trades": []
   },
   {
-   "wallet": "EqiFgyNw6kgrmYstWyrP8VjKhka7XEmKTZzHSmwpr1Zb",
+   "wallet": "88e2kBDJoN7eQCBj2sxT15etUZ3jPNzD4ijCs1TNySWJ",
    "tier": "ERROR",
    "labels": [
-    "Kolscan daily #2 ban ($9,450)"
+    "Kolscan daily #2 yeekidd ($20.2k)"
    ],
    "sources": [
     "kolscan"
@@ -595,10 +606,10 @@ window.GEM_WALLETS = {
    "trades": []
   },
   {
-   "wallet": "4Be9CvxqHW6BYiRAxW9Q3xu1ycTMWaL5z8NX4HR3ha7t",
+   "wallet": "JDd3hy3gQn2V982mi1zqhNqUw1GfV2UL6g76STojCJPN",
    "tier": "ERROR",
    "labels": [
-    "Kolscan daily #3 Mitch ($9,006)"
+    "Kolscan daily #3 West ($8,073)"
    ],
    "sources": [
     "kolscan"
@@ -614,10 +625,10 @@ window.GEM_WALLETS = {
    "trades": []
   },
   {
-   "wallet": "3L8RAxLkvwkz4CgHivaVRtq19741FAdGLk5DgjRfc1fW",
+   "wallet": "8274EUKEHK9t9yoNHx9BVpsk8SR8va6wg6aoAiaARBMC",
    "tier": "ERROR",
    "labels": [
-    "Kolscan daily #4 Inquixit ($8,718)"
+    "Kolscan daily #4 Dame ($5,960)"
    ],
    "sources": [
     "kolscan"
@@ -633,10 +644,10 @@ window.GEM_WALLETS = {
    "trades": []
   },
   {
-   "wallet": "78N177fzNJpp8pG49xDv1efYcTMSzo9tPTKEA9mAVkh2",
+   "wallet": "87rRdssFiTJKY4MGARa4G5vQ31hmR7MxSmhzeaJ5AAxJ",
    "tier": "ERROR",
    "labels": [
-    "Kolscan daily #5 Sheep ($7,819)"
+    "Kolscan daily #5 Dior ($5,921)"
    ],
    "sources": [
     "kolscan"
@@ -652,10 +663,10 @@ window.GEM_WALLETS = {
    "trades": []
   },
   {
-   "wallet": "862TYSvRYoiHAK3F3WwTRYAfuGiQaGdxedN9AGvRGWo2",
+   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
    "tier": "ERROR",
    "labels": [
-    "Kolscan daily #6 Wugi ($4,514)"
+    "Kolscan daily #6 decu ($4,738)"
    ],
    "sources": [
     "kolscan"
@@ -671,10 +682,10 @@ window.GEM_WALLETS = {
    "trades": []
   },
   {
-   "wallet": "DtjYbZntc2mEm1UrZHNcKguak6h6QM4S5xobnwFgg92Y",
+   "wallet": "ardinRsN1mNYVeoJWTBsWeYeXvuR9UUDGMsCDKpb6AT",
    "tier": "ERROR",
    "labels": [
-    "Kolscan daily #7 Files ($3,663)"
+    "Kolscan daily #7 trunoest ($3,174)"
    ],
    "sources": [
     "kolscan"
@@ -690,10 +701,10 @@ window.GEM_WALLETS = {
    "trades": []
   },
   {
-   "wallet": "AQdBYZNy3BZ1vouGUjA1w9Ay7aq7kH5UQSuh4LQWKotY",
+   "wallet": "4xd3Y2qvX43wwfLupdQVsE5ZTpnhXmpn8Dmf4Hufkj9n",
    "tier": "ERROR",
    "labels": [
-    "Kolscan daily #8 Armoski ($2,857)"
+    "Kolscan daily #8 Financial Improv ($3,163)"
    ],
    "sources": [
     "kolscan"
@@ -709,10 +720,10 @@ window.GEM_WALLETS = {
    "trades": []
   },
   {
-   "wallet": "CEUA7zVoDRqRYoeHTP58UHU6TR8yvtVbeLrX1dppqoXJ",
+   "wallet": "DfMxre4cKmvogbLrPigxmibVTTQDuzjdXojWzjCXXhzj",
    "tier": "ERROR",
    "labels": [
-    "Kolscan daily #9 Tom ($2,676)"
+    "Kolscan daily #9 Euris ($3,140)"
    ],
    "sources": [
     "kolscan"
@@ -728,10 +739,10 @@ window.GEM_WALLETS = {
    "trades": []
   },
   {
-   "wallet": "5ruP877fu8sBshx9inDeHsVLjnJtgVBTbjnbupeDHYHH",
+   "wallet": "4yo9CUuTBbds9NFhZd4MzPiZZkUvveXdTnAH8qMsE8ku",
    "tier": "ERROR",
    "labels": [
-    "Kolscan daily #10 Sanity ($2,632)"
+    "Kolscan daily #10 Gfree ($3,060)"
    ],
    "sources": [
     "kolscan"
@@ -2001,6 +2012,25 @@ window.GEM_WALLETS = {
    "trades": []
   },
   {
+   "wallet": "G94HLn9SuvSjyW3KEWfPJZQFCy33J59FGDASgFDVjRjV",
+   "tier": "ERROR",
+   "labels": [
+    "Fomo top-50 #34 @letsdance ($141.0k PnL, 273 trades) · in-app wallet"
+   ],
+   "sources": [
+    "fomo-top50"
+   ],
+   "gem_hits_in_search": 0,
+   "stats": {},
+   "reasons": [
+    "HttpError: HTTP 429 for https://mainnet.helius-rpc.com/?api-key=***: max usage reached"
+   ],
+   "flags": [],
+   "notes": [],
+   "gems": [],
+   "trades": []
+  },
+  {
    "wallet": "6XkGZFbSusrc7uUEQFTpbkjLpzQ5Q1JovPaZQTeBzZHz",
    "tier": "ERROR",
    "labels": [
@@ -2480,6 +2510,25 @@ window.GEM_WALLETS = {
    "tier": "ERROR",
    "labels": [
     "Fomo top-50 #49 @astaso1 ($103.1k PnL, 376 trades)"
+   ],
+   "sources": [
+    "fomo-top50"
+   ],
+   "gem_hits_in_search": 0,
+   "stats": {},
+   "reasons": [
+    "HttpError: HTTP 429 for https://mainnet.helius-rpc.com/?api-key=***: max usage reached"
+   ],
+   "flags": [],
+   "notes": [],
+   "gems": [],
+   "trades": []
+  },
+  {
+   "wallet": "3FyBTtWvhzG5p1HuTDYUEFGu7eNCZAHvvRPweXWcZsiw",
+   "tier": "ERROR",
+   "labels": [
+    "Fomo top-50 #49 @astaso1 ($103.1k PnL, 376 trades) · in-app wallet"
    ],
    "sources": [
     "fomo-top50"
