@@ -1,5 +1,5 @@
 window.GEM_ACTIVITY = {
- "updated_at": 1798434406,
+ "updated_at": 1798466956,
  "mode": "holdings",
  "tracked": [
   {
@@ -34,7 +34,7 @@ window.GEM_ACTIVITY = {
   },
   {
    "wallet": "2X4H5Y9C4Fy6Pf3wpq8Q4gMvLcWvfrrwDv2bdR8AAwQv",
-   "label": "consistent Orange (score 148)",
+   "label": "consistent orange (score 148)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -93,38 +93,26 @@ window.GEM_ACTIVITY = {
    "gems": 0
   },
   {
-   "wallet": "4JqniXGd937ashYbnHZ9a1Qmu9NZtz4CvQsXcLSC98JM",
-   "label": "small-money winner WinDiese1",
+   "wallet": "GVwSEwwREJk6RjYwu9QNqYHxT71g7Y8s2gK16DxW4SCy",
+   "label": "small-money winner MPC99",
    "tier": "BOARD",
    "gems": 0
   },
   {
-   "wallet": "8xyReC3YxHiW9nxuSdRWGuBoQ22SLwBa6A1CQXxqxQYj",
-   "label": "small-money winner Prop_Joe",
+   "wallet": "5b9tEe5XgTMECWDQuUqbjdq8Ptrwgk7mstKKCMjDQEXk",
+   "label": "small-money winner poopie00",
    "tier": "BOARD",
    "gems": 0
   },
   {
-   "wallet": "DHLCGeocQV7rYS5hHQxdHC4fSMVT85okCfq6HJY8YnfE",
-   "label": "small-money winner W1lhelm",
-   "tier": "BOARD",
-   "gems": 0
-  },
-  {
-   "wallet": "D7pWMywK85ZfduUQn5UidKCGHNcuEUWYxhEDMFNQkaro",
-   "label": "small-money winner gusfromcrypto",
+   "wallet": "4yo9CUuTBbds9NFhZd4MzPiZZkUvveXdTnAH8qMsE8ku",
+   "label": "small-money winner gfree",
    "tier": "BOARD",
    "gems": 0
   },
   {
    "wallet": "D6G6BsqyXEhRV9R2uXs5iPHJtA9owrPq4yfEysuuGHh",
    "label": "small-money winner TheMeowiverse",
-   "tier": "BOARD",
-   "gems": 0
-  },
-  {
-   "wallet": "ASzVh1cX9SpKPQwUtD6gmJJdbmnDhVCam9Ra6VvQx6tr",
-   "label": "small-money winner nicksol",
    "tier": "BOARD",
    "gems": 0
   },
@@ -136,6 +124,21 @@ window.GEM_ACTIVITY = {
   }
  ],
  "events": [
+  {
+   "ts": 1798466523,
+   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
+   "label": "consistent decu (score 232)",
+   "tier": "BOARD",
+   "gems": 0,
+   "side": "buy",
+   "mint": "9v99ZMveD9R6QvXNF2S1jcrtxAnesWVyJe1LzgX5CwB5",
+   "tokens": 31954053.45848,
+   "usd": 1220.33,
+   "symbol": "CAPI",
+   "price": 3.819e-05,
+   "market_cap": 38196.0,
+   "liquidity": 22318.01
+  },
   {
    "ts": 1798415605,
    "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
@@ -4619,21 +4622,6 @@ window.GEM_ACTIVITY = {
    "symbol": "Top",
    "price": 2.482e-06,
    "market_cap": 2482.33,
-   "liquidity": null
-  },
-  {
-   "ts": 1795897664,
-   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
-   "label": "consistent decu (score 145)",
-   "tier": "BOARD",
-   "gems": 0,
-   "side": "buy",
-   "mint": "FduwPXewNk5wR43FFjnHiHMCtuTM8t68gJyiaGPVGhdi",
-   "tokens": 12523905.266464,
-   "usd": 25.81,
-   "symbol": "BAAAH",
-   "price": 2.061e-06,
-   "market_cap": 2061.46,
    "liquidity": null
   }
  ],

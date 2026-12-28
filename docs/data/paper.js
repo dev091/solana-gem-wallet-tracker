@@ -1,5 +1,5 @@
 window.GEM_PAPER = {
- "updated_at": 1798434406,
+ "updated_at": 1798466956,
  "stake_usd": 20.0,
  "fee_pct_per_side": 2.0,
  "max_hold_hours": 48,
@@ -871,14 +871,27 @@ window.GEM_PAPER = {
  "open": [
   {
    "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
+   "label": "consistent decu (score 232)",
+   "tier": "BOARD",
+   "mint": "9v99ZMveD9R6QvXNF2S1jcrtxAnesWVyJe1LzgX5CwB5",
+   "symbol": "CAPI",
+   "opened_at": 1798466956,
+   "entry": 3.819e-05,
+   "peak": 3.819e-05,
+   "last": 3.819e-05,
+   "price_24h": null,
+   "wallet_buy_usd": 1220.33
+  },
+  {
+   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
    "label": "consistent decu (score 230)",
    "tier": "BOARD",
    "mint": "ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe",
    "symbol": "ANT",
    "opened_at": 1798416016,
    "entry": 156.059,
-   "peak": 156.47,
-   "last": 156.47,
+   "peak": 157.79,
+   "last": 157.79,
    "price_24h": null,
    "wallet_buy_usd": 45.5
   }
