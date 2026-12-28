@@ -1,5 +1,5 @@
 {
- "updated_at": 1798466956,
+ "updated_at": 1798502213,
  "mode": "holdings",
  "tracked": [
   {
@@ -21,14 +21,14 @@
    "gems": 0
   },
   {
-   "wallet": "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM",
-   "label": "consistent Schoen (score 153)",
+   "wallet": "BQVz7fQ1WsQmSTMY3umdPEPPTm1sdcBcX9sP7o6kPRmB",
+   "label": "consistent Limfork.eth (score 154)",
    "tier": "BOARD",
    "gems": 0
   },
   {
-   "wallet": "BQVz7fQ1WsQmSTMY3umdPEPPTm1sdcBcX9sP7o6kPRmB",
-   "label": "consistent limfork (score 152)",
+   "wallet": "5hAgYC8TJCcEZV7LTXAzkTrm7YL29YXyQQJPCNrG84zM",
+   "label": "consistent Schoen (score 153)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -52,7 +52,7 @@
   },
   {
    "wallet": "95TWoKkvv2z85EXBzd2z6NwbxH2f54AvwuCA9x3NoKep",
-   "label": "consistent killuacooks (score 134)",
+   "label": "consistent Killua (score 136)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -93,8 +93,14 @@
    "gems": 0
   },
   {
-   "wallet": "GVwSEwwREJk6RjYwu9QNqYHxT71g7Y8s2gK16DxW4SCy",
-   "label": "small-money winner MPC99",
+   "wallet": "2mugaE4AqCvgS5Drz4PE3FnBqHF65tw4GjLCvJLj8eR6",
+   "label": "small-money winner MrKeroro",
+   "tier": "BOARD",
+   "gems": 0
+  },
+  {
+   "wallet": "8274EUKEHK9t9yoNHx9BVpsk8SR8va6wg6aoAiaARBMC",
+   "label": "small-money winner DameWebThree",
    "tier": "BOARD",
    "gems": 0
   },
@@ -105,8 +111,14 @@
    "gems": 0
   },
   {
-   "wallet": "4yo9CUuTBbds9NFhZd4MzPiZZkUvveXdTnAH8qMsE8ku",
-   "label": "small-money winner gfree",
+   "wallet": "GVwSEwwREJk6RjYwu9QNqYHxT71g7Y8s2gK16DxW4SCy",
+   "label": "small-money winner MPC99",
+   "tier": "BOARD",
+   "gems": 0
+  },
+  {
+   "wallet": "FLjKtyJ4YhAkbVmq83wueBiaaTESTF6V8nV9Vx4TSRfy",
+   "label": "small-money winner TOONFINITY",
    "tier": "BOARD",
    "gems": 0
   },
@@ -117,13 +129,58 @@
    "gems": 0
   },
   {
-   "wallet": "9VThvAJazqHVYyJpQ5WjNFuunVN8aDZaSFbiK7kSXHWZ",
-   "label": "small-money winner ClareyVI",
+   "wallet": "HgPWc9M3qp8S3GmgyjU397nS1Hn1rouifauh2NRiQGZC",
+   "label": "small-money winner letitgoletitgo",
    "tier": "BOARD",
    "gems": 0
   }
  ],
  "events": [
+  {
+   "ts": 1798501732,
+   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
+   "label": "consistent decu (score 232)",
+   "tier": "BOARD",
+   "gems": 0,
+   "side": "buy",
+   "mint": "FBSJiVPQp6wL2cbninrT9R7MGAHb6gbQnBRfaZwrgge4",
+   "tokens": 37726463.022409,
+   "usd": 1446.81,
+   "symbol": "VLTNX",
+   "price": 3.835e-05,
+   "market_cap": 38355.0,
+   "liquidity": 22557.92
+  },
+  {
+   "ts": 1798501732,
+   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
+   "label": "consistent decu (score 232)",
+   "tier": "BOARD",
+   "gems": 0,
+   "side": "buy",
+   "mint": "5HHFTmL2apEhy4CZuyRd1DnW7nKtdVTRafXtJ6n7cY3D",
+   "tokens": 33550875.056742,
+   "usd": 1265.87,
+   "symbol": "CAPIX",
+   "price": 3.773e-05,
+   "market_cap": 37738.0,
+   "liquidity": 22219.71
+  },
+  {
+   "ts": 1798501732,
+   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
+   "label": "consistent decu (score 232)",
+   "tier": "BOARD",
+   "gems": 0,
+   "side": "buy",
+   "mint": "7kXUSwiFzwgQaVdG6Qhx6pmxLVgJAkEgmpXFQgoSM3Mh",
+   "tokens": 33908874.599095,
+   "usd": 1281.08,
+   "symbol": "FRSTX",
+   "price": 3.778e-05,
+   "market_cap": 37785.0,
+   "liquidity": 22252.15
+  },
   {
    "ts": 1798466523,
    "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
@@ -4578,51 +4635,6 @@
    "price": 4.832e-05,
    "market_cap": 48320.0,
    "liquidity": 27831.15
-  },
-  {
-   "ts": 1795915912,
-   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
-   "label": "consistent decu (score 145)",
-   "tier": "BOARD",
-   "gems": 0,
-   "side": "sell",
-   "mint": "7xJYYjHZEWQCjAFgiRnZ9B25JaLZ4ajKfdJtQrmCpump",
-   "tokens": 20518828.901941,
-   "usd": 40.24,
-   "symbol": "Top",
-   "price": 1.961e-06,
-   "market_cap": 1961.9,
-   "liquidity": null
-  },
-  {
-   "ts": 1795915912,
-   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
-   "label": "consistent decu (score 145)",
-   "tier": "BOARD",
-   "gems": 0,
-   "side": "buy",
-   "mint": "G1huxQGFiWA6TBU2oqVBvxUVQEb5SskLTt9Zb14dYRk1",
-   "tokens": 544286.6426149979,
-   "usd": 152.89,
-   "symbol": "PARALOOM",
-   "price": 0.0002809,
-   "market_cap": 280934243.0,
-   "liquidity": 1123798.45
-  },
-  {
-   "ts": 1795897664,
-   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
-   "label": "consistent decu (score 145)",
-   "tier": "BOARD",
-   "gems": 0,
-   "side": "buy",
-   "mint": "7xJYYjHZEWQCjAFgiRnZ9B25JaLZ4ajKfdJtQrmCpump",
-   "tokens": 20518828.901941,
-   "usd": 50.93,
-   "symbol": "Top",
-   "price": 2.482e-06,
-   "market_cap": 2482.33,
-   "liquidity": null
   }
  ],
  "consensus": []
