@@ -1,5 +1,5 @@
 {
- "updated_at": 1798402219,
+ "updated_at": 1798416016,
  "mode": "holdings",
  "tracked": [
   {
@@ -118,6 +118,21 @@
   }
  ],
  "events": [
+  {
+   "ts": 1798415605,
+   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
+   "label": "consistent decu (score 230)",
+   "tier": "BOARD",
+   "gems": 0,
+   "side": "buy",
+   "mint": "ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe",
+   "tokens": 0.29153399999999996,
+   "usd": 45.5,
+   "symbol": "ANT",
+   "price": 156.059,
+   "market_cap": 2379902.0,
+   "liquidity": 3243029.22
+  },
   {
    "ts": 1798244646,
    "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
@@ -4602,21 +4617,6 @@
    "price": 2.061e-06,
    "market_cap": 2061.46,
    "liquidity": null
-  },
-  {
-   "ts": 1795660055,
-   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
-   "label": "consistent notdecu (score 135)",
-   "tier": "BOARD",
-   "gems": 0,
-   "side": "buy",
-   "mint": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
-   "tokens": 24362.100483000002,
-   "usd": 64.39,
-   "symbol": "PUMP",
-   "price": 0.002643,
-   "market_cap": 932222537.0,
-   "liquidity": 18433018.65
   }
  ],
  "consensus": []
