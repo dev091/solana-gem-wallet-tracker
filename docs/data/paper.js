@@ -1,5 +1,5 @@
 window.GEM_PAPER = {
- "updated_at": 1798502213,
+ "updated_at": 1798524776,
  "stake_usd": 20.0,
  "fee_pct_per_side": 2.0,
  "max_hold_hours": 48,
@@ -877,8 +877,8 @@ window.GEM_PAPER = {
    "symbol": "FRSTX",
    "opened_at": 1798502213,
    "entry": 3.778e-05,
-   "peak": 3.778e-05,
-   "last": 3.778e-05,
+   "peak": 3.855e-05,
+   "last": 3.855e-05,
    "price_24h": null,
    "wallet_buy_usd": 1281.08
   },
@@ -930,8 +930,8 @@ window.GEM_PAPER = {
    "opened_at": 1798416016,
    "entry": 156.059,
    "peak": 157.79,
-   "last": 154.86,
-   "price_24h": null,
+   "last": 155.92,
+   "price_24h": 155.92,
    "wallet_buy_usd": 45.5
   }
  ],
