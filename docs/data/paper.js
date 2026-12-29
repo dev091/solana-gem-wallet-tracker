@@ -1,5 +1,5 @@
 window.GEM_PAPER = {
- "updated_at": 1798524776,
+ "updated_at": 1798556854,
  "stake_usd": 20.0,
  "fee_pct_per_side": 2.0,
  "max_hold_hours": 48,
@@ -871,6 +871,19 @@ window.GEM_PAPER = {
  "open": [
   {
    "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
+   "label": "consistent decu (score 234)",
+   "tier": "BOARD",
+   "mint": "5Fgj3oZbci4MtY2ek9rGgVH3NKq4j1JuVn23srgm9dRp",
+   "symbol": "UNKNOWN",
+   "opened_at": 1798556854,
+   "entry": 4.173e-06,
+   "peak": 4.173e-06,
+   "last": 4.173e-06,
+   "price_24h": null,
+   "wallet_buy_usd": 182.64
+  },
+  {
+   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
    "label": "consistent decu (score 232)",
    "tier": "BOARD",
    "mint": "7kXUSwiFzwgQaVdG6Qhx6pmxLVgJAkEgmpXFQgoSM3Mh",
@@ -878,7 +891,7 @@ window.GEM_PAPER = {
    "opened_at": 1798502213,
    "entry": 3.778e-05,
    "peak": 3.855e-05,
-   "last": 3.855e-05,
+   "last": 3.819e-05,
    "price_24h": null,
    "wallet_buy_usd": 1281.08
   },
@@ -890,8 +903,8 @@ window.GEM_PAPER = {
    "symbol": "CAPIX",
    "opened_at": 1798502213,
    "entry": 3.773e-05,
-   "peak": 3.773e-05,
-   "last": 3.773e-05,
+   "peak": 3.828e-05,
+   "last": 3.828e-05,
    "price_24h": null,
    "wallet_buy_usd": 1265.87
   },
@@ -904,7 +917,7 @@ window.GEM_PAPER = {
    "opened_at": 1798502213,
    "entry": 3.835e-05,
    "peak": 3.835e-05,
-   "last": 3.835e-05,
+   "last": 3.809e-05,
    "price_24h": null,
    "wallet_buy_usd": 1446.81
   },
@@ -918,7 +931,7 @@ window.GEM_PAPER = {
    "entry": 3.819e-05,
    "peak": 3.843e-05,
    "last": 3.843e-05,
-   "price_24h": null,
+   "price_24h": 3.843e-05,
    "wallet_buy_usd": 1220.33
   },
   {
@@ -930,7 +943,7 @@ window.GEM_PAPER = {
    "opened_at": 1798416016,
    "entry": 156.059,
    "peak": 157.79,
-   "last": 155.92,
+   "last": 156.71,
    "price_24h": 155.92,
    "wallet_buy_usd": 45.5
   }
