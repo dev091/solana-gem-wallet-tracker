@@ -9,7 +9,7 @@
    "opened_at": 1798416016,
    "entry": 156.059,
    "peak": 157.79,
-   "last": 156.71,
+   "last": 151.32,
    "price_24h": 155.92,
    "wallet_buy_usd": 45.5
   },
@@ -48,7 +48,7 @@
    "opened_at": 1798502213,
    "entry": 3.773e-05,
    "peak": 3.828e-05,
-   "last": 3.828e-05,
+   "last": 3.7698150854310554e-05,
    "price_24h": null,
    "wallet_buy_usd": 1265.87
   },
@@ -61,7 +61,7 @@
    "opened_at": 1798502213,
    "entry": 3.835e-05,
    "peak": 3.835e-05,
-   "last": 3.809e-05,
+   "last": 3.781e-05,
    "price_24h": null,
    "wallet_buy_usd": 1446.81
   },
@@ -73,10 +73,23 @@
    "symbol": "UNKNOWN",
    "opened_at": 1798556854,
    "entry": 4.173e-06,
-   "peak": 4.173e-06,
-   "last": 4.173e-06,
+   "peak": 4.181e-06,
+   "last": 4.181e-06,
    "price_24h": null,
    "wallet_buy_usd": 182.64
+  },
+  {
+   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
+   "label": "consistent decu (score 234)",
+   "tier": "BOARD",
+   "mint": "7G3vt1VAKrvke5crYRmN86qccHMSta6aBQ4GisbVpump",
+   "symbol": "HOLD",
+   "opened_at": 1798581317,
+   "entry": 1.907e-06,
+   "peak": 1.907e-06,
+   "last": 1.907e-06,
+   "price_24h": null,
+   "wallet_buy_usd": 51.85
   }
  ],
  "closed": [
