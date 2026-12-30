@@ -74,9 +74,22 @@
    "opened_at": 1798581317,
    "entry": 1.907e-06,
    "peak": 1.907e-06,
-   "last": 1.834e-06,
+   "last": 1.814e-06,
    "price_24h": null,
    "wallet_buy_usd": 51.85
+  },
+  {
+   "wallet": "ardinRsN1mNYVeoJWTBsWeYeXvuR9UUDGMsCDKpb6AT",
+   "label": "consistent trunoest (score 220)",
+   "tier": "BOARD",
+   "mint": "ASbipPUTvR3dF1NhFC6xZPAtDXyjMMKYvG8zA2b9BJUd",
+   "symbol": "SI",
+   "opened_at": 1798624413,
+   "entry": 2.195e-05,
+   "peak": 2.195e-05,
+   "last": 2.195e-05,
+   "price_24h": null,
+   "wallet_buy_usd": 668.89
   }
  ],
  "closed": [

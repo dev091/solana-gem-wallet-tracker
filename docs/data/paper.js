@@ -1,5 +1,5 @@
 window.GEM_PAPER = {
- "updated_at": 1798598132,
+ "updated_at": 1798624413,
  "stake_usd": 20.0,
  "fee_pct_per_side": 2.0,
  "max_hold_hours": 48,
@@ -870,6 +870,19 @@ window.GEM_PAPER = {
  },
  "open": [
   {
+   "wallet": "ardinRsN1mNYVeoJWTBsWeYeXvuR9UUDGMsCDKpb6AT",
+   "label": "consistent trunoest (score 220)",
+   "tier": "BOARD",
+   "mint": "ASbipPUTvR3dF1NhFC6xZPAtDXyjMMKYvG8zA2b9BJUd",
+   "symbol": "SI",
+   "opened_at": 1798624413,
+   "entry": 2.195e-05,
+   "peak": 2.195e-05,
+   "last": 2.195e-05,
+   "price_24h": null,
+   "wallet_buy_usd": 668.89
+  },
+  {
    "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
    "label": "consistent decu (score 234)",
    "tier": "BOARD",
@@ -878,7 +891,7 @@ window.GEM_PAPER = {
    "opened_at": 1798581317,
    "entry": 1.907e-06,
    "peak": 1.907e-06,
-   "last": 1.834e-06,
+   "last": 1.814e-06,
    "price_24h": null,
    "wallet_buy_usd": 51.85
   },
