@@ -1,25 +1,25 @@
 window.GEM_PAPER = {
- "updated_at": 1798581317,
+ "updated_at": 1798598132,
  "stake_usd": 20.0,
  "fee_pct_per_side": 2.0,
  "max_hold_hours": 48,
  "summary": {
   "overall": {
-   "trades": 816,
+   "trades": 817,
    "mirror": {
-    "pnl_usd": -1961.03,
+    "pnl_usd": -1962.39,
     "win_rate": 0.148,
     "avg_return_pct": -12.0,
     "best_x": 20.33
    },
    "tp2x_half": {
-    "pnl_usd": -2181.66,
+    "pnl_usd": -2183.02,
     "win_rate": 0.153,
     "avg_return_pct": -13.4,
     "best_x": 11.13
    },
    "hold_24h": {
-    "pnl_usd": -2172.41,
+    "pnl_usd": -2173.22,
     "win_rate": 0.146,
     "avg_return_pct": -13.3,
     "best_x": 9.67
@@ -843,27 +843,27 @@ window.GEM_PAPER = {
     "tier": "BOARD"
    },
    {
-    "trades": 253,
+    "trades": 254,
     "mirror": {
-     "pnl_usd": -659.77,
+     "pnl_usd": -661.13,
      "win_rate": 0.126,
      "avg_return_pct": -13.0,
      "best_x": 1.88
     },
     "tp2x_half": {
-     "pnl_usd": -656.83,
+     "pnl_usd": -658.19,
      "win_rate": 0.126,
      "avg_return_pct": -13.0,
      "best_x": 1.88
     },
     "hold_24h": {
-     "pnl_usd": -674.39,
-     "win_rate": 0.095,
+     "pnl_usd": -675.2,
+     "win_rate": 0.094,
      "avg_return_pct": -13.3,
      "best_x": 2.02
     },
     "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
-    "label": "consistent decu (score 225)",
+    "label": "consistent decu (score 230)",
     "tier": "BOARD"
    }
   ]
@@ -878,7 +878,7 @@ window.GEM_PAPER = {
    "opened_at": 1798581317,
    "entry": 1.907e-06,
    "peak": 1.907e-06,
-   "last": 1.907e-06,
+   "last": 1.834e-06,
    "price_24h": null,
    "wallet_buy_usd": 51.85
   },
@@ -905,7 +905,7 @@ window.GEM_PAPER = {
    "entry": 3.778e-05,
    "peak": 3.855e-05,
    "last": 3.819e-05,
-   "price_24h": null,
+   "price_24h": 3.819e-05,
    "wallet_buy_usd": 1281.08
   },
   {
@@ -918,7 +918,7 @@ window.GEM_PAPER = {
    "entry": 3.773e-05,
    "peak": 3.828e-05,
    "last": 3.7698150854310554e-05,
-   "price_24h": null,
+   "price_24h": 3.7698150854310554e-05,
    "wallet_buy_usd": 1265.87
   },
   {
@@ -931,7 +931,7 @@ window.GEM_PAPER = {
    "entry": 3.835e-05,
    "peak": 3.835e-05,
    "last": 3.781e-05,
-   "price_24h": null,
+   "price_24h": 3.781e-05,
    "wallet_buy_usd": 1446.81
   },
   {
@@ -946,7 +946,9 @@ window.GEM_PAPER = {
    "last": 3.843e-05,
    "price_24h": 3.843e-05,
    "wallet_buy_usd": 1220.33
-  },
+  }
+ ],
+ "closed": [
   {
    "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
    "label": "consistent decu (score 230)",
@@ -956,12 +958,18 @@ window.GEM_PAPER = {
    "opened_at": 1798416016,
    "entry": 156.059,
    "peak": 157.79,
-   "last": 151.32,
+   "last": 151.41,
    "price_24h": 155.92,
-   "wallet_buy_usd": 45.5
-  }
- ],
- "closed": [
+   "wallet_buy_usd": 45.5,
+   "closed_at": 1798598132,
+   "exit": 151.41,
+   "reason": "48h limit",
+   "returns": {
+    "mirror": 0.9318,
+    "tp2x_half": 0.9318,
+    "hold_24h": 0.9595
+   }
+  },
   {
    "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
    "label": "consistent decu (score 225)",
@@ -7239,27 +7247,6 @@ window.GEM_PAPER = {
     "mirror": 0.8467,
     "tp2x_half": 0.8467,
     "hold_24h": 0.9238
-   }
-  },
-  {
-   "wallet": "ardinRsN1mNYVeoJWTBsWeYeXvuR9UUDGMsCDKpb6AT",
-   "label": "consistent trunoest (score 106)",
-   "tier": "BOARD",
-   "mint": "3q7wYUQb8TrfQnsdLbUz8Pe752aLprHuJdveZriQUP21",
-   "symbol": "TRUMP",
-   "opened_at": 1794296726,
-   "entry": 2.7,
-   "peak": 2.7,
-   "last": 2.7,
-   "price_24h": 2.7,
-   "wallet_buy_usd": 100.64,
-   "closed_at": 1794484713,
-   "exit": 2.7,
-   "reason": "48h limit",
-   "returns": {
-    "mirror": 0.9604,
-    "tp2x_half": 0.9604,
-    "hold_24h": 0.9604
    }
   }
  ]

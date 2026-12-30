@@ -1,16 +1,16 @@
 {
- "updated_at": 1798581317,
+ "updated_at": 1798598132,
  "mode": "holdings",
  "tracked": [
   {
    "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
-   "label": "consistent decu (score 234)",
+   "label": "consistent decu (score 235)",
    "tier": "BOARD",
    "gems": 0
   },
   {
    "wallet": "ardinRsN1mNYVeoJWTBsWeYeXvuR9UUDGMsCDKpb6AT",
-   "label": "consistent trunoest (score 217)",
+   "label": "consistent trunoest (score 218)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -40,7 +40,7 @@
   },
   {
    "wallet": "3VUNtVtjjx5ckUojT7UocJ5fbuAJRsNUXNfTBnPte9vC",
-   "label": "consistent buddhaaaaa (score 147)",
+   "label": "consistent buddhaaaaa (score 148)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -82,7 +82,7 @@
   },
   {
    "wallet": "6DQAGJT7VZPVBsuG4kn3AvpyHCEi7B2RFFvMZdbqQqqP",
-   "label": "consistent cupsey (score 121)",
+   "label": "consistent cupsey (score 122)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -93,44 +93,38 @@
    "gems": 0
   },
   {
-   "wallet": "D6G6BsqyXEhRV9R2uXs5iPHJtA9owrPq4yfEysuuGHh",
-   "label": "small-money winner TheMeowiverse",
+   "wallet": "D7pWMywK85ZfduUQn5UidKCGHNcuEUWYxhEDMFNQkaro",
+   "label": "small-money winner gusfromcrypto",
+   "tier": "BOARD",
+   "gems": 0
+  },
+  {
+   "wallet": "JB8LkFgN7U5UJMwYrBcHCheB3z789rbAsJRYcwKmeAaz",
+   "label": "small-money winner megadolphinmani",
+   "tier": "BOARD",
+   "gems": 0
+  },
+  {
+   "wallet": "9japeoi9ZRGpyxYeL1yHoHcv1YRSAMhmoU2qQfigjWfS",
+   "label": "small-money winner paidprolobe",
+   "tier": "BOARD",
+   "gems": 0
+  },
+  {
+   "wallet": "9ozDKdTXzWYSG5b1WueqrzY2DWDWRVhWVJQKKcYhc1du",
+   "label": "small-money winner Noctis0613",
+   "tier": "BOARD",
+   "gems": 0
+  },
+  {
+   "wallet": "GqmcaSifZSgorEE6Kek6AhXX48zh7BwatdD4UrnKRP6h",
+   "label": "small-money winner BasedGloryVisor",
    "tier": "BOARD",
    "gems": 0
   },
   {
    "wallet": "3Bfz5m771c6KQiZdXLdZRZRawqug6HCi4bFUp4GQ62kB",
    "label": "small-money winner Iegend",
-   "tier": "BOARD",
-   "gems": 0
-  },
-  {
-   "wallet": "Ac1s5vPBXhTaRcaSaLDegEnY3PpEBe9G3eyTJCQy5rmm",
-   "label": "small-money winner ExodusX",
-   "tier": "BOARD",
-   "gems": 0
-  },
-  {
-   "wallet": "5b9tEe5XgTMECWDQuUqbjdq8Ptrwgk7mstKKCMjDQEXk",
-   "label": "small-money winner poopie00",
-   "tier": "BOARD",
-   "gems": 0
-  },
-  {
-   "wallet": "FoU8ug5jpRZexKzdJES35VAUptY56oPGRpGm4NXHRQ3S",
-   "label": "small-money winner YN2YT",
-   "tier": "BOARD",
-   "gems": 0
-  },
-  {
-   "wallet": "6WK3jeSbW8fvyNezmL6Xqoz412SHrk8QRDxvTEpjtG6d",
-   "label": "small-money winner thornyshark1853",
-   "tier": "BOARD",
-   "gems": 0
-  },
-  {
-   "wallet": "FLjKtyJ4YhAkbVmq83wueBiaaTESTF6V8nV9Vx4TSRfy",
-   "label": "small-money winner TOONFINITY",
    "tier": "BOARD",
    "gems": 0
   }
