@@ -62,7 +62,7 @@
    "entry": 1.907e-06,
    "peak": 1.907e-06,
    "last": 1.833e-06,
-   "price_24h": null,
+   "price_24h": 1.833e-06,
    "wallet_buy_usd": 51.85
   },
   {
@@ -74,7 +74,7 @@
    "opened_at": 1798624413,
    "entry": 2.195e-05,
    "peak": 2.195e-05,
-   "last": 1.109e-05,
+   "last": 1.821e-05,
    "price_24h": null,
    "wallet_buy_usd": 668.89
   }
