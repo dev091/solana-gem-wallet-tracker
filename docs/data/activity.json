@@ -1,5 +1,5 @@
 {
- "updated_at": 1798671581,
+ "updated_at": 1798687954,
  "mode": "holdings",
  "tracked": [
   {
@@ -45,6 +45,12 @@
    "gems": 0
   },
   {
+   "wallet": "6HJetMbdHBuk3mLUainxAPpBpWzDgYbHGTS2TqDAUSX2",
+   "label": "consistent LJC (score 137)",
+   "tier": "BOARD",
+   "gems": 0
+  },
+  {
    "wallet": "95TWoKkvv2z85EXBzd2z6NwbxH2f54AvwuCA9x3NoKep",
    "label": "consistent Killua (score 137)",
    "tier": "BOARD",
@@ -57,20 +63,14 @@
    "gems": 0
   },
   {
-   "wallet": "6HJetMbdHBuk3mLUainxAPpBpWzDgYbHGTS2TqDAUSX2",
-   "label": "consistent onlyljc (score 136)",
+   "wallet": "J23qr98GjGJJqKq9CBEnyRhHbmkaVxtTJNNxKu597wsA",
+   "label": "consistent gr3gg (score 128)",
    "tier": "BOARD",
    "gems": 0
   },
   {
    "wallet": "2QrfK8gf3vBcFfuaCJbFxGk3w1JxwjamGE9aGwdQHFas",
    "label": "consistent Thokani (score 127)",
-   "tier": "BOARD",
-   "gems": 0
-  },
-  {
-   "wallet": "J23qr98GjGJJqKq9CBEnyRhHbmkaVxtTJNNxKu597wsA",
-   "label": "consistent gr3g (score 127)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -99,14 +99,8 @@
    "gems": 0
   },
   {
-   "wallet": "7wVoo2tRwPUpP4Wbzu6kMXTDeB5uevt47YSdBZkWpDgs",
-   "label": "small-money winner 1mew",
-   "tier": "BOARD",
-   "gems": 0
-  },
-  {
-   "wallet": "7o8r5cuy2z2kz8G6i44574p7dJoWZ7wvjmMigPqdWUm5",
-   "label": "small-money winner elcidcampeador",
+   "wallet": "95vxbgsrhV76xmQEM9cCMLerq1hvD7qT3zwDFCFbP1KU",
+   "label": "small-money winner imtheblob",
    "tier": "BOARD",
    "gems": 0
   }
