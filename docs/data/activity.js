@@ -1,10 +1,10 @@
 window.GEM_ACTIVITY = {
- "updated_at": 1798716812,
+ "updated_at": 1798743819,
  "mode": "holdings",
  "tracked": [
   {
    "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
-   "label": "consistent decu (score 240)",
+   "label": "consistent decu (score 241)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -88,13 +88,25 @@ window.GEM_ACTIVITY = {
   },
   {
    "wallet": "DYAn4XpAkN5mhiXkRB7dGq4Jadnx6XYgu8L5b3WGhbrt",
-   "label": "consistent The Doc (score 115)",
+   "label": "consistent The Doc (score 116)",
    "tier": "BOARD",
    "gems": 0
   },
   {
-   "wallet": "B6e2KyVeWXuqJpZXAYKfA5nZsgk2LN6PHQ8uEsgmg1WE",
-   "label": "small-money winner NightMaizeBoss",
+   "wallet": "D7pWMywK85ZfduUQn5UidKCGHNcuEUWYxhEDMFNQkaro",
+   "label": "small-money winner gusfromcrypto",
+   "tier": "BOARD",
+   "gems": 0
+  },
+  {
+   "wallet": "9ZYzGyzssGkYqLfceQuiZtKQigqb4AkgcmE4GzHkh34M",
+   "label": "small-money winner tothemoonwego1",
+   "tier": "BOARD",
+   "gems": 0
+  },
+  {
+   "wallet": "E9yyJEa26jauFjadZf8FprnrgJsrUFHVtTGdnx9wrcZG",
+   "label": "small-money winner _blockhead_",
    "tier": "BOARD",
    "gems": 0
   },
@@ -105,13 +117,58 @@ window.GEM_ACTIVITY = {
    "gems": 0
   },
   {
-   "wallet": "7wVoo2tRwPUpP4Wbzu6kMXTDeB5uevt47YSdBZkWpDgs",
-   "label": "small-money winner 1mew",
+   "wallet": "97Kb1uwtico7XM9vL6b1ScvujEimwJ8TmbiCvr92fLfT",
+   "label": "small-money winner Nineteen888",
    "tier": "BOARD",
    "gems": 0
   }
  ],
  "events": [
+  {
+   "ts": 1798743387,
+   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
+   "label": "consistent decu (score 241)",
+   "tier": "BOARD",
+   "gems": 0,
+   "side": "sell",
+   "mint": "7G3vt1VAKrvke5crYRmN86qccHMSta6aBQ4GisbVpump",
+   "tokens": 27191801.143795,
+   "usd": 49.9,
+   "symbol": "HOLD",
+   "price": 1.835e-06,
+   "market_cap": 1835.64,
+   "liquidity": null
+  },
+  {
+   "ts": 1798743387,
+   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
+   "label": "consistent decu (score 241)",
+   "tier": "BOARD",
+   "gems": 0,
+   "side": "buy",
+   "mint": "GnEsY7BEJS8VAEVLQbm99ziehrBU4MRALZsuwgsZpump",
+   "tokens": 10000000.0,
+   "usd": 28.25,
+   "symbol": "Popgoat",
+   "price": 2.825e-06,
+   "market_cap": 2825.09,
+   "liquidity": null
+  },
+  {
+   "ts": 1798743387,
+   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
+   "label": "consistent decu (score 241)",
+   "tier": "BOARD",
+   "gems": 0,
+   "side": "buy",
+   "mint": "7UxbedeQJMkdLNh7ZRcfikVFYG56b1kMxZ7ggoaDpump",
+   "tokens": 11649441.96662,
+   "usd": 1192.9,
+   "symbol": "10M",
+   "price": 0.0001024,
+   "market_cap": 102495.0,
+   "liquidity": 20617.92
+  },
   {
    "ts": 1798623929,
    "wallet": "ardinRsN1mNYVeoJWTBsWeYeXvuR9UUDGMsCDKpb6AT",
@@ -4566,51 +4623,6 @@ window.GEM_ACTIVITY = {
    "price": 4.802e-05,
    "market_cap": 48027.0,
    "liquidity": 27329.77
-  },
-  {
-   "ts": 1795997816,
-   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
-   "label": "consistent decu (score 151)",
-   "tier": "BOARD",
-   "gems": 0,
-   "side": "buy",
-   "mint": "8AbGMJsNnni4MoNkKWdNZJsPFnyqf7JCuSi6kAAUf3zE",
-   "tokens": 17722830.239858,
-   "usd": 839.18,
-   "symbol": "UNKNOWN",
-   "price": 4.735e-05,
-   "market_cap": 47353.0,
-   "liquidity": 27482.44
-  },
-  {
-   "ts": 1795997816,
-   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
-   "label": "consistent decu (score 151)",
-   "tier": "BOARD",
-   "gems": 0,
-   "side": "buy",
-   "mint": "6AoRHsqhb9DMZMYrxqSMogE24VJQBPoF9QNGSxbRdrGZ",
-   "tokens": 15198005.07009,
-   "usd": 717.04,
-   "symbol": "UNKNOWN",
-   "price": 4.718e-05,
-   "market_cap": 47181.0,
-   "liquidity": 27485.38
-  },
-  {
-   "ts": 1795997816,
-   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
-   "label": "consistent decu (score 151)",
-   "tier": "BOARD",
-   "gems": 0,
-   "side": "buy",
-   "mint": "aiCcus1MrL4uJpq2fWtKgmaHBy8DkCWfBQkTW8X27gf",
-   "tokens": 14869833.617642,
-   "usd": 663.05,
-   "symbol": "UNKNOWN",
-   "price": 4.459e-05,
-   "market_cap": 44591.0,
-   "liquidity": 26648.91
   }
  ],
  "consensus": []

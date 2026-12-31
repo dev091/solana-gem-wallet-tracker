@@ -1,32 +1,6 @@
 {
  "open": [
   {
-   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
-   "label": "consistent decu (score 234)",
-   "tier": "BOARD",
-   "mint": "5Fgj3oZbci4MtY2ek9rGgVH3NKq4j1JuVn23srgm9dRp",
-   "symbol": "UNKNOWN",
-   "opened_at": 1798556854,
-   "entry": 4.173e-06,
-   "peak": 4.181e-06,
-   "last": 4.175230849296636e-06,
-   "price_24h": 4.175230849296636e-06,
-   "wallet_buy_usd": 182.64
-  },
-  {
-   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
-   "label": "consistent decu (score 234)",
-   "tier": "BOARD",
-   "mint": "7G3vt1VAKrvke5crYRmN86qccHMSta6aBQ4GisbVpump",
-   "symbol": "HOLD",
-   "opened_at": 1798581317,
-   "entry": 1.907e-06,
-   "peak": 1.907e-06,
-   "last": 1.835e-06,
-   "price_24h": 1.833e-06,
-   "wallet_buy_usd": 51.85
-  },
-  {
    "wallet": "ardinRsN1mNYVeoJWTBsWeYeXvuR9UUDGMsCDKpb6AT",
    "label": "consistent trunoest (score 220)",
    "tier": "BOARD",
@@ -35,9 +9,35 @@
    "opened_at": 1798624413,
    "entry": 2.195e-05,
    "peak": 2.195e-05,
-   "last": 1.673e-05,
+   "last": 1.764e-05,
    "price_24h": 1.673e-05,
    "wallet_buy_usd": 668.89
+  },
+  {
+   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
+   "label": "consistent decu (score 241)",
+   "tier": "BOARD",
+   "mint": "7UxbedeQJMkdLNh7ZRcfikVFYG56b1kMxZ7ggoaDpump",
+   "symbol": "10M",
+   "opened_at": 1798743819,
+   "entry": 0.0001024,
+   "peak": 0.0001024,
+   "last": 0.0001024,
+   "price_24h": null,
+   "wallet_buy_usd": 1192.9
+  },
+  {
+   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
+   "label": "consistent decu (score 241)",
+   "tier": "BOARD",
+   "mint": "GnEsY7BEJS8VAEVLQbm99ziehrBU4MRALZsuwgsZpump",
+   "symbol": "Popgoat",
+   "opened_at": 1798743819,
+   "entry": 2.825e-06,
+   "peak": 2.825e-06,
+   "last": 2.825e-06,
+   "price_24h": null,
+   "wallet_buy_usd": 28.25
   }
  ],
  "closed": [
@@ -17280,6 +17280,48 @@
     "mirror": 0.9483,
     "tp2x_half": 0.9483,
     "hold_24h": 0.9469
+   }
+  },
+  {
+   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
+   "label": "consistent decu (score 234)",
+   "tier": "BOARD",
+   "mint": "7G3vt1VAKrvke5crYRmN86qccHMSta6aBQ4GisbVpump",
+   "symbol": "HOLD",
+   "opened_at": 1798581317,
+   "entry": 1.907e-06,
+   "peak": 1.907e-06,
+   "last": 1.835e-06,
+   "price_24h": 1.833e-06,
+   "wallet_buy_usd": 51.85,
+   "closed_at": 1798743819,
+   "exit": 1.835e-06,
+   "reason": "wallet sold",
+   "returns": {
+    "mirror": 0.9241,
+    "tp2x_half": 0.9241,
+    "hold_24h": 0.9231
+   }
+  },
+  {
+   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
+   "label": "consistent decu (score 234)",
+   "tier": "BOARD",
+   "mint": "5Fgj3oZbci4MtY2ek9rGgVH3NKq4j1JuVn23srgm9dRp",
+   "symbol": "UNKNOWN",
+   "opened_at": 1798556854,
+   "entry": 4.173e-06,
+   "peak": 4.181e-06,
+   "last": 4.175230849296636e-06,
+   "price_24h": 4.175230849296636e-06,
+   "wallet_buy_usd": 182.64,
+   "closed_at": 1798743819,
+   "exit": 4.175230849296636e-06,
+   "reason": "48h limit",
+   "returns": {
+    "mirror": 0.9609,
+    "tp2x_half": 0.9609,
+    "hold_24h": 0.9609
    }
   }
  ]
