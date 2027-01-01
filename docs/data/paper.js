@@ -1,5 +1,5 @@
 window.GEM_PAPER = {
- "updated_at": 1798818364,
+ "updated_at": 1798840529,
  "stake_usd": 20.0,
  "fee_pct_per_side": 2.0,
  "max_hold_hours": 48,
@@ -871,6 +871,19 @@ window.GEM_PAPER = {
  "open": [
   {
    "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
+   "label": "consistent decu (score 246)",
+   "tier": "BOARD",
+   "mint": "t2HCnBCZTCYXix9AtjTMBNALoi9TuhJRLnhQeWDpump",
+   "symbol": "DECU",
+   "opened_at": 1798840529,
+   "entry": 1.155e-05,
+   "peak": 1.155e-05,
+   "last": 1.155e-05,
+   "price_24h": null,
+   "wallet_buy_usd": 2502.36
+  },
+  {
+   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
    "label": "consistent decu (score 241)",
    "tier": "BOARD",
    "mint": "7UxbedeQJMkdLNh7ZRcfikVFYG56b1kMxZ7ggoaDpump",
@@ -878,8 +891,8 @@ window.GEM_PAPER = {
    "opened_at": 1798743819,
    "entry": 0.0001024,
    "peak": 0.0001024,
-   "last": 3.621e-06,
-   "price_24h": null,
+   "last": 2.671e-06,
+   "price_24h": 2.671e-06,
    "wallet_buy_usd": 1192.9
   },
   {
@@ -890,9 +903,9 @@ window.GEM_PAPER = {
    "symbol": "Popgoat",
    "opened_at": 1798743819,
    "entry": 2.825e-06,
-   "peak": 2.828e-06,
-   "last": 2.828e-06,
-   "price_24h": null,
+   "peak": 3.446e-06,
+   "last": 3.446e-06,
+   "price_24h": 3.446e-06,
    "wallet_buy_usd": 28.25
   }
  ],
