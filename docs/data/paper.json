@@ -1,5 +1,5 @@
 {
- "updated_at": 1798857279,
+ "updated_at": 1798882672,
  "stake_usd": 20.0,
  "fee_pct_per_side": 2.0,
  "max_hold_hours": 48,
@@ -878,7 +878,7 @@
    "opened_at": 1798840529,
    "entry": 1.155e-05,
    "peak": 1.155e-05,
-   "last": 1.635e-06,
+   "last": 1.486e-06,
    "price_24h": null,
    "wallet_buy_usd": 2502.36
   },
@@ -891,7 +891,7 @@
    "opened_at": 1798743819,
    "entry": 0.0001024,
    "peak": 0.0001024,
-   "last": 2.141e-06,
+   "last": 2.085e-06,
    "price_24h": 2.671e-06,
    "wallet_buy_usd": 1192.9
   },
@@ -904,7 +904,7 @@
    "opened_at": 1798743819,
    "entry": 2.825e-06,
    "peak": 3.446e-06,
-   "last": 3.337e-06,
+   "last": 3.31e-06,
    "price_24h": 3.446e-06,
    "wallet_buy_usd": 28.25
   }
