@@ -1,5 +1,5 @@
 {
- "updated_at": 1798840529,
+ "updated_at": 1798857279,
  "mode": "holdings",
  "tracked": [
   {
@@ -28,7 +28,7 @@
   },
   {
    "wallet": "2X4H5Y9C4Fy6Pf3wpq8Q4gMvLcWvfrrwDv2bdR8AAwQv",
-   "label": "consistent Orange (score 159)",
+   "label": "consistent orange (score 159)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -93,8 +93,44 @@
    "gems": 0
   },
   {
+   "wallet": "FxxYxxeSMD3GMoenTwVVhKAyBcKNJyrh6TdmmijvJ5DB",
+   "label": "small-money winner _joni_",
+   "tier": "BOARD",
+   "gems": 0
+  },
+  {
+   "wallet": "9VThvAJazqHVYyJpQ5WjNFuunVN8aDZaSFbiK7kSXHWZ",
+   "label": "small-money winner ClareyVI",
+   "tier": "BOARD",
+   "gems": 0
+  },
+  {
    "wallet": "8yVLupT9uy7MebvWmiN1kQVydChMrwwUwXi5gdosSCQz",
    "label": "small-money winner jain_web3",
+   "tier": "BOARD",
+   "gems": 0
+  },
+  {
+   "wallet": "Dip4Ceq8ERLY6dZYJEgWV64jV64LmZAxNFvRGPEw1C7A",
+   "label": "small-money winner niggaballs_",
+   "tier": "BOARD",
+   "gems": 0
+  },
+  {
+   "wallet": "CbvujLwJsc8b81nG6DHqVgvaU1e5BgFBY77sd7cUXmqu",
+   "label": "small-money winner ShadedHoneySail",
+   "tier": "BOARD",
+   "gems": 0
+  },
+  {
+   "wallet": "D8ByyP9VfUv6ATBKhHYRY67mXPbscrwMT9noDBj7ssVi",
+   "label": "small-money winner gutzycalls",
+   "tier": "BOARD",
+   "gems": 0
+  },
+  {
+   "wallet": "4TpU6TakAqsBi42V165QK612BQaQd45Q1RhGbmTcDdHU",
+   "label": "small-money winner clipwheelerV2",
    "tier": "BOARD",
    "gems": 0
   }
