@@ -9,22 +9,9 @@
    "opened_at": 1798743819,
    "entry": 0.0001024,
    "peak": 0.0001024,
-   "last": 2.085e-06,
+   "last": 1.989e-06,
    "price_24h": 2.671e-06,
    "wallet_buy_usd": 1192.9
-  },
-  {
-   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
-   "label": "consistent decu (score 241)",
-   "tier": "BOARD",
-   "mint": "GnEsY7BEJS8VAEVLQbm99ziehrBU4MRALZsuwgsZpump",
-   "symbol": "Popgoat",
-   "opened_at": 1798743819,
-   "entry": 2.825e-06,
-   "peak": 3.446e-06,
-   "last": 3.31e-06,
-   "price_24h": 3.446e-06,
-   "wallet_buy_usd": 28.25
   },
   {
    "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
@@ -35,7 +22,7 @@
    "opened_at": 1798840529,
    "entry": 1.155e-05,
    "peak": 1.155e-05,
-   "last": 1.486e-06,
+   "last": 1.439e-06,
    "price_24h": null,
    "wallet_buy_usd": 2502.36
   }
@@ -17343,6 +17330,27 @@
     "mirror": 1.0466,
     "tp2x_half": 1.0466,
     "hold_24h": 0.732
+   }
+  },
+  {
+   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
+   "label": "consistent decu (score 241)",
+   "tier": "BOARD",
+   "mint": "GnEsY7BEJS8VAEVLQbm99ziehrBU4MRALZsuwgsZpump",
+   "symbol": "Popgoat",
+   "opened_at": 1798743819,
+   "entry": 2.825e-06,
+   "peak": 3.446e-06,
+   "last": 3.31e-06,
+   "price_24h": 3.446e-06,
+   "wallet_buy_usd": 28.25,
+   "closed_at": 1798907953,
+   "exit": 3.316e-06,
+   "reason": "wallet sold",
+   "returns": {
+    "mirror": 1.1273,
+    "tp2x_half": 1.1273,
+    "hold_24h": 1.1715
    }
   }
  ]

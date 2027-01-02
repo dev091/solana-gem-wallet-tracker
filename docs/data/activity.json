@@ -1,5 +1,5 @@
 {
- "updated_at": 1798882672,
+ "updated_at": 1798907953,
  "mode": "holdings",
  "tracked": [
   {
@@ -16,13 +16,13 @@
   },
   {
    "wallet": "EqiFgyNw6kgrmYstWyrP8VjKhka7XEmKTZzHSmwpr1Zb",
-   "label": "consistent ban (score 194)",
+   "label": "consistent ban (score 195)",
    "tier": "BOARD",
    "gems": 0
   },
   {
    "wallet": "BQVz7fQ1WsQmSTMY3umdPEPPTm1sdcBcX9sP7o6kPRmB",
-   "label": "consistent limfork (score 161)",
+   "label": "consistent Limfork.eth (score 162)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -46,7 +46,7 @@
   },
   {
    "wallet": "6HJetMbdHBuk3mLUainxAPpBpWzDgYbHGTS2TqDAUSX2",
-   "label": "consistent onlyljc (score 143)",
+   "label": "consistent LJC (score 144)",
    "tier": "BOARD",
    "gems": 0
   },
@@ -93,8 +93,14 @@
    "gems": 0
   },
   {
-   "wallet": "FxxYxxeSMD3GMoenTwVVhKAyBcKNJyrh6TdmmijvJ5DB",
-   "label": "small-money winner _joni_",
+   "wallet": "D7pWMywK85ZfduUQn5UidKCGHNcuEUWYxhEDMFNQkaro",
+   "label": "small-money winner gusfromcrypto",
+   "tier": "BOARD",
+   "gems": 0
+  },
+  {
+   "wallet": "6sFNsL6s6EY5wqudZSsQyCbksBSPmgsaYdHzt2qtYCwn",
+   "label": "small-money winner azrx888",
    "tier": "BOARD",
    "gems": 0
   },
@@ -105,20 +111,14 @@
    "gems": 0
   },
   {
-   "wallet": "6cp7RVQgVGL2SgvwuLL3hW4Tpx7MV6d5iAMw43o3KKEu",
-   "label": "small-money winner maximumnn",
-   "tier": "BOARD",
-   "gems": 0
-  },
-  {
-   "wallet": "D9iihX6KmozHuLzNTe55G2ag1xMVNFBumBziFqf9aDYF",
-   "label": "small-money winner aretardinmotion",
-   "tier": "BOARD",
-   "gems": 0
-  },
-  {
    "wallet": "3sFpi6qWta88nUShjaS5SiF4XLhoRva85ykShydut1nM",
    "label": "small-money winner UltraHodlerr",
+   "tier": "BOARD",
+   "gems": 0
+  },
+  {
+   "wallet": "ASzVh1cX9SpKPQwUtD6gmJJdbmnDhVCam9Ra6VvQx6tr",
+   "label": "small-money winner _icesol",
    "tier": "BOARD",
    "gems": 0
   },
@@ -136,6 +136,21 @@
   }
  ],
  "events": [
+  {
+   "ts": 1798907470,
+   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
+   "label": "consistent decu (score 250)",
+   "tier": "BOARD",
+   "gems": 0,
+   "side": "sell",
+   "mint": "GnEsY7BEJS8VAEVLQbm99ziehrBU4MRALZsuwgsZpump",
+   "tokens": 10000000.0,
+   "usd": 33.16,
+   "symbol": "Popgoat",
+   "price": 3.316e-06,
+   "market_cap": 3316.98,
+   "liquidity": null
+  },
   {
    "ts": 1798840187,
    "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
@@ -4620,21 +4635,6 @@
    "price": 4.599e-05,
    "market_cap": 45999.0,
    "liquidity": 26793.06
-  },
-  {
-   "ts": 1795997816,
-   "wallet": "4vw54BmAogeRV3vPKWyFet5yf8DTLcREzdSzx4rw9Ud9",
-   "label": "consistent decu (score 151)",
-   "tier": "BOARD",
-   "gems": 0,
-   "side": "buy",
-   "mint": "EGoCap5afy8U7PNSVTPvEhnBwzGTsWySrQRHPiMdunzN",
-   "tokens": 17742591.797923,
-   "usd": 842.24,
-   "symbol": "UNKNOWN",
-   "price": 4.747e-05,
-   "market_cap": 47471.0,
-   "liquidity": 27226.96
   }
  ],
  "consensus": []
